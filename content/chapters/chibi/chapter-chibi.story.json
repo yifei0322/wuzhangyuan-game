@@ -1,0 +1,6721 @@
+{
+  "version": "chibi-narrative-20261202-v3",
+  "chapterId": "chibi",
+  "title": "赤壁 · 渡江书",
+  "premise": "本章以公元208年孙刘联合抗曹为背景。渡口、伤卒、联络使者与五种部署均为游戏虚构，不对应史书中的某一次真实转运。",
+  "start": "CB-ARRIVAL",
+  "scoreLabels": {
+    "proof": "核验准备",
+    "care": "照护准备",
+    "trust": "协同准备",
+    "stores": "筹运准备",
+    "investigations": "追加查证次数"
+  },
+  "clues": {
+    "CB-CLUE-01": "船家指明：栅门边的军吏负责接信，先验来处再呈送；伤兵可先送左侧芦棚找军医。信未署接收人，尚不能凭信放船。",
+    "CB-CLUE-02": "鲁肃：我能派人随你去说。可对岸守军听的是他们的军令，不能拿我一句话就放船。先把这封信说清，再等他们的答复。",
+    "CB-CLUE-03": "守渡军士：昨夜才换的防。你看，我手里的样牌，缺口在这里，跟他的不同。旧牌得请当值军吏重新验过，别拿着就催船。",
+    "CB-CLUE-04": "军医：坐着是二十个。你把这副担架放下看看，旁边还得留人换药。别照能坐多少人来装，伤口经不起挤。",
+    "CB-CLUE-05": "营中使者：船到哪处靠，谁接人，用什么灯号，都得写回来。我得把这张回札带给守军，否则船开到江心再争，谁也救不了。",
+    "CB-CLUE-06": "斥候：说不准。我在上游看的，他比我晚了半个时辰，还隔着一道湾。先把站的地方和时刻对上，别急着说曹军来了两队。",
+    "CB-CLUE-07": "管粮军吏：别只看最后那个数。守营的、划船的，明早也得吃。先扣下他们的口粮，余下的才是能挪的。你带来的人，也得数准。",
+    "CB-CLUE-08": "水手：没有人。我只捞着这双小鞋和一个包裹，找不到认身份的东西。上游还有人在喊，隔着苇子，听不清是求救还是叫船。",
+    "CB-CLUE-09": "传令军士：原话只说请先发一条船。我怕你们不肯，又说了句那边一定接。可这句真没人应过，是我自己添的。",
+    "CB-CLUE-10": "水手：船一晃，灯就跟浪影混在一处。岸上站着看是一回事，得坐船走一趟，才知道在哪一段还能认准。",
+    "CB-CLUE-11": "鲁肃：这条路能走，当然是好事。可要不要迎战曹操，还牵着两边的兵马和家口。你把亲手办过的说清，别替一场大战打包票。",
+    "CB-CLUE-12": "船户：船是我家吃饭的东西。载人还是运军粮，何时归还，撞坏了找谁，总得有人写下来。我不是把船丢在这里不要了。",
+    "CB-CLUE-13": "传令军吏：正是这点说不通。一封叫去旧埠，一封写新棚。我把原件都留着了，得问签发的人，不能由送信的来定。",
+    "CB-CLUE-14": "船家：没人回来报。我也没听见呼救。迟了是迟了，可别就说船沉了；若已靠岸，总该再送个信来。",
+    "CB-CLUE-15": "接岸军吏：我收到的信只说十个人，没提有卧伤，也没说带着家眷。得把这一批到底来多少、要几个人照料，重新告诉我。",
+    "CB-CLUE-16": "水手：风转了。空船逆着风也快不了，照去程排下一趟，就要叫岸上的人白等。你去问粮船，也一样。",
+    "CB-CLUE-17": "守营军士：有人认得这衣样，说他在北岸当过兵。旁的还没问出来。我先把人留住，你若要问，就问清来路和同行的人。",
+    "CB-CLUE-18": "照护军士：册上还有这么长一截呢。得有人守着，有粮吃，也得知道下一班何时来。别报完过江的人，就把没走的忘了。",
+    "CB-CLUE-19": "鲁肃：报。还有借来的船、欠下的粮，没走成的人，也一并说。战事还没定，渡口不能因为这一趟回来就没人管了。",
+    "CB-CLUE-20": "鲁肃：更多船要调走了。你把现有的人、粮、回札再核一遍，没办到的就说没办到。我得知道下一道令落下去，谁真能接住。",
+    "CB-FACT-joint": "两岸已复签同一接收地点的回札。",
+    "CB-FACT-people": "接收棚和照料者已到位，并核定这一批接收人数。",
+    "CB-FACT-supply": "返程轮换和两岸留粮已核定，没有重复分配同一批粮。",
+    "CB-FACT-quiet": "备用水道已试行，两岸回号与折返位置已核实。",
+    "CB-FACT-shore": "留岸名单、接替者、照护人手与守夜口粮已当面交接。",
+    "CB-LETTER-ORIGIN": "递信的伤兵自称来自刘备军中，请我把信送给鲁肃，询问能否接应船上伤兵；尚未取得鲁肃答复。",
+    "CB-LANDING-CONTACTS": "船家指路：左侧芦棚有军医，栅门边有接信军吏；他愿意帮着扶人。"
+  },
+  "nodes": [
+    {
+      "id": "CB-ARRIVAL",
+      "speaker": "我（心声）",
+      "scene": "建安十三年 · 公元208年",
+      "text": "街亭的山路不见了，脚下忽然一晃。我扶住船舷，才发现自己又到了江上。建安十三年，赤壁之战还没打。这一回，身旁没有将军，只有挤在船里的伤兵。",
+      "next": "CB-S01"
+    },
+    {
+      "id": "CB-S01",
+      "speaker": "眼前所见",
+      "text": "船底碰上浅岸。我刚站起，一个伤兵便攥住我的衣角，把一封信塞来。岸上有人举火照船，催我们报来处。",
+      "next": "CB-ENTRY-SOLDIER",
+      "act": 1,
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D1",
+      "speaker": "船家",
+      "dialogue": {
+        "listener": "船家",
+        "clue": "CB-CLUE-01"
+      },
+      "text": "岸上催着卸人了。这封信你先送去，还是先帮我扶他们下来？",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先找负责接信的军吏",
+          "next": "CB-S01-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先扶伤卒到背风处",
+          "next": "CB-S01-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S01-D1-A",
+      "speaker": "眼前所见",
+      "text": "军吏验过来处，写下我的名字；他没有答应放船，只答应替我呈信。",
+      "next": "CB-S01-D1-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D1-B",
+      "speaker": "眼前所见",
+      "text": "伤卒终于能躺下，船家替我看着信；查验的人却将我们排到后面。",
+      "next": "CB-S01-D1-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "岸边的问话停了片刻，远处又一声号角传来。",
+      "next": "CB-S01-D2",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D2",
+      "speaker": "少年",
+      "dialogue": {
+        "listener": "少年",
+        "clue": "CB-CLUE-01"
+      },
+      "text": "我是跑腿传信的，把信给我吧，省得你来回找。",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请他叫来同营的人相认",
+          "next": "CB-S01-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请他领路，信仍由我拿着",
+          "next": "CB-S01-D2-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S01-D2-A",
+      "speaker": "眼前所见",
+      "text": "少年叫来一名老卒，老卒认得他，却说他今夜并不负责接信。",
+      "next": "CB-S01-D2-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D2-B",
+      "speaker": "眼前所见",
+      "text": "少年把我带到值房，里面空着；他只知道白日的接报处。",
+      "next": "CB-S01-D2-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把新找到的值房记在信封背面，免得后来的人再走错。",
+      "next": "CB-S01-D3",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D3",
+      "speaker": "船家",
+      "dialogue": {
+        "listener": "船家",
+        "clue": "CB-CLUE-01"
+      },
+      "text": "登记还要多久？家里等着这趟米，我能不能先把船撑回去？",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请他等登记完再走",
+          "next": "CB-S01-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先卸下能搬的东西，让空船走",
+          "next": "CB-S01-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S01-D3-A",
+      "speaker": "眼前所见",
+      "text": "船家把缆绳重新绕紧，问等候的工钱算谁的；这个问题我答不上来。",
+      "next": "CB-S01-D3-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D3-B",
+      "speaker": "眼前所见",
+      "text": "一筐药草留在岸边，船轻了；伤卒还得另找一处落脚。",
+      "next": "CB-S01-D3-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "登记吏抬头问这一船究竟有多少人，我重新数了一遍。",
+      "next": "CB-S01-D4",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D4",
+      "speaker": "伤卒",
+      "dialogue": {
+        "listener": "伤卒",
+        "clue": "CB-CLUE-01"
+      },
+      "text": "名字一定得报么？我怕写上去，家里的人也被拉来。",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "说明名册用途，再记本人说法",
+          "next": "CB-S01-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先以同行人数登记，不逼他开口",
+          "next": "CB-S01-D4-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S01-D4-A",
+      "speaker": "眼前所见",
+      "text": "他报了姓名，又请我别把家住哪一里写给不相干的人。",
+      "next": "CB-S01-D4-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D4-B",
+      "speaker": "眼前所见",
+      "text": "名单留了一处空白，军吏同意稍后补问，却提醒不能据此发抚恤。",
+      "next": "CB-S01-D4-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "登记吏把纸推近些，等我补上那一处空白。",
+      "next": "CB-S01-D5",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D5",
+      "speaker": "鲁肃随从",
+      "dialogue": {
+        "listener": "鲁肃随从",
+        "clue": "CB-CLUE-01"
+      },
+      "text": "营里叫送信的人过去。我只带来一个帮手，谁先随我走？",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "带负责交信的人同行",
+          "next": "CB-S01-D5-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请伤最重的人先随军医走",
+          "next": "CB-S01-D5-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S01-D5-A",
+      "speaker": "眼前所见",
+      "text": "信的来历有人作证，其他伤卒仍需船家照料。",
+      "next": "CB-S01-D5-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D5-B",
+      "speaker": "眼前所见",
+      "text": "随从分出一个人领伤卒，我独自带信入营，准备回答来处。",
+      "next": "CB-S01-D5-AFTER",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "营门在身后合上，江边的呼喊仍从木栅外传来。",
+      "next": "CB-S02",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S02",
+      "speaker": "眼前所见",
+      "text": "随从领我进帐。鲁肃把信放在灯旁，问了送信伤兵的姓名，又叫人去渡口照看。案上还有几封未回的信，军吏抱着册子，站在一旁等他开口。",
+      "next": "CB-S02-ASK",
+      "act": 1,
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D1",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-02"
+      },
+      "text": "你是坐这条船来的。说说看，亲眼见的是军船，还是载人的渡船？",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把亲见的渡船与传闻分开",
+          "next": "CB-S02-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请随船军士一起回忆船旗",
+          "next": "CB-S02-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S02-D1-A",
+      "speaker": "眼前所见",
+      "text": "他让军吏另记军船消息，不再把两者画成同一支船队。",
+      "next": "CB-S02-D1-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D1-B",
+      "speaker": "眼前所见",
+      "text": "军士认出一面旗，却不敢断言整队归谁；鲁肃要他留下作证。",
+      "next": "CB-S02-D1-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "帐内地图上，多了一条尚未核实的铅线。",
+      "next": "CB-S02-D2",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D2",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-02"
+      },
+      "text": "两边都等对方先过江。你跑这一趟，看怎样才能先见上面？",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "建议各留一人作联络，不当人质",
+          "next": "CB-S02-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先送一份可核对的名单过去",
+          "next": "CB-S02-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S02-D2-A",
+      "speaker": "眼前所见",
+      "text": "鲁肃点头，却要求来往人员都有姓名，不收来历不明的替身。",
+      "next": "CB-S02-D2-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D2-B",
+      "speaker": "眼前所见",
+      "text": "对面能先核名字，真正会面仍要等信回来；双方都保住了余地。",
+      "next": "CB-S02-D2-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "随从铺开两张纸，等我把约定写成能交给渡口的话。",
+      "next": "CB-S02-D3",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D3",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-02"
+      },
+      "text": "只写会商，营里怕是嫌轻了。写成已允出兵，如何？",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "只写已同意会商和接洽",
+          "next": "CB-S02-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把会商内容分成急办与待议",
+          "next": "CB-S02-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S02-D3-A",
+      "speaker": "眼前所见",
+      "text": "军吏皱眉说这不够振奋人心，鲁肃却让他保留这几个字。",
+      "next": "CB-S02-D3-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D3-B",
+      "speaker": "眼前所见",
+      "text": "急办的是伤卒转运，出兵仍在待议栏；接信的人可以分别答复。",
+      "next": "CB-S02-D3-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "信上留下的空白，比我刚来时少了一半。",
+      "next": "CB-S02-D4",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D4",
+      "speaker": "鲁肃随从",
+      "dialogue": {
+        "listener": "鲁肃随从",
+        "clue": "CB-CLUE-02"
+      },
+      "text": "回去的人还在等。先把好消息带走，还是把未说定的也带上？",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把同行军吏与灯号要求一并带回",
+          "next": "CB-S02-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先请双方军吏见面细谈",
+          "next": "CB-S02-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S02-D4-A",
+      "speaker": "眼前所见",
+      "text": "使者可能不高兴，但不会到了江边才发现还缺一项。",
+      "next": "CB-S02-D4-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D4-B",
+      "speaker": "眼前所见",
+      "text": "鲁肃拨出一个人同行，条件改为当面核对；他提醒别替对方承诺。",
+      "next": "CB-S02-D4-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我们领到一盏遮光灯，尚未约定它该怎样亮。",
+      "next": "CB-S02-D5",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D5",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-02"
+      },
+      "text": "我派人随你去。回来时，怎样叫我知道事情究竟办到了哪一步？",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把回报分成同意、发令、接收三项",
+          "next": "CB-S02-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "约定每到一处派人回报",
+          "next": "CB-S02-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S02-D5-A",
+      "speaker": "眼前所见",
+      "text": "随从在册上留了三格，只有实办的一项才能画押。",
+      "next": "CB-S02-D5-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D5-B",
+      "speaker": "眼前所见",
+      "text": "往返要多用脚力，但营里不会只凭一封信等到天亮。",
+      "next": "CB-S02-D5-AFTER",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "我带着还未签押的信出帐，灯光从肩后退去。",
+      "next": "CB-S03",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S03",
+      "speaker": "眼前所见",
+      "text": "旧牌上的缺口与新守军手里的样牌不同。守军说昨夜换防时只收到口令，原来的军吏已经走了。船家坚持旧牌用了半年，不肯再交一次费用。",
+      "next": "CB-S03-ASK",
+      "act": 1,
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D1",
+      "speaker": "守渡军士",
+      "dialogue": {
+        "listener": "守渡军士",
+        "clue": "CB-CLUE-03"
+      },
+      "text": "这旧牌先扣下。若有人拿它又去领船位，我怎么查？",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请他登记持牌人后暂扣",
+          "next": "CB-S03-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请他当面剪角后退回船家",
+          "next": "CB-S03-D1-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S03-D1-A",
+      "speaker": "眼前所见",
+      "text": "牌收进匣中，船家得到一张凭据，至少还能找回自己的东西。",
+      "next": "CB-S03-D1-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D1-B",
+      "speaker": "眼前所见",
+      "text": "旧牌不能再用，船家仍保有身份凭证；重验的工夫省下了一些。",
+      "next": "CB-S03-D1-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "样牌摆在案上，我注意到两块牌的印色也不同。",
+      "next": "CB-S03-D2",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D2",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-03"
+      },
+      "text": "这个签名我不认得。你带来的信，叫谁来验？",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "让同行者去请签名人确认",
+          "next": "CB-S03-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把当前信件作为待验件，不拿它放船",
+          "next": "CB-S03-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S03-D2-A",
+      "speaker": "眼前所见",
+      "text": "等待的人越积越多，签名终于有人认领，却误了一趟潮水。",
+      "next": "CB-S03-D2-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D2-B",
+      "speaker": "眼前所见",
+      "text": "守军收下待验件，我们只能先安排没有争议的本地船。",
+      "next": "CB-S03-D2-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "渡口的队伍分成两列，争吵暂时小了。",
+      "next": "CB-S03-D3",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D3",
+      "speaker": "船家",
+      "dialogue": {
+        "listener": "船家",
+        "clue": "CB-CLUE-03"
+      },
+      "text": "这袋米给他，今晚能不能让我过？一家人总不能都等在船上。",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "拒绝私换，请军吏写明正式手续",
+          "next": "CB-S03-D3-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请他把米交给伤卒伙房，通行另办",
+          "next": "CB-S03-D3-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S03-D3-A",
+      "speaker": "眼前所见",
+      "text": "米袋收回船里，军吏不再含糊收费，却说没有上令仍不能放行。",
+      "next": "CB-S03-D3-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D3-B",
+      "speaker": "眼前所见",
+      "text": "伙房收米给了凭条，船家明白这不是买来的许可。",
+      "next": "CB-S03-D3-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "有人举起凭条问是不是新渡牌，我立即说明两者不同。",
+      "next": "CB-S03-D4",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D4",
+      "speaker": "老卒",
+      "dialogue": {
+        "listener": "老卒",
+        "clue": "CB-CLUE-03"
+      },
+      "text": "这船家我认得。我替他说句话，你看还要验些什么？",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把担保写成见证，仍请现任核准",
+          "next": "CB-S03-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "让老卒陪船家逐项验船",
+          "next": "CB-S03-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S03-D4-A",
+      "speaker": "眼前所见",
+      "text": "老卒按了手印，新守军不必只靠我的转述作决定。",
+      "next": "CB-S03-D4-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D4-B",
+      "speaker": "眼前所见",
+      "text": "船舱先查清了，最终放行仍等当值军吏点头。",
+      "next": "CB-S03-D4-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我们把验过的船挪到一侧，留出尚未验完的泊位。",
+      "next": "CB-S03-D5",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D5",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-03"
+      },
+      "text": "新牌今晚刻不齐，等着的人却越来越多。你说先怎么办？",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请当值军吏逐船登记编号",
+          "next": "CB-S03-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先限一条船试行，回船再换凭据",
+          "next": "CB-S03-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S03-D5-A",
+      "speaker": "眼前所见",
+      "text": "手续慢，却能追查每条船是谁放走的。",
+      "next": "CB-S03-D5-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D5-B",
+      "speaker": "眼前所见",
+      "text": "能早走一趟，但后队必须等待那条船回来。",
+      "next": "CB-S03-D5-AFTER",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "军吏把验过的牌放在案子右边，叫下一条船的人过来。",
+      "next": "CB-S04",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S04",
+      "speaker": "眼前所见",
+      "text": "军医摊开席子，让我看担架实际占了多大地方。名单上每人只是一个字，放到船里，却有人必须躺着，有人不能碰水。",
+      "next": "CB-S04-ASK",
+      "act": 1,
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D1",
+      "speaker": "船家",
+      "dialogue": {
+        "listener": "船家",
+        "clue": "CB-CLUE-04"
+      },
+      "text": "二十个人的船钱，最后只坐十个？总得给我个说法。",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按担架实际摆放重新计数",
+          "next": "CB-S04-D1-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "分出轻伤者步行到下一个渡口",
+          "next": "CB-S04-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S04-D1-A",
+      "speaker": "眼前所见",
+      "text": "少了一半座位，重伤者却能伸开腿，不必压住彼此的伤口。",
+      "next": "CB-S04-D1-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D1-B",
+      "speaker": "眼前所见",
+      "text": "主渡口腾出空间，带队者还要承担夜路与查验的风险。",
+      "next": "CB-S04-D1-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把坐渡和卧渡分成两张单，不再拿总人数催船。",
+      "next": "CB-S04-D2",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D2",
+      "speaker": "军医",
+      "dialogue": {
+        "listener": "军医",
+        "clue": "CB-CLUE-04"
+      },
+      "text": "药箱放在这里，三副担架就摆不开。你先挪哪一样？",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "保留药箱，调整下一船的人次",
+          "next": "CB-S04-D2-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把药分装交给随船的人",
+          "next": "CB-S04-D2-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S04-D2-A",
+      "speaker": "眼前所见",
+      "text": "有人被延后一趟，军医守住了到岸后换药的用具。",
+      "next": "CB-S04-D2-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D2-B",
+      "speaker": "眼前所见",
+      "text": "多腾出一副担架的位置，药物也更怕受潮和遗漏。",
+      "next": "CB-S04-D2-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "军医在油布外系上绳结，嘱咐谁也别把它当粮袋抛。",
+      "next": "CB-S04-D3",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D3",
+      "speaker": "伤卒",
+      "dialogue": {
+        "listener": "伤卒",
+        "clue": "CB-CLUE-04"
+      },
+      "text": "我弟弟得跟着。他不在，到了岸我连起身都难。",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把两人排在一起，后挪一名轻伤者",
+          "next": "CB-S04-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "安排弟弟跟下一船，先送重伤者",
+          "next": "CB-S04-D3-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S04-D3-A",
+      "speaker": "眼前所见",
+      "text": "弟弟能照料兄长，被后挪的人却要求知道下一趟何时来。",
+      "next": "CB-S04-D3-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D3-B",
+      "speaker": "眼前所见",
+      "text": "重伤者先上船，弟弟把名字托给我，央我别让人接错。",
+      "next": "CB-S04-D3-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "军士开始按名字呼人，芦棚里的嗓音忽然低了下来。",
+      "next": "CB-S04-D4",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D4",
+      "speaker": "军医",
+      "dialogue": {
+        "listener": "军医",
+        "clue": "CB-CLUE-04"
+      },
+      "text": "还缺一个抬担架的。水手在装货，轻伤的倒能站起来，叫谁帮这一把？",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请闲置水手帮忙，延迟装货",
+          "next": "CB-S04-D4-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "让轻伤者轮流扶抬",
+          "next": "CB-S04-D4-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S04-D4-A",
+      "speaker": "眼前所见",
+      "text": "担架平稳进舱，装粮的人不得不等他们回来。",
+      "next": "CB-S04-D4-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D4-B",
+      "speaker": "眼前所见",
+      "text": "船未再等，几个人却因用力重新渗出血，需要军医复看。",
+      "next": "CB-S04-D4-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我在最后一副担架下垫了木板，记下这次缺的人手。",
+      "next": "CB-S04-D5",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D5",
+      "speaker": "船家",
+      "dialogue": {
+        "listener": "船家",
+        "clue": "CB-CLUE-04"
+      },
+      "text": "雨下来了，大油布只剩这一张。你看盖在哪里？",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "盖住伤卒与药箱",
+          "next": "CB-S04-D5-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把油布架成两船共用的遮棚",
+          "next": "CB-S04-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S04-D5-A",
+      "speaker": "眼前所见",
+      "text": "粮袋只好挪进棚里，晚些再装；船上的人不再受雨。",
+      "next": "CB-S04-D5-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D5-B",
+      "speaker": "眼前所见",
+      "text": "遮住的人多了，却暂时不能分别离岸，缆绳要再检查。",
+      "next": "CB-S04-D5-AFTER",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "雨落在油布上，船家伸手摸了摸吃水线。",
+      "next": "CB-S05",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S05",
+      "speaker": "眼前所见",
+      "text": "使者不反对救人，反对的是自己的人去了对岸却回不来。他把空白回札摊开，问谁能保证接收，也问这份保证到守军手里还算不算数。",
+      "next": "CB-S05-ASK",
+      "act": 2,
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D1",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-05"
+      },
+      "text": "你肯担保，我也不能拿你抵一船人。这张纸，究竟请谁署名？",
+      "scene": "05 营中使者",
+      "place": "使者帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请双方有权的军吏各署名",
+          "next": "CB-S05-D1-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请先写可接受的条件，不求立即签名",
+          "next": "CB-S05-D1-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S05-D1-A",
+      "speaker": "眼前所见",
+      "text": "他愿意回营请示，先前对我的冷脸缓和了一些。",
+      "next": "CB-S05-D1-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D1-B",
+      "speaker": "眼前所见",
+      "text": "纸上出现明确条件，事情没有办成，却终于可以带回讨论。",
+      "next": "CB-S05-D1-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把自己的名字移到递信人一栏，不再写在担保处。",
+      "next": "CB-S05-D2",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D2",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-05"
+      },
+      "text": "你说的那个渡口，我听过两个同名的。怎知他们等的是这一处？",
+      "scene": "05 营中使者",
+      "place": "使者帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "加写河湾和岸边标志",
+          "next": "CB-S05-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请熟悉当地的人随首船辨认",
+          "next": "CB-S05-D2-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S05-D2-A",
+      "speaker": "眼前所见",
+      "text": "多问了一遍，才发现两个地名隔着一段不能夜行的浅滩。",
+      "next": "CB-S05-D2-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D2-B",
+      "speaker": "眼前所见",
+      "text": "向导答应同行，后续船仍要靠新标志找到同一处岸。",
+      "next": "CB-S05-D2-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "使者在地图旁画了一棵斜柳，免得只靠口音辨地名。",
+      "next": "CB-S05-D3",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D3",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-05"
+      },
+      "text": "到了对岸，真能见到主将么？见不到，又找谁说话？",
+      "scene": "05 营中使者",
+      "place": "使者帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "改成先由当值军吏接报",
+          "next": "CB-S05-D3-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "约定主将不在时由指定副手签收",
+          "next": "CB-S05-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S05-D3-A",
+      "speaker": "眼前所见",
+      "text": "承诺变小了，值房却确认这件事今夜做得到。",
+      "next": "CB-S05-D3-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D3-B",
+      "speaker": "眼前所见",
+      "text": "使者要查副手是否有权，确认后才肯接受替代安排。",
+      "next": "CB-S05-D3-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "等待的对象终于有了名字，而不是一句“那边的人”。",
+      "next": "CB-S05-D4",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D4",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-05"
+      },
+      "text": "首船只余一个位置。带认得印记的军吏，还是熟水路的老卒？",
+      "scene": "05 营中使者",
+      "place": "使者帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "留给能识双方印记的军吏",
+          "next": "CB-S05-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "留给熟悉水路的老卒",
+          "next": "CB-S05-D4-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S05-D4-A",
+      "speaker": "眼前所见",
+      "text": "军吏能核文书，首船少了一名护卫，使者要求水手加强戒备。",
+      "next": "CB-S05-D4-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D4-B",
+      "speaker": "眼前所见",
+      "text": "首船更容易靠岸，签收处仍须另约人核印。",
+      "next": "CB-S05-D4-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "两种担忧都没有消失，只能有人先承担其中一种。",
+      "next": "CB-S05-D5",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D5",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-05"
+      },
+      "text": "这回约好了，可我们到时，接岸的人换了呢？",
+      "scene": "05 营中使者",
+      "place": "使者帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "要求补发回令，原令暂停",
+          "next": "CB-S05-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "约定旧军吏留下交接见证",
+          "next": "CB-S05-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S05-D5-A",
+      "speaker": "眼前所见",
+      "text": "换防会拖慢转运，却不至于让新军吏凭猜测收人。",
+      "next": "CB-S05-D5-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D5-B",
+      "speaker": "眼前所见",
+      "text": "过渡能快些，但要明确旧军吏留到最后一船。",
+      "next": "CB-S05-D5-AFTER",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "他终于把笔蘸满墨，写下自己愿意承担的部分。",
+      "next": "CB-S06",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S06",
+      "speaker": "眼前所见",
+      "text": "哨船回来得很急。一个人说看见曹军旗号，一个人说只看见灯。两人都没说谎，却未必在说同一条船。",
+      "next": "CB-S06-ASK",
+      "act": 2,
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D1",
+      "speaker": "斥候",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "CB-CLUE-06"
+      },
+      "text": "我俩回报差了半个时辰。你先听哪一段？岸边的人也在等。",
+      "scene": "06 江上侦候",
+      "place": "上游滩头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先按时刻排在图上",
+          "next": "CB-S06-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先让待渡伤卒撤离无遮蔽岸边",
+          "next": "CB-S06-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S06-D1-A",
+      "speaker": "眼前所见",
+      "text": "灯影可能随流移动，两个报告并未形成两支船队的证据。",
+      "next": "CB-S06-D1-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D1-B",
+      "speaker": "眼前所见",
+      "text": "人藏进芦棚后再核消息，装船队伍因此又散了一次。",
+      "next": "CB-S06-D1-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我请斥候各指自己的位置，不让他们互相替对方补话。",
+      "next": "CB-S06-D2",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D2",
+      "speaker": "斥候",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "CB-CLUE-06"
+      },
+      "text": "旗色像是看清了，字却看不见。这话要怎么报给营里？",
+      "scene": "06 江上侦候",
+      "place": "上游滩头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "记录看清与未看清的部分",
+          "next": "CB-S06-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "派熟悉船型的人随他再看",
+          "next": "CB-S06-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S06-D2-A",
+      "speaker": "眼前所见",
+      "text": "报告没有原先吓人，但军吏知道哪一项仍需复核。",
+      "next": "CB-S06-D2-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D2-B",
+      "speaker": "眼前所见",
+      "text": "确认来得慢一些，回报也多了桅杆与吃水的细节。",
+      "next": "CB-S06-D2-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "那面模糊的旗暂时没有被画成一个确定的敌军标记。",
+      "next": "CB-S06-D3",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D3",
+      "speaker": "斥候",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "CB-CLUE-06"
+      },
+      "text": "借那条快舟，我能靠近些看。可渡口说首渡也等着它。",
+      "scene": "06 江上侦候",
+      "place": "上游滩头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "拨船核查，再推迟首渡",
+          "next": "CB-S06-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "保留渡船，让岸上哨卒接力观察",
+          "next": "CB-S06-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S06-D3-A",
+      "speaker": "眼前所见",
+      "text": "渡卒抱怨失去好船，营里却能少赌一条未证实的消息。",
+      "next": "CB-S06-D3-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D3-B",
+      "speaker": "眼前所见",
+      "text": "不用停船，视野也有缺口；我把缺口一并报给军吏。",
+      "next": "CB-S06-D3-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "观察的人分开去了，两条路线都有人记住回报时限。",
+      "next": "CB-S06-D4",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D4",
+      "speaker": "逃难者",
+      "dialogue": {
+        "listener": "逃难者",
+        "clue": "CB-CLUE-06"
+      },
+      "text": "他们就在后面！我一路跑过来，实在走不动了。",
+      "scene": "06 江上侦候",
+      "place": "上游滩头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "问清他最后亲眼所见的位置",
+          "next": "CB-S06-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先给他水和落脚处，再请军吏问",
+          "next": "CB-S06-D4-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S06-D4-A",
+      "speaker": "眼前所见",
+      "text": "他说的是午后的追兵，此刻未必仍在同一处。",
+      "next": "CB-S06-D4-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D4-B",
+      "speaker": "眼前所见",
+      "text": "他不再急着证明自己有用，能慢慢说明路上的经历。",
+      "next": "CB-S06-D4-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我没有把求救当作假话，也没有把恐惧当作敌情坐标。",
+      "next": "CB-S06-D5",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D5",
+      "speaker": "斥候",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "CB-CLUE-06"
+      },
+      "text": "再探的人还没回。两边营里催问，要现在报险么？",
+      "scene": "06 江上侦候",
+      "place": "上游滩头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "报“发现疑船，尚未确认”",
+          "next": "CB-S06-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "报需暂缓首船，待一轮回信",
+          "next": "CB-S06-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S06-D5-A",
+      "speaker": "眼前所见",
+      "text": "两边加了哨，不至于误以为已经交战。",
+      "next": "CB-S06-D5-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D5-B",
+      "speaker": "眼前所见",
+      "text": "少了不确定情况下的暴露，却使候船人多等了一轮。",
+      "next": "CB-S06-D5-AFTER",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "回营的路上，我听见有人已经把疑船说成大军，连忙纠正。",
+      "next": "CB-S07",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S07",
+      "speaker": "眼前所见",
+      "text": "负责粮秣的军吏说，救人不能只算今晚。对岸接了伤卒，明早就得添饭，空船回来也要付工钱。粮册上的余数远没有旁人想的宽裕。",
+      "next": "CB-S07-ASK",
+      "act": 2,
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D1",
+      "speaker": "管粮军吏",
+      "dialogue": {
+        "listener": "管粮军吏",
+        "clue": "CB-CLUE-07"
+      },
+      "text": "先扣下船工明早的饭，伤兵今晚就少些。你看这缺口怎么办？",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按两日需求列出缺口再请拨补",
+          "next": "CB-S07-D1-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先给伤卒热粥，船工暂借干粮",
+          "next": "CB-S07-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S07-D1-A",
+      "speaker": "眼前所见",
+      "text": "数字不好看，却能让上营知道到底缺多少，而不是笼统催粮。",
+      "next": "CB-S07-D1-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D1-B",
+      "speaker": "眼前所见",
+      "text": "重伤者吃上热食，船工留下借粮数，下一日必须兑现。",
+      "next": "CB-S07-D1-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "伙头把锅重新架高，等我给出这一轮的实际人数。",
+      "next": "CB-S07-D2",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D2",
+      "speaker": "伙头",
+      "dialogue": {
+        "listener": "伙头",
+        "clue": "CB-CLUE-07"
+      },
+      "text": "这几袋湿透了，也算在完粮里。开不开？打开怕是更不够。",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "开袋复验，剔出霉坏部分",
+          "next": "CB-S07-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先挑可食部分做粥，不混进干粮",
+          "next": "CB-S07-D2-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S07-D2-A",
+      "speaker": "眼前所见",
+      "text": "账面余粮骤减，军吏不再能照旧承诺全部供应。",
+      "next": "CB-S07-D2-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D2-B",
+      "speaker": "眼前所见",
+      "text": "今晚能多供几碗，剩余湿粮仍要单独处理。",
+      "next": "CB-S07-D2-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "被筛出的粮放在另一块布上，没人再把两堆混称一批。",
+      "next": "CB-S07-D3",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D3",
+      "speaker": "运粮军士",
+      "dialogue": {
+        "listener": "运粮军士",
+        "clue": "CB-CLUE-07"
+      },
+      "text": "车上还能放人，可得卸两袋粮。你叫我先拉哪一样？",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "专车运粮，另找人扶伤卒",
+          "next": "CB-S07-D3-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "让最虚弱的人随车，少装两袋",
+          "next": "CB-S07-D3-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S07-D3-A",
+      "speaker": "眼前所见",
+      "text": "明日口粮较稳，转运的人手却更加吃紧。",
+      "next": "CB-S07-D3-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D3-B",
+      "speaker": "眼前所见",
+      "text": "两个人免走夜路，仓吏在缺额旁写下缘由。",
+      "next": "CB-S07-D3-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "车轮滚进泥里，推车的人发现多一袋少一袋都有分量。",
+      "next": "CB-S07-D4",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D4",
+      "speaker": "管粮军吏",
+      "dialogue": {
+        "listener": "管粮军吏",
+        "clue": "CB-CLUE-07"
+      },
+      "text": "对岸只给了张借粮条，写的何时还也含糊。这批粮发不发？",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "记明经手人与归还约定",
+          "next": "CB-S07-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请鲁肃随从见证紧急拨粮",
+          "next": "CB-S07-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S07-D4-A",
+      "speaker": "眼前所见",
+      "text": "借粮者犹豫后签了名，仓吏才敢继续发放。",
+      "next": "CB-S07-D4-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D4-B",
+      "speaker": "眼前所见",
+      "text": "文书稍后补齐，见证的人要一直留到交割结束。",
+      "next": "CB-S07-D4-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "粮袋离开仓门，账上的空白没有被当成已经解决。",
+      "next": "CB-S07-D5",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D5",
+      "speaker": "管粮军吏",
+      "dialogue": {
+        "listener": "管粮军吏",
+        "clue": "CB-CLUE-07"
+      },
+      "text": "备用粮分在两岸，还是先都放在这边？都得有人照看。",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按预计接收人数分配",
+          "next": "CB-S07-D5-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "主渡口集中备粮，随每船送一份",
+          "next": "CB-S07-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S07-D5-A",
+      "speaker": "眼前所见",
+      "text": "没有接到人之前，对岸仍得派船来取粮，多了一趟运输。",
+      "next": "CB-S07-D5-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D5-B",
+      "speaker": "眼前所见",
+      "text": "易于核对，却可能挤占伤卒的船位。",
+      "next": "CB-S07-D5-AFTER",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "军吏把粮袋染了小记号，免得到了岸上不知归谁。",
+      "next": "CB-S08",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S08",
+      "speaker": "眼前所见",
+      "text": "一条空舟漂进苇丛，船底留着一双小鞋。水手怕是诱饵，军医说若有人落水，每耽误一刻都不同。",
+      "next": "CB-S08-ASK",
+      "act": 2,
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D1",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-08"
+      },
+      "text": "上游还在喊。现在派人去，还是先登高看一眼？",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "派两名熟水性的水手沿岸搜寻",
+          "next": "CB-S08-D1-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先从高处观察两岸有无伏兵",
+          "next": "CB-S08-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S08-D1-A",
+      "speaker": "眼前所见",
+      "text": "有人开始呼喊回应，主渡口少了两只熟练的手。",
+      "next": "CB-S08-D1-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D1-B",
+      "speaker": "眼前所见",
+      "text": "视野较清楚后才出人，搜索已经晚了一会儿。",
+      "next": "CB-S08-D1-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把空舟系在显眼处，免得来寻的人以为东西也没了。",
+      "next": "CB-S08-D2",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D2",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-08"
+      },
+      "text": "包裹里这块布像军中的。光凭这个，能认出是哪边的人么？",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "不据此定敌我，先留作辨认",
+          "next": "CB-S08-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请两营军吏分别认布料",
+          "next": "CB-S08-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S08-D2-A",
+      "speaker": "眼前所见",
+      "text": "搜寻的人不再把所有求救者当作敌兵，仍保持戒备。",
+      "next": "CB-S08-D2-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D2-B",
+      "speaker": "眼前所见",
+      "text": "两边都说军民常有转用，这条线索不能独自定身份。",
+      "next": "CB-S08-D2-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "布摊在灯下，磨损的地方比印记还醒目。",
+      "next": "CB-S08-D3",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D3",
+      "speaker": "军医",
+      "dialogue": {
+        "listener": "军医",
+        "clue": "CB-CLUE-08"
+      },
+      "text": "这孩子又冷又怕，问地名也答不清。先让他歇下，还是找个听得懂口音的来？",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "交给妇人照看，稍后再问",
+          "next": "CB-S08-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请会当地口音的人陪着辨认",
+          "next": "CB-S08-D3-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S08-D3-A",
+      "speaker": "眼前所见",
+      "text": "孩子终于肯吃东西，先前答错的地名得以慢慢纠正。",
+      "next": "CB-S08-D3-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D3-B",
+      "speaker": "眼前所见",
+      "text": "他指向上游村落，搜寻范围缩小，但仍找不到家人。",
+      "next": "CB-S08-D3-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "有人把那双鞋送过来，孩子抱着鞋没有说话。",
+      "next": "CB-S08-D4",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D4",
+      "speaker": "军士",
+      "dialogue": {
+        "listener": "军士",
+        "clue": "CB-CLUE-08"
+      },
+      "text": "让孩子认一认船家，兴许就知道谁带他来的。你看呢？",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "只让他辨认，不当众指控",
+          "next": "CB-S08-D4-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先收集成年同行者的说法",
+          "next": "CB-S08-D4-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S08-D4-A",
+      "speaker": "眼前所见",
+      "text": "孩子认出一件衣服，却不认得穿衣的人；争吵没有被引成抓人。",
+      "next": "CB-S08-D4-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D4-B",
+      "speaker": "眼前所见",
+      "text": "问讯耽误了时间，却避免把孩子的惊慌当作证词。",
+      "next": "CB-S08-D4-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "船家把外衣搭在篙上，答应等核对完再走。",
+      "next": "CB-S08-D5",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D5",
+      "speaker": "照护军士",
+      "dialogue": {
+        "listener": "照护军士",
+        "clue": "CB-CLUE-08"
+      },
+      "text": "家人还没找到。孩子随有照料的人过江，还是留这里等？",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "随有照料者的伤卒船走",
+          "next": "CB-S08-D5-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "暂留本岸登记处等亲属",
+          "next": "CB-S08-D5-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S08-D5-A",
+      "speaker": "眼前所见",
+      "text": "名单多了照料人，对岸不至于只收到一个无人认领的孩子。",
+      "next": "CB-S08-D5-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D5-B",
+      "speaker": "眼前所见",
+      "text": "亲属容易找到他，但本岸若撤离还须有人专门带走。",
+      "next": "CB-S08-D5-AFTER",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把孩子的去处写在空舟旁的木片上，留给迟来的人看。",
+      "next": "CB-S09",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S09",
+      "speaker": "眼前所见",
+      "text": "两边的口信互相听来都像催促。一个说“请先发船”，另一个听成“由你承担”。传话人又怕被责怪，越解释越多。",
+      "next": "CB-S09-ASK",
+      "act": 3,
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D1",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-09"
+      },
+      "text": "他说是我们先答应的，我听到的可不是这话。你叫我们怎么认？",
+      "scene": "09 双营口信",
+      "place": "会面亭",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请他们各写原话再对读",
+          "next": "CB-S09-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先把今晚可做的事列成短单",
+          "next": "CB-S09-D1-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S09-D1-A",
+      "speaker": "眼前所见",
+      "text": "双方发现争的是后来加上的一句保证，原意并未完全冲突。",
+      "next": "CB-S09-D1-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D1-B",
+      "speaker": "眼前所见",
+      "text": "争执暂时放下，小单能执行；旧账仍留待之后核对。",
+      "next": "CB-S09-D1-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "亭里终于有人坐下来，笔尖比争声更响。",
+      "next": "CB-S09-D2",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D2",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-09"
+      },
+      "text": "若不先把这错认了，下一封信我怎么敢收？",
+      "scene": "09 双营口信",
+      "place": "会面亭",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请双方先确认同一份事实记录",
+          "next": "CB-S09-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "以共同救人开始，责任另案记录",
+          "next": "CB-S09-D2-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S09-D2-A",
+      "speaker": "眼前所见",
+      "text": "谁负责仍未定，但失误发生在哪一环已有共识。",
+      "next": "CB-S09-D2-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D2-B",
+      "speaker": "眼前所见",
+      "text": "今晚的工作先走起来，有人担心以后会被拖着不查。",
+      "next": "CB-S09-D2-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "我在两份纸上都写了日期，没有把争议偷偷抹掉。",
+      "next": "CB-S09-D3",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D3",
+      "speaker": "传令军士",
+      "dialogue": {
+        "listener": "传令军士",
+        "clue": "CB-CLUE-09"
+      },
+      "text": "他们肯借两个人，可问清了没有，来了听谁的，何时归队？",
+      "scene": "09 双营口信",
+      "place": "会面亭",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先定归还时间与指挥归属",
+          "next": "CB-S09-D3-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "按眼前任务借用，任务完即归队",
+          "next": "CB-S09-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S09-D3-A",
+      "speaker": "眼前所见",
+      "text": "调人慢了一刻，途中却不会有两个人同时下令。",
+      "next": "CB-S09-D3-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D3-B",
+      "speaker": "眼前所见",
+      "text": "救急较快，但每件任务都要重新说明边界。",
+      "next": "CB-S09-D3-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "被借出的军士问今晚听谁的，我们终于能回答名字。",
+      "next": "CB-S09-D4",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D4",
+      "speaker": "营中使者",
+      "dialogue": {
+        "listener": "营中使者",
+        "clue": "CB-CLUE-09"
+      },
+      "text": "军情不能跟船家细说，可他问清之前不肯解缆。这话怎么交代？",
+      "scene": "09 双营口信",
+      "place": "会面亭",
+      "choices": [
+        {
+          "id": "a",
+          "text": "只告知船家通行条件，不泄军情",
+          "next": "CB-S09-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请一个知情军吏随船负责说明",
+          "next": "CB-S09-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S09-D4-A",
+      "speaker": "眼前所见",
+      "text": "船家知道何时能走，不需要知道两营全部部署。",
+      "next": "CB-S09-D4-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D4-B",
+      "speaker": "眼前所见",
+      "text": "临场问题有人答，军吏也因此离开原本的岗位。",
+      "next": "CB-S09-D4-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "木亭外的候船人不再围上来，只等一项明确的放行信号。",
+      "next": "CB-S09-D5",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D5",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-09"
+      },
+      "text": "说定的先照办。若半夜又有变动，留谁在这里接话？",
+      "scene": "09 双营口信",
+      "place": "会面亭",
+      "choices": [
+        {
+          "id": "a",
+          "text": "双方各留一名联络人",
+          "next": "CB-S09-D5-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "只留一人，另一营定时派人来",
+          "next": "CB-S09-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S09-D5-A",
+      "speaker": "眼前所见",
+      "text": "两营都少了一人，却不用每次再找传话者。",
+      "next": "CB-S09-D5-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D5-B",
+      "speaker": "眼前所见",
+      "text": "人手省下了，临时变更可能要等到下一次联络。",
+      "next": "CB-S09-D5-AFTER",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "火盆烧成灰，留守的人把椅子挪到能看见渡口的地方。",
+      "next": "CB-S10",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S10",
+      "speaker": "眼前所见",
+      "text": "两盏灯隔江相望，看上去都比岸上试时暗。站在平地能认出的遮灯动作，船到水心便混在浪影里。",
+      "next": "CB-S10-ASK",
+      "act": 3,
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D1",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-10"
+      },
+      "text": "这一串遮灯的法子，浪一起来我就记混。能不能少些？",
+      "scene": "10 灯号试验",
+      "place": "背风河湾",
+      "choices": [
+        {
+          "id": "a",
+          "text": "减少种类，只留放行与暂停",
+          "next": "CB-S10-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "保留细分灯号，专派识号者随船",
+          "next": "CB-S10-D1-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S10-D1-A",
+      "speaker": "眼前所见",
+      "text": "动作容易辨认，其他消息仍须派人送达。",
+      "next": "CB-S10-D1-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D1-B",
+      "speaker": "眼前所见",
+      "text": "能传更多情况，识号者缺席时整套办法便难运转。",
+      "next": "CB-S10-D1-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "两岸的人各自复述了一遍，终于没有把同一动作说成相反意思。",
+      "next": "CB-S10-D2",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D2",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-10"
+      },
+      "text": "第二次闪灯全叫雾遮住了。现在折返，还是换近处再试？",
+      "scene": "10 灯号试验",
+      "place": "背风河湾",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按约定不明即停，先回近岸",
+          "next": "CB-S10-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "改到更近的狭口再试",
+          "next": "CB-S10-D2-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S10-D2-A",
+      "speaker": "眼前所见",
+      "text": "试舟绕了一趟，暴露出真正容易误认的一段水面。",
+      "next": "CB-S10-D2-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D2-B",
+      "speaker": "眼前所见",
+      "text": "认灯容易了，但停船与回转空间必须重算。",
+      "next": "CB-S10-D2-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "我们在草图上圈住雾最厚的位置，不再只记成功的一次。",
+      "next": "CB-S10-D3",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D3",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-10"
+      },
+      "text": "方才那盏是渔灯，我差点当成回号。下次怎么分？",
+      "scene": "10 灯号试验",
+      "place": "背风河湾",
+      "choices": [
+        {
+          "id": "a",
+          "text": "给军灯加遮罩和固定位置",
+          "next": "CB-S10-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "派对岸引舟到水心接应",
+          "next": "CB-S10-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S10-D3-A",
+      "speaker": "眼前所见",
+      "text": "灯不够亮，却多了能区别渔灯的条件。",
+      "next": "CB-S10-D3-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D3-B",
+      "speaker": "眼前所见",
+      "text": "有人引路更稳，来回耗用的小舟也增加了。",
+      "next": "CB-S10-D3-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "渔人听完解释，自愿把灯挪开一段，并未因此成了嫌犯。",
+      "next": "CB-S10-D4",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D4",
+      "speaker": "鲁肃随从",
+      "dialogue": {
+        "listener": "鲁肃随从",
+        "clue": "CB-CLUE-10"
+      },
+      "text": "这一趟试完了，我能回报两岸都认得灯号了吗？",
+      "scene": "10 灯号试验",
+      "place": "背风河湾",
+      "choices": [
+        {
+          "id": "a",
+          "text": "只报告这一趟试验结果",
+          "next": "CB-S10-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请两岸同时各派人回报",
+          "next": "CB-S10-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S10-D4-A",
+      "speaker": "眼前所见",
+      "text": "他还须等另一边确认，避免一岸宣布而另一岸不知。",
+      "next": "CB-S10-D4-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D4-B",
+      "speaker": "眼前所见",
+      "text": "多用两名脚力，营里很快收到相互对应的消息。",
+      "next": "CB-S10-D4-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "记录上第一次出现两边都能认出的同一时刻。",
+      "next": "CB-S10-D5",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D5",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-10"
+      },
+      "text": "试舟带回一个生面孔，说是送回札的。让他进候船区，还是请军吏出来？",
+      "scene": "10 灯号试验",
+      "place": "背风河湾",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先核查来由再让他入候船区",
+          "next": "CB-S10-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "让他在灯下候着，请接收军吏出来",
+          "next": "CB-S10-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S10-D5-A",
+      "speaker": "眼前所见",
+      "text": "陌生人是对岸递回札的军士，耽误片刻后仍完成交接。",
+      "next": "CB-S10-D5-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D5-B",
+      "speaker": "眼前所见",
+      "text": "候船区未被打断，军吏得亲自确认这次额外载人。",
+      "next": "CB-S10-D5-AFTER",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "送回札的军士站到灯下，伸手解开护着纸的油布。",
+      "next": "CB-S11",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S11",
+      "speaker": "眼前所见",
+      "text": "帐内谈的是更大的事：是否共同迎战曹军。有人怕降了也不能保全，有人怕打了先失家口。我送来的只是渡口记录，不能替整场战争作保证。",
+      "next": "CB-S11-ASK",
+      "act": 3,
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D1",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-11"
+      },
+      "text": "两边都肯发船，这仗还有什么可怕的？不如报个联军必胜，壮壮士气。",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "说明渡江只证明这套交接能运转",
+          "next": "CB-S11-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "用实办之事支持继续合作，不许诺胜负",
+          "next": "CB-S11-D1-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S11-D1-A",
+      "speaker": "眼前所见",
+      "text": "他嫌话不够壮气，鲁肃却留下了这份有边界的说明。",
+      "next": "CB-S11-D1-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D1-B",
+      "speaker": "眼前所见",
+      "text": "帐里有人点头，至少争论有了共同做成的一件事。",
+      "next": "CB-S11-D1-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "鲁肃让人收下渡口的回札，转身继续听帐里的争论。",
+      "next": "CB-S11-D2",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D2",
+      "speaker": "军士",
+      "dialogue": {
+        "listener": "军士",
+        "clue": "CB-CLUE-11"
+      },
+      "text": "若上头最后议和，我们这些跟来的家人，又往哪里去？",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "把安置问题交给明确的负责军吏",
+          "next": "CB-S11-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先为家眷留出一批临时船位",
+          "next": "CB-S11-D2-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S11-D2-A",
+      "speaker": "眼前所见",
+      "text": "士卒能去问具体的人，不必从谣言里猜去处。",
+      "next": "CB-S11-D2-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D2-B",
+      "speaker": "眼前所见",
+      "text": "眼前安心了，运军粮的船位相应减少。",
+      "next": "CB-S11-D2-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "营外开始有人登记家口，登记不等于承诺永久安置。",
+      "next": "CB-S11-D3",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D3",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-11"
+      },
+      "text": "他们不肯写求援，我们也不肯。两个名头争到现在，信还怎么发？",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "让文书并列写双方安排",
+          "next": "CB-S11-D3-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先不争称谓，把共同任务写在首行",
+          "next": "CB-S11-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S11-D3-A",
+      "speaker": "眼前所见",
+      "text": "两边都有名字，没有谁被写成只等施舍的一方。",
+      "next": "CB-S11-D3-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D3-B",
+      "speaker": "眼前所见",
+      "text": "文书容易发出，正式称谓仍需日后补定。",
+      "next": "CB-S11-D3-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "那封未封口的信终于能封起来，封泥上留下两处印。",
+      "next": "CB-S11-D4",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D4",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-11"
+      },
+      "text": "渡口先前那几处争执，还写进去么？只报如今能走，省得又起口角。",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "保留受阻原因和修正办法",
+          "next": "CB-S11-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "主报写现状，附页保存争议",
+          "next": "CB-S11-D4-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S11-D4-A",
+      "speaker": "眼前所见",
+      "text": "读者会知道过程并不顺利，也知道下次该查什么。",
+      "next": "CB-S11-D4-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D4-B",
+      "speaker": "眼前所见",
+      "text": "主报简短，附页仍可供追责与复盘，不必让传言填空。",
+      "next": "CB-S11-D4-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我将两页用线串起，防止只传了好看的那一页。",
+      "next": "CB-S11-D5",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D5",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-11"
+      },
+      "text": "渡口还有不少事。你愿留下盯着，还是回两边催人来接手？",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐",
+      "choices": [
+        {
+          "id": "a",
+          "text": "留下做交接，避免换人再失细节",
+          "next": "CB-S11-D5-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "回两营催足人手，让军吏接替",
+          "next": "CB-S11-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S11-D5-A",
+      "speaker": "眼前所见",
+      "text": "我不能旁听后续军议，却能盯住已经许下的事。",
+      "next": "CB-S11-D5-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D5-B",
+      "speaker": "眼前所见",
+      "text": "有人开始接我的工作，移交必须说清那些未完成的条件。",
+      "next": "CB-S11-D5-AFTER",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "帐内的地图又展开了，我的路仍沿着江岸。",
+      "next": "CB-S12",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S12",
+      "speaker": "眼前所见",
+      "text": "船户带来几条小船，也带来孩子和借据。他们不是不肯帮，只怕船走了，明年一家人的生计也跟着走了。",
+      "next": "CB-S12-ASK",
+      "act": 3,
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D1",
+      "speaker": "军士",
+      "dialogue": {
+        "listener": "军士",
+        "clue": "CB-CLUE-12"
+      },
+      "text": "一条条写下去，灯都快烧完了。船户能不能推个人来，一起核？",
+      "scene": "12 民船征用",
+      "place": "船户小院",
+      "choices": [
+        {
+          "id": "a",
+          "text": "逐船写船主与现有损伤",
+          "next": "CB-S12-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "由船户推一人总记，随船核对",
+          "next": "CB-S12-D1-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S12-D1-A",
+      "speaker": "眼前所见",
+      "text": "多费一盏灯油，回来时能分清旧损新损。",
+      "next": "CB-S12-D1-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D1-B",
+      "speaker": "眼前所见",
+      "text": "军吏省了时间，船户代表也承担起不能漏人的压力。",
+      "next": "CB-S12-D1-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "一位老人摸着船舷，把去年补过的地方指给记账人看。",
+      "next": "CB-S12-D2",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D2",
+      "speaker": "船户",
+      "dialogue": {
+        "listener": "船户",
+        "clue": "CB-CLUE-12"
+      },
+      "text": "船钱先付清，我才肯把大船交出去。眼下付不了，你打算怎么借？",
+      "scene": "12 民船征用",
+      "place": "船户小院",
+      "choices": [
+        {
+          "id": "a",
+          "text": "约定分段支付并写清归还时限",
+          "next": "CB-S12-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先借他一条，剩余等正式拨款",
+          "next": "CB-S12-D2-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S12-D2-A",
+      "speaker": "眼前所见",
+      "text": "他仍不满意，但没有再把船拖回院里。",
+      "next": "CB-S12-D2-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D2-B",
+      "speaker": "眼前所见",
+      "text": "能立即多一条船，后续运力不能再按原承诺计算。",
+      "next": "CB-S12-D2-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "算盘拨完，旁边小船主也问自己的工钱如何算。",
+      "next": "CB-S12-D3",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D3",
+      "speaker": "木匠",
+      "dialogue": {
+        "listener": "木匠",
+        "clue": "CB-CLUE-12"
+      },
+      "text": "这船能修，可赶不上头一批。修它，还是先拆木料补那条大船？",
+      "scene": "12 民船征用",
+      "place": "船户小院",
+      "choices": [
+        {
+          "id": "a",
+          "text": "让木匠修后再参加第二批",
+          "next": "CB-S12-D3-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先拆可用木料修另一条大船",
+          "next": "CB-S12-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S12-D3-A",
+      "speaker": "眼前所见",
+      "text": "首渡更少，第二批却不必一直挤在几条旧船上。",
+      "next": "CB-S12-D3-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D3-B",
+      "speaker": "眼前所见",
+      "text": "坏船暂时不能归还，船主要求把拆掉的东西逐件记下。",
+      "next": "CB-S12-D3-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "木屑落满岸边，我把实际能用的船数重新告诉渡卒。",
+      "next": "CB-S12-D4",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D4",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-12"
+      },
+      "text": "任务听军里的，可水路得听我们的。若两边说的不一样，谁来领船？",
+      "scene": "12 民船征用",
+      "place": "船户小院",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请军吏定任务，水手定安全航法",
+          "next": "CB-S12-D4-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "安排熟水军士与船家共同领航",
+          "next": "CB-S12-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S12-D4-A",
+      "speaker": "眼前所见",
+      "text": "军令保住目标，熟水的人也不必奉命走明显危险的浅滩。",
+      "next": "CB-S12-D4-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D4-B",
+      "speaker": "眼前所见",
+      "text": "双方有人相互核对，争议时仍须停下来说明。",
+      "next": "CB-S12-D4-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "篙尖试到石头，最先改变航向的仍是站在船头的人。",
+      "next": "CB-S12-D5",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D5",
+      "speaker": "船户",
+      "dialogue": {
+        "listener": "船户",
+        "clue": "CB-CLUE-12"
+      },
+      "text": "这家就剩一条船了。征去以后，村里日常过江也得等你们。",
+      "scene": "12 民船征用",
+      "place": "船户小院",
+      "choices": [
+        {
+          "id": "a",
+          "text": "留下这条船，去找可轮换的船户",
+          "next": "CB-S12-D5-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "与船主约定短借一趟并优先归还",
+          "next": "CB-S12-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S12-D5-A",
+      "speaker": "眼前所见",
+      "text": "少了一份运力，村里至少还有日常往返的路。",
+      "next": "CB-S12-D5-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D5-B",
+      "speaker": "眼前所见",
+      "text": "今晚多运一船，能否守信要看回程是否准时。",
+      "next": "CB-S12-D5-AFTER",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "老人没有道谢，只把归还时刻又问了一遍。",
+      "next": "CB-S13",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S13",
+      "speaker": "眼前所见",
+      "text": "第二份回令送来时，接收地点与第一份不同。递信者说后来的当然为准，可两封信的签押时间竟写成一样。",
+      "next": "CB-S13-ASK",
+      "act": 4,
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D1",
+      "speaker": "递信军士",
+      "dialogue": {
+        "listener": "递信军士",
+        "clue": "CB-CLUE-13"
+      },
+      "text": "后来的这封才该作准，另一封怕是假的。还要等什么？",
+      "scene": "13 回令错页",
+      "place": "接报案前",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先封存两封原件，请签发者核对",
+          "next": "CB-S13-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把冲突逐项抄出，派两人分头询问",
+          "next": "CB-S13-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S13-D1-A",
+      "speaker": "眼前所见",
+      "text": "没人被立即定罪，渡船却须暂停等答复。",
+      "next": "CB-S13-D1-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D1-B",
+      "speaker": "眼前所见",
+      "text": "核对较快，原件仍留案上可查，不能被人顺手改写。",
+      "next": "CB-S13-D1-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我在两封信的角上分别做记号，不让它们再次混在一起。",
+      "next": "CB-S13-D2",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D2",
+      "speaker": "传令军吏",
+      "dialogue": {
+        "listener": "传令军吏",
+        "clue": "CB-CLUE-13"
+      },
+      "text": "问清了，有一封原是草稿。抄出去的几份，先追回哪边？",
+      "scene": "13 回令错页",
+      "place": "接报案前",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请军吏注明作废并通知所有抄件",
+          "next": "CB-S13-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先通知已准备开船的两处值房",
+          "next": "CB-S13-D2-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S13-D2-A",
+      "speaker": "眼前所见",
+      "text": "错误不再沿抄件继续传，人手却要跑更多地方。",
+      "next": "CB-S13-D2-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D2-B",
+      "speaker": "眼前所见",
+      "text": "最急的风险止住了，其他抄件仍须随后追回。",
+      "next": "CB-S13-D2-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "草稿没有被烧掉，它留在册里说明误传从何处开始。",
+      "next": "CB-S13-D3",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D3",
+      "speaker": "抄写人",
+      "dialogue": {
+        "listener": "抄写人",
+        "clue": "CB-CLUE-13"
+      },
+      "text": "是我拿错了，可我也是奉命来取。能不能别只记我的名字？",
+      "scene": "13 回令错页",
+      "place": "接报案前",
+      "choices": [
+        {
+          "id": "a",
+          "text": "记录经手过程，不夸大他的责任",
+          "next": "CB-S13-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请主管当面听他说明，再决定如何记",
+          "next": "CB-S13-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S13-D3-A",
+      "speaker": "眼前所见",
+      "text": "他承认接过未封口的信，帮助找到了另外两份抄本。",
+      "next": "CB-S13-D3-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D3-B",
+      "speaker": "眼前所见",
+      "text": "事情没有私下隐去，抄写人也有机会说明所受命令。",
+      "next": "CB-S13-D3-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "他把剩下的纸卷抱来，里面有我们还不知道的一份副本。",
+      "next": "CB-S13-D4",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D4",
+      "speaker": "传令军吏",
+      "dialogue": {
+        "listener": "传令军吏",
+        "clue": "CB-CLUE-13"
+      },
+      "text": "对岸已经照旧埠安排人了，新回札写的却是另一处。先通知谁停？",
+      "scene": "13 回令错页",
+      "place": "接报案前",
+      "choices": [
+        {
+          "id": "a",
+          "text": "派快舟先止住接岸队伍",
+          "next": "CB-S13-D4-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "通知本岸改走已核准地点，再补告对岸",
+          "next": "CB-S13-D4-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S13-D4-A",
+      "speaker": "眼前所见",
+      "text": "两岸暂时都停了，至少不会一船到空岸、一队等空船。",
+      "next": "CB-S13-D4-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D4-B",
+      "speaker": "眼前所见",
+      "text": "本岸先能准备，对岸可能多走一段路才能归位。",
+      "next": "CB-S13-D4-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "熟悉水路的人重新看图，指出改岸后少了哪处避风湾。",
+      "next": "CB-S13-D5",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D5",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-13"
+      },
+      "text": "这一回找着了。下一封还从这案上拿，怎防再把草稿带走？",
+      "scene": "13 回令错页",
+      "place": "接报案前",
+      "choices": [
+        {
+          "id": "a",
+          "text": "签押前后分放两匣，并登记编号",
+          "next": "CB-S13-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "每封加一张交付单，由取信者复读",
+          "next": "CB-S13-D5-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S13-D5-A",
+      "speaker": "眼前所见",
+      "text": "手续多了一步，拿信的人能直接辨认哪一匣可以发。",
+      "next": "CB-S13-D5-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D5-B",
+      "speaker": "眼前所见",
+      "text": "不用新匣子，却依赖每个交接者真的读完。",
+      "next": "CB-S13-D5-AFTER",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把空匣推到案边，等下一名递信人伸手时能看清标签。",
+      "next": "CB-S14",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S14",
+      "speaker": "眼前所见",
+      "text": "预定时刻已过，首船没有回来。水面没有火，岸上也听不见呼救。每个人都在解释沉默，解释却越说越像自己最怕的事。",
+      "next": "CB-S14-ASK",
+      "act": 4,
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D1",
+      "speaker": "家属",
+      "dialogue": {
+        "listener": "家属",
+        "clue": "CB-CLUE-14"
+      },
+      "text": "船到现在没回，叫我们怎么等？快派人去找啊！",
+      "scene": "14 失联的首船",
+      "place": "望江土台",
+      "choices": [
+        {
+          "id": "a",
+          "text": "派轻舟沿近岸搜索，不让大队跟进",
+          "next": "CB-S14-D1-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先用约定灯号询问，再安排搜索",
+          "next": "CB-S14-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S14-D1-A",
+      "speaker": "眼前所见",
+      "text": "搜索开始，后船仍被拦住，家属的不安没有立刻消失。",
+      "next": "CB-S14-D1-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D1-B",
+      "speaker": "眼前所见",
+      "text": "对岸可能只是耽搁；若毫无回应，搜索也已有准备。",
+      "next": "CB-S14-D1-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我请人把搜索者姓名记下，不能救一船又丢另一船。",
+      "next": "CB-S14-D2",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D2",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-14"
+      },
+      "text": "江上漂来这块板。要不要先拿给家属看？",
+      "scene": "14 失联的首船",
+      "place": "望江土台",
+      "choices": [
+        {
+          "id": "a",
+          "text": "核对材质与船上缺口再报",
+          "next": "CB-S14-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先收起木板，免得岸边传成沉船",
+          "next": "CB-S14-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S14-D2-A",
+      "speaker": "眼前所见",
+      "text": "木板不像首船的船舷，暂时不能拿它宣告噩耗。",
+      "next": "CB-S14-D2-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D2-B",
+      "speaker": "眼前所见",
+      "text": "谣言少了一件凭据，但核对工作仍得有人继续做。",
+      "next": "CB-S14-D2-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "一个妇人认得木板上的旧钉孔，指出它来自废弃码头。",
+      "next": "CB-S14-D3",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D3",
+      "speaker": "军士",
+      "dialogue": {
+        "listener": "军士",
+        "clue": "CB-CLUE-14"
+      },
+      "text": "认灯号的人也在那条船上。后面的船若还要走，谁来认？",
+      "scene": "14 失联的首船",
+      "place": "望江土台",
+      "choices": [
+        {
+          "id": "a",
+          "text": "准备另一名识号者接替，复练一遍",
+          "next": "CB-S14-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请对岸派引舟，暂用面对面交接",
+          "next": "CB-S14-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S14-D3-A",
+      "speaker": "眼前所见",
+      "text": "后续不再依赖同一人，首船仍须找回来。",
+      "next": "CB-S14-D3-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D3-B",
+      "speaker": "眼前所见",
+      "text": "浪费了往返时间，却减少无人识号时的误判。",
+      "next": "CB-S14-D3-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "替补军士第一次在水面试灯，发现自己也会认错一次。",
+      "next": "CB-S14-D4",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D4",
+      "speaker": "搜索水手",
+      "dialogue": {
+        "listener": "搜索水手",
+        "clue": "CB-CLUE-14"
+      },
+      "text": "找到了，搁在浅滩。人还在船上，是先接人，还是先合力拖船？",
+      "scene": "14 失联的首船",
+      "place": "望江土台",
+      "choices": [
+        {
+          "id": "a",
+          "text": "拨船先把伤卒转走",
+          "next": "CB-S14-D4-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "集中水手把船拖离浅滩",
+          "next": "CB-S14-D4-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S14-D4-A",
+      "speaker": "眼前所见",
+      "text": "首船还困着，船上的人先到了安全处。",
+      "next": "CB-S14-D4-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D4-B",
+      "speaker": "眼前所见",
+      "text": "船和人能一起回来，拖船期间伤卒还要受一会儿冷。",
+      "next": "CB-S14-D4-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "船家回来时嗓子哑了，他只说自己不敢在雾里乱动。",
+      "next": "CB-S14-D5",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D5",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-14"
+      },
+      "text": "这一趟迟了这么久，册上是不是记个贻误？",
+      "scene": "14 失联的首船",
+      "place": "望江土台",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先查航线与接岸安排再定责任",
+          "next": "CB-S14-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先恢复转运，把经过交专人记录",
+          "next": "CB-S14-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S14-D5-A",
+      "speaker": "眼前所见",
+      "text": "事后仍可能受罚，但其他船家愿意如实报告险情。",
+      "next": "CB-S14-D5-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D5-B",
+      "speaker": "眼前所见",
+      "text": "不再耽搁后队，责任核查也有了完整材料。",
+      "next": "CB-S14-D5-AFTER",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "我在首船后面写下返回时刻，没有把迟到写成失踪。",
+      "next": "CB-S15",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S15",
+      "speaker": "眼前所见",
+      "text": "渡口确实有人等着，岸上却没有足够的遮蔽。接收军吏说只听说来十个人，不知道还带伤病和家眷。",
+      "next": "CB-S15-ASK",
+      "act": 4,
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D1",
+      "speaker": "接岸军吏",
+      "dialogue": {
+        "listener": "接岸军吏",
+        "clue": "CB-CLUE-15"
+      },
+      "text": "第一批才上岸，后船又来了。这里摆不下，叫哪边先停？",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点",
+      "choices": [
+        {
+          "id": "a",
+          "text": "暂停下一批放行，先扩接收处",
+          "next": "CB-S15-D1-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把轻伤者引到临时棚，重伤留近岸",
+          "next": "CB-S15-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S15-D1-A",
+      "speaker": "眼前所见",
+      "text": "本岸又挤起来，对岸却不必把人直接放在湿地上。",
+      "next": "CB-S15-D1-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D1-B",
+      "speaker": "眼前所见",
+      "text": "接收能继续，照料者被分成两处，需要重新清点。",
+      "next": "CB-S15-D1-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "两岸终于拿同一份人数核对，而不是各自喊“还有一船”。",
+      "next": "CB-S15-D2",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D2",
+      "speaker": "军医",
+      "dialogue": {
+        "listener": "军医",
+        "clue": "CB-CLUE-15"
+      },
+      "text": "这屋里能安置人，可屋主不在。找人作个见证，还是先只用屋檐？",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点",
+      "choices": [
+        {
+          "id": "a",
+          "text": "请村中见证人登记借用",
+          "next": "CB-S15-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "只用屋檐，先搭临时棚",
+          "next": "CB-S15-D2-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S15-D2-A",
+      "speaker": "眼前所见",
+      "text": "屋门打开了，屋内物件逐项封记，避免日后谁也说不清。",
+      "next": "CB-S15-D2-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D2-B",
+      "speaker": "眼前所见",
+      "text": "少扰屋主，却需要更多木料和守夜照看。",
+      "next": "CB-S15-D2-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "军医把灯放在干处，终于能看清伤口颜色。",
+      "next": "CB-S15-D3",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D3",
+      "speaker": "接岸军吏",
+      "dialogue": {
+        "listener": "接岸军吏",
+        "clue": "CB-CLUE-15"
+      },
+      "text": "这孩子不在名单上。是谁送来的，接下来交给谁？",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点",
+      "choices": [
+        {
+          "id": "a",
+          "text": "说明身份未明，列入临时照护名册",
+          "next": "CB-S15-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请本岸照料者随船过来再交接",
+          "next": "CB-S15-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S15-D3-A",
+      "speaker": "眼前所见",
+      "text": "他同意接收，另派人继续寻找家属，不将孩子算作军士。",
+      "next": "CB-S15-D3-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D3-B",
+      "speaker": "眼前所见",
+      "text": "孩子有熟人陪伴，本岸少了一名帮手。",
+      "next": "CB-S15-D3-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "这次交接写了接收者的名字，不再只留“人已到”。",
+      "next": "CB-S15-D4",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D4",
+      "speaker": "军医",
+      "dialogue": {
+        "listener": "军医",
+        "clue": "CB-CLUE-15"
+      },
+      "text": "药和帮手得跟上。我想让下一船先送这些，人再缓一缓。",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先送药材与照料者，再送下一批",
+          "next": "CB-S15-D4-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "每船分带少量药材，维持人次",
+          "next": "CB-S15-D4-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S15-D4-A",
+      "speaker": "眼前所见",
+      "text": "等待的人觉得被耽搁，到岸的人却能立即换药。",
+      "next": "CB-S15-D4-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D4-B",
+      "speaker": "眼前所见",
+      "text": "药不易一次齐全，但转运没有完全停下。",
+      "next": "CB-S15-D4-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "两边的军医开始直接交换短札，少了中间几层转述。",
+      "next": "CB-S15-D5",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D5",
+      "speaker": "接岸军吏",
+      "dialogue": {
+        "listener": "接岸军吏",
+        "clue": "CB-CLUE-15"
+      },
+      "text": "照眼前的棚子和人手，今夜最多再接两船。余下的怎么说？",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点",
+      "choices": [
+        {
+          "id": "a",
+          "text": "接受上限，通知本岸安排留宿",
+          "next": "CB-S15-D5-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请两营另拨棚料，争取加开接收点",
+          "next": "CB-S15-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S15-D5-A",
+      "speaker": "眼前所见",
+      "text": "没过江的人有了去处，不再站在岸边等一个不存在的船位。",
+      "next": "CB-S15-D5-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D5-B",
+      "speaker": "眼前所见",
+      "text": "有机会再收一批，若棚料不到就必须撤回承诺。",
+      "next": "CB-S15-D5-AFTER",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "我在回札上写的是已能接收的数，不是希望能接收的数。",
+      "next": "CB-S16",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S16",
+      "speaker": "眼前所见",
+      "text": "风向改变，大船来回比预计慢。运粮军士要求优先，渡卒说再等下去，伤卒会把整个夜晚耗在江边。",
+      "next": "CB-S16-ASK",
+      "act": 4,
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D1",
+      "speaker": "运粮军士",
+      "dialogue": {
+        "listener": "运粮军士",
+        "clue": "CB-CLUE-16"
+      },
+      "text": "空船总算回来了，粮等着装，那边又说先抬人。这一趟给谁？",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "划定交替船次，不准临时插队",
+          "next": "CB-S16-D1-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先送急需照料者，粮船改走另一泊位",
+          "next": "CB-S16-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S16-D1-A",
+      "speaker": "眼前所见",
+      "text": "双方都不满意，却知道下一趟何时轮到自己。",
+      "next": "CB-S16-D1-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D1-B",
+      "speaker": "眼前所见",
+      "text": "救人快了，另一个泊位需要加派守军和装卸手。",
+      "next": "CB-S16-D1-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "争夺缆绳的人松开手，转而来问各自的名单。",
+      "next": "CB-S16-D2",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D2",
+      "speaker": "水手",
+      "dialogue": {
+        "listener": "水手",
+        "clue": "CB-CLUE-16"
+      },
+      "text": "逆风又载得深，我不敢这么撑出去。减些粮，还是另分小船？",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "减载粮袋，分两趟运",
+          "next": "CB-S16-D2-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把部分粮转给小船沿岸送",
+          "next": "CB-S16-D2-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S16-D2-A",
+      "speaker": "眼前所见",
+      "text": "粮要晚到，水手不必冒险硬撑。",
+      "next": "CB-S16-D2-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D2-B",
+      "speaker": "眼前所见",
+      "text": "总量未减，小船回程与守备安排更加复杂。",
+      "next": "CB-S16-D2-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "船身抬高一些，离岸时终于没有再次碰底。",
+      "next": "CB-S16-D3",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D3",
+      "speaker": "船工",
+      "dialogue": {
+        "listener": "船工",
+        "clue": "CB-CLUE-16"
+      },
+      "text": "手都握不住桨了。让我们换一班，或找熟水的来搭把手吧。",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "停一船轮换休息",
+          "next": "CB-S16-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "拨军中熟水者与船工混编",
+          "next": "CB-S16-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S16-D3-A",
+      "speaker": "眼前所见",
+      "text": "眼前运力下降，后半夜仍有人能稳住船。",
+      "next": "CB-S16-D3-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D3-B",
+      "speaker": "眼前所见",
+      "text": "船不必全停，新旧搭档要重新熟悉号令。",
+      "next": "CB-S16-D3-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把休息的人从可用水手数里划出，免得账上仍当他能出船。",
+      "next": "CB-S16-D4",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D4",
+      "speaker": "渡卒",
+      "dialogue": {
+        "listener": "渡卒",
+        "clue": "CB-CLUE-16"
+      },
+      "text": "趁这阵风，把后面的船一齐放出去，能省不少工夫。你看行么？",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按对岸余位分批出发",
+          "next": "CB-S16-D4-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先通知对岸加开泊位再集中放船",
+          "next": "CB-S16-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S16-D4-A",
+      "speaker": "眼前所见",
+      "text": "错过一阵好风，避免所有船同时挤向接收点。",
+      "next": "CB-S16-D4-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D4-B",
+      "speaker": "眼前所见",
+      "text": "若确认赶得上，能快送一批；确认未到便不能解缆。",
+      "next": "CB-S16-D4-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "渡卒盯着对岸灯光，第一次没有只盯江上的风。",
+      "next": "CB-S16-D5",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D5",
+      "speaker": "伙头",
+      "dialogue": {
+        "listener": "伙头",
+        "clue": "CB-CLUE-16"
+      },
+      "text": "最后这车粮可别都发走。守到明早的人，锅里还得有东西。",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按守夜人数留足，再发余粮",
+          "next": "CB-S16-D5-A",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请对岸回船带回熟食，换发更多原粮",
+          "next": "CB-S16-D5-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S16-D5-A",
+      "speaker": "眼前所见",
+      "text": "对岸拿到的少些，本岸不会在天亮前断炊。",
+      "next": "CB-S16-D5-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D5-B",
+      "speaker": "眼前所见",
+      "text": "两岸互相依赖更深，一趟回船误时便会影响吃饭。",
+      "next": "CB-S16-D5-AFTER",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "伙头抬起锅盖，问我们明早还会不会回来。",
+      "next": "CB-S17",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S17",
+      "speaker": "眼前所见",
+      "text": "一名穿旧军衣的人被扣在栅边。有人认出他曾在北岸服役，有人说他只是被裹挟。守军想赶快定案，免得夜里再起乱子。",
+      "next": "CB-S17-ASK",
+      "act": 5,
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D1",
+      "speaker": "被扣者",
+      "dialogue": {
+        "listener": "被扣者",
+        "clue": "CB-CLUE-17"
+      },
+      "text": "我就想带母亲过江。你们去问，她还在芦棚里！",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房",
+      "choices": [
+        {
+          "id": "a",
+          "text": "分别核问来路、同行人和所带物件",
+          "next": "CB-S17-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先让人找到他所说的母亲",
+          "next": "CB-S17-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S17-D1-A",
+      "speaker": "眼前所见",
+      "text": "说法有两处不合，需要再问；至少不必靠一件旧衣定生死。",
+      "next": "CB-S17-D1-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D1-B",
+      "speaker": "眼前所见",
+      "text": "若能相认可核部分来历，仍不能免去必要查验。",
+      "next": "CB-S17-D1-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "他指向芦棚时，守军把长矛收低了一些，却没有放人。",
+      "next": "CB-S17-D2",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D2",
+      "speaker": "守营军士",
+      "dialogue": {
+        "listener": "守营军士",
+        "clue": "CB-CLUE-17"
+      },
+      "text": "他身上搜出这张图，画着渡口。你看这些记号是什么？",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房",
+      "choices": [
+        {
+          "id": "a",
+          "text": "核对图上公开道路与秘密部署",
+          "next": "CB-S17-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请他当面解释每个记号",
+          "next": "CB-S17-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S17-D2-A",
+      "speaker": "眼前所见",
+      "text": "图只画了市集旧路，没有军中最新泊位，不能直接说是军图。",
+      "next": "CB-S17-D2-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D2-B",
+      "speaker": "眼前所见",
+      "text": "有些记号是借宿处，他说不清的一处仍被单独标出。",
+      "next": "CB-S17-D2-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把“可疑”二字写在待核栏，没有写成既定罪名。",
+      "next": "CB-S17-D3",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D3",
+      "speaker": "军士",
+      "dialogue": {
+        "listener": "军士",
+        "clue": "CB-CLUE-17"
+      },
+      "text": "我收过他的钱，可卖的是旧鞋。你们不能把这也说成通敌。",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房",
+      "choices": [
+        {
+          "id": "a",
+          "text": "让双方说明钱款用途并留凭据",
+          "next": "CB-S17-D3-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请不涉此事的军吏接手询问",
+          "next": "CB-S17-D3-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S17-D3-A",
+      "speaker": "眼前所见",
+      "text": "原来买过旧鞋，是否另有交易仍需继续核对。",
+      "next": "CB-S17-D3-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D3-B",
+      "speaker": "眼前所见",
+      "text": "减少了相互包庇的嫌疑，案件也不能立刻结束。",
+      "next": "CB-S17-D3-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "值房里换了一个提问的人，旧记录没有被带走。",
+      "next": "CB-S17-D4",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D4",
+      "speaker": "守营军士",
+      "dialogue": {
+        "listener": "守营军士",
+        "clue": "CB-CLUE-17"
+      },
+      "text": "人还没问清，船就要满了。他和家属怎么安排？",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房",
+      "choices": [
+        {
+          "id": "a",
+          "text": "暂缓本人，先安置其家属",
+          "next": "CB-S17-D4-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "在看护下同船转交对岸继续核实",
+          "next": "CB-S17-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S17-D4-A",
+      "speaker": "眼前所见",
+      "text": "家属可以得到照料，他留在值房等结果，不必连坐断食。",
+      "next": "CB-S17-D4-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D4-B",
+      "speaker": "眼前所见",
+      "text": "不耽误与家属同行，但交接文书必须说明限制。",
+      "next": "CB-S17-D4-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "我听见他问何时能再见母亲，只能告诉他确切的交接去处。",
+      "next": "CB-S17-D5",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D5",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-17"
+      },
+      "text": "外头越传越难听，总得给个说法。眼下查到的，能说哪些？",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房",
+      "choices": [
+        {
+          "id": "a",
+          "text": "只公布已核实事实与待办事项",
+          "next": "CB-S17-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "由双方军吏共同向各自营中说明",
+          "next": "CB-S17-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S17-D5-A",
+      "speaker": "眼前所见",
+      "text": "围观者未听到痛快的定罪，却知道不是暗中放走。",
+      "next": "CB-S17-D5-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D5-B",
+      "speaker": "眼前所见",
+      "text": "解释较慢，消息不易变成某一营偏袒自己人。",
+      "next": "CB-S17-D5-AFTER",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "散去的人仍有议论，但谣言终于有了可对照的记录。",
+      "next": "CB-S18",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S18",
+      "speaker": "眼前所见",
+      "text": "接收点的回信到来时，名单还剩一大截。天亮前未必人人能走，留下的人必须知道谁来守、吃什么、下一步等谁。",
+      "next": "CB-S18-ASK",
+      "act": 5,
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D1",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-18"
+      },
+      "text": "先报过江的数吧。没走的也一并报上去，怕是要挨责。",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "同时报已渡、在途和留岸人数",
+          "next": "CB-S18-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先发简报，再附逐名留岸名单",
+          "next": "CB-S18-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S18-D1-A",
+      "speaker": "眼前所见",
+      "text": "报告不漂亮，却能让后续接手者知道还欠多少人。",
+      "next": "CB-S18-D1-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D1-B",
+      "speaker": "眼前所见",
+      "text": "消息走得快，附单必须确认送到，不能当作已经附上。",
+      "next": "CB-S18-D1-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我重新数芦棚里的人，名单上的空位终于与现场对上。",
+      "next": "CB-S18-D2",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D2",
+      "speaker": "候船者",
+      "dialogue": {
+        "listener": "候船者",
+        "clue": "CB-CLUE-18"
+      },
+      "text": "船一调走，你们也走了吧？我们在这里，究竟等谁？",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "公布负责守候的军吏与下一次回报时刻",
+          "next": "CB-S18-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请两营各留可辨认的联络人",
+          "next": "CB-S18-D2-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S18-D2-A",
+      "speaker": "眼前所见",
+      "text": "担心未消，却有人知道该去找谁，而非围住每个过路军士。",
+      "next": "CB-S18-D2-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D2-B",
+      "speaker": "眼前所见",
+      "text": "看得见的承诺多了一份，两营能调动的人手又少了一些。",
+      "next": "CB-S18-D2-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "候船的人开始铺席子，仍把包裹放在伸手可取的地方。",
+      "next": "CB-S18-D3",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D3",
+      "speaker": "老人",
+      "dialogue": {
+        "listener": "老人",
+        "clue": "CB-CLUE-18"
+      },
+      "text": "让那个年轻的伤兵先上。我还能坐一阵，不急这一趟。",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "核清双方身体状况后尊重选择",
+          "next": "CB-S18-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "按先前确定的伤情顺序，不临时换位",
+          "next": "CB-S18-D3-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S18-D3-A",
+      "speaker": "眼前所见",
+      "text": "军医确认老人能等，名册把换位过程写清了。",
+      "next": "CB-S18-D3-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D3-B",
+      "speaker": "眼前所见",
+      "text": "老人叹气上船，避免队伍因每次求情重新争一遍。",
+      "next": "CB-S18-D3-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "旁人看见这次处理，下一次请求终于不再靠抢到案前。",
+      "next": "CB-S18-D4",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D4",
+      "speaker": "照护军士",
+      "dialogue": {
+        "listener": "照护军士",
+        "clue": "CB-CLUE-18"
+      },
+      "text": "灯油只剩这些。棚里要看伤，水上也要认路，先匀给哪里？",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "留足照护区照明，减少空泊位灯",
+          "next": "CB-S18-D4-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "保留航道灯，照护区集中到一棚",
+          "next": "CB-S18-D4-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S18-D4-A",
+      "speaker": "眼前所见",
+      "text": "夜里能照看伤者，水手须另认少了一处的灯位。",
+      "next": "CB-S18-D4-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D4-B",
+      "speaker": "眼前所见",
+      "text": "船行较稳，拥挤棚内需要多派人维持秩序。",
+      "next": "CB-S18-D4-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "两个地方都要光，我们只能把不再用的空地先暗下来。",
+      "next": "CB-S18-D5",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D5",
+      "speaker": "留守军吏",
+      "dialogue": {
+        "listener": "留守军吏",
+        "clue": "CB-CLUE-18"
+      },
+      "text": "你先把收条签了，人一会儿再数，免得上头催。",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口",
+      "choices": [
+        {
+          "id": "a",
+          "text": "写明实有人数后再签",
+          "next": "CB-S18-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "与他当场清点，共同署名",
+          "next": "CB-S18-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S18-D5-A",
+      "speaker": "眼前所见",
+      "text": "收条没有预先替尚未到场的人作数，交接更慢却可追查。",
+      "next": "CB-S18-D5-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D5-B",
+      "speaker": "眼前所见",
+      "text": "两人都留了名字，少一人多一人都须再说明。",
+      "next": "CB-S18-D5-AFTER",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "名单交出去时，我终于能叫出上面几个原先陌生的名字。",
+      "next": "CB-S19",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S19",
+      "speaker": "眼前所见",
+      "text": "鲁肃听完回报，先问还有哪些没办到。有人盼着只报一个胜利数字，我却想起借出的船、湿掉的粮，以及还在芦棚里等人的那几双眼睛。",
+      "next": "CB-S19-ASK",
+      "act": 5,
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D1",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-19"
+      },
+      "text": "回来了。先说说，这一夜究竟办成了什么？",
+      "scene": "19 联盟的代价",
+      "place": "回营道",
+      "choices": [
+        {
+          "id": "a",
+          "text": "说明两营哪些承诺已落实",
+          "next": "CB-S19-D1-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先报告实际接收人数，再讲合作过程",
+          "next": "CB-S19-D1-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S19-D1-A",
+      "speaker": "眼前所见",
+      "text": "能确认的成果不夸大，剩下的障碍也有具体名字。",
+      "next": "CB-S19-D1-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D1-B",
+      "speaker": "眼前所见",
+      "text": "人被放在最前面，联络制度的细节需要另页说明。",
+      "next": "CB-S19-D1-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "鲁肃让人把回札排开，不只看我手中的总数。",
+      "next": "CB-S19-D2",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D2",
+      "speaker": "船户",
+      "dialogue": {
+        "listener": "船户",
+        "clue": "CB-CLUE-19"
+      },
+      "text": "约好的时候到了，可你们后队还在等。我的船到底何时还？",
+      "scene": "19 联盟的代价",
+      "place": "回营道",
+      "choices": [
+        {
+          "id": "a",
+          "text": "依约归还，另求下一轮借用",
+          "next": "CB-S19-D2-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "重新征求船主同意，补记延长时限",
+          "next": "CB-S19-D2-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S19-D2-A",
+      "speaker": "眼前所见",
+      "text": "船户看见承诺算数，新的运力却未必立刻凑齐。",
+      "next": "CB-S19-D2-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D2-B",
+      "speaker": "眼前所见",
+      "text": "部分船留了下来，不愿续借的也不能被悄悄扣住。",
+      "next": "CB-S19-D2-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "一名船主伸出手，我把他那块旧渡牌一并还给他。",
+      "next": "CB-S19-D3",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D3",
+      "speaker": "军吏",
+      "dialogue": {
+        "listener": "军吏",
+        "clue": "CB-CLUE-19"
+      },
+      "text": "营里要调粮，留岸这几袋也在数里。你有话，就现在说。",
+      "scene": "19 联盟的代价",
+      "place": "回营道",
+      "choices": [
+        {
+          "id": "a",
+          "text": "说明这部分已有领用对象，请另拨",
+          "next": "CB-S19-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "提出分批调拨，保住下一餐后再议",
+          "next": "CB-S19-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S19-D3-A",
+      "speaker": "眼前所见",
+      "text": "营里得重新计算，留岸者不至于领到一张空凭据。",
+      "next": "CB-S19-D3-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D3-B",
+      "speaker": "眼前所见",
+      "text": "眼前两处都有一点余地，往后还需继续协调。",
+      "next": "CB-S19-D3-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "军吏提笔，在要调走的粮数旁留了一处空白。",
+      "next": "CB-S19-D4",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D4",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-19"
+      },
+      "text": "这些事是哪些人做的？把名字报来，别只报领头的。",
+      "scene": "19 联盟的代价",
+      "place": "回营道",
+      "choices": [
+        {
+          "id": "a",
+          "text": "连同船家、军医和抄写者一并列名",
+          "next": "CB-S19-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先按职责记录贡献，奖赏留给主将",
+          "next": "CB-S19-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S19-D4-A",
+      "speaker": "眼前所见",
+      "text": "军士担心功劳被分薄，鲁肃却能看见整条交接是谁撑住的。",
+      "next": "CB-S19-D4-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D4-B",
+      "speaker": "眼前所见",
+      "text": "不由我决定赏格，遗漏的人仍有据可查。",
+      "next": "CB-S19-D4-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "名单写到最后，原先不肯报姓名的伤卒来补上了名字。",
+      "next": "CB-S19-D5",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D5",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-19"
+      },
+      "text": "下一处渡口也在催。你先把这里交稳，还是带抄本过去？",
+      "scene": "19 联盟的代价",
+      "place": "回营道",
+      "choices": [
+        {
+          "id": "a",
+          "text": "先把本渡口接替者教会",
+          "next": "CB-S19-D5-A",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "带抄本去下一处，同时留明交接单",
+          "next": "CB-S19-D5-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S19-D5-A",
+      "speaker": "眼前所见",
+      "text": "新的任务可能错过时机，眼前的人不会因我离开又回到原点。",
+      "next": "CB-S19-D5-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D5-B",
+      "speaker": "眼前所见",
+      "text": "办法传得更快，接替者遇到新问题要自己判断。",
+      "next": "CB-S19-D5-AFTER",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "接替的人捧着抄本，又指了指其中一个没写全的名字。",
+      "next": "CB-S20",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S20",
+      "speaker": "眼前所见",
+      "text": "江面渐白，更多船将被调往战场。鲁肃请我交出最后一份安排：有限的船、人和粮，下一步先保住什么。没有一种安排能把这一夜所有欠缺一并补完。",
+      "next": "CB-S20-ASK",
+      "act": 5,
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D1",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃",
+        "clue": "CB-CLUE-20"
+      },
+      "text": "发令前，你还想再看哪一处？回札在案上，留岸的人也在等。",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处",
+      "choices": [
+        {
+          "id": "a",
+          "text": "核对接收回札与留岸人数",
+          "next": "CB-S20-D1-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先巡视留岸照护，再回案补核",
+          "next": "CB-S20-D1-B",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S20-D1-A",
+      "speaker": "眼前所见",
+      "text": "能把已经办成的与仍在等待的分开，文书齐全才封卷。",
+      "next": "CB-S20-D1-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D1-B",
+      "speaker": "眼前所见",
+      "text": "看见的人不易被数字漏掉，封卷时间要往后挪。",
+      "next": "CB-S20-D1-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D1-AFTER",
+      "speaker": "眼前所见",
+      "text": "我把案上的名册收好，抬头看向仍在候船的人。",
+      "next": "CB-S20-D2",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D2",
+      "speaker": "接替军吏",
+      "dialogue": {
+        "listener": "接替军吏",
+        "clue": "CB-CLUE-20"
+      },
+      "text": "试航失败那几页先撤下来吧，主册只留能用的，好不好？",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处",
+      "choices": [
+        {
+          "id": "a",
+          "text": "留下险段与停航原因",
+          "next": "CB-S20-D2-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "把失败另列附页，主册只留可用航法",
+          "next": "CB-S20-D2-B",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S20-D2-A",
+      "speaker": "眼前所见",
+      "text": "下一班少一次重犯错误的机会，记录也显得不那么漂亮。",
+      "next": "CB-S20-D2-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D2-B",
+      "speaker": "眼前所见",
+      "text": "主册容易查，附页必须随册一起交付。",
+      "next": "CB-S20-D2-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D2-AFTER",
+      "speaker": "眼前所见",
+      "text": "墨迹还湿，我提醒他不要只拿走上面那几张。",
+      "next": "CB-S20-D3",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D3",
+      "speaker": "传令军士",
+      "dialogue": {
+        "listener": "传令军士",
+        "clue": "CB-CLUE-20"
+      },
+      "text": "对岸肯多收些，可要我们派照料的人同船去。下一批怎么排？",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处",
+      "choices": [
+        {
+          "id": "a",
+          "text": "调照料者同行，减少下一批人数",
+          "next": "CB-S20-D3-A",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "先集中轻伤者过江，重伤等人手齐",
+          "next": "CB-S20-D3-B",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S20-D3-A",
+      "speaker": "眼前所见",
+      "text": "每个到岸的人更容易得到照料，留岸队伍缩得慢一些。",
+      "next": "CB-S20-D3-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D3-B",
+      "speaker": "眼前所见",
+      "text": "能快送更多人，重伤者等待期间必须有人照顾。",
+      "next": "CB-S20-D3-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D3-AFTER",
+      "speaker": "眼前所见",
+      "text": "鲁肃没有替我挑，他只问每一批留下的是谁。",
+      "next": "CB-S20-D4",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D4",
+      "speaker": "船户",
+      "dialogue": {
+        "listener": "船户",
+        "clue": "CB-CLUE-20"
+      },
+      "text": "军船要来了，我们这些民船，照原先的约定退么？",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处",
+      "choices": [
+        {
+          "id": "a",
+          "text": "按登记逐船交还，不留口头欠账",
+          "next": "CB-S20-D4-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "请自愿者留下，重新说明战时风险",
+          "next": "CB-S20-D4-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S20-D4-A",
+      "speaker": "眼前所见",
+      "text": "战前可用运力减少，船户知道何时能回到自己的生活。",
+      "next": "CB-S20-D4-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D4-B",
+      "speaker": "眼前所见",
+      "text": "仍有船可用，但这一次不能沿用救人时的承诺。",
+      "next": "CB-S20-D4-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D4-AFTER",
+      "speaker": "眼前所见",
+      "text": "一条船调转船头，另一条仍把缆绳留在木桩上。",
+      "next": "CB-S20-D5",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D5",
+      "speaker": "递信军士",
+      "dialogue": {
+        "listener": "递信军士",
+        "clue": "CB-CLUE-20"
+      },
+      "text": "信都带齐了。此去有什么得当面问准的，您再交代一句。",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处",
+      "choices": [
+        {
+          "id": "a",
+          "text": "要求收到签收再回，不以抵达代替交付",
+          "next": "CB-S20-D5-A",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "约定时限，无回信便派替补核实",
+          "next": "CB-S20-D5-B",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-S20-D5-A",
+      "speaker": "眼前所见",
+      "text": "他可能回来得晚，营里却能知道哪一道安排真正到了。",
+      "next": "CB-S20-D5-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D5-B",
+      "speaker": "眼前所见",
+      "text": "需要预留脚力，也避免所有人无限等着同一名使者。",
+      "next": "CB-S20-D5-AFTER",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-D5-AFTER",
+      "speaker": "眼前所见",
+      "text": "东方亮起来，鲁肃把五份不同的部署摊在我面前。",
+      "next": "CB-EXPLORE",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-COUNCIL",
+      "speaker": "鲁肃",
+      "dialogue": {
+        "listener": "鲁肃"
+      },
+      "text": "发令前，再核一遍已经办妥的事。准备还缺哪一项，可以回去找经手的人；若决定现在出发，就按眼前的人手和凭据办。",
+      "choices": [
+        {
+          "id": "joint",
+          "text": "请两营共用交接名册，伤卒、粮船依回令分批过江。",
+          "next": "CB-RESOLVE-joint"
+        },
+        {
+          "id": "people",
+          "text": "先保伤卒与家眷转运，将部分军用船次顺延。",
+          "next": "CB-RESOLVE-people"
+        },
+        {
+          "id": "supply",
+          "text": "先把两岸口粮与轮换运力安排好，再扩大渡江规模。",
+          "next": "CB-RESOLVE-supply"
+        },
+        {
+          "id": "quiet",
+          "text": "保留小规模暗渡，降低暴露，暂不展开整队运输。",
+          "next": "CB-RESOLVE-quiet"
+        },
+        {
+          "id": "shore",
+          "text": "暂缓扩大过江，在本岸建立可持续的照护与联络点。",
+          "next": "CB-RESOLVE-shore"
+        },
+        {
+          "id": "investigate",
+          "text": "先不发令，我回去查清尚缺的准备。",
+          "next": "CB-EXPLORE"
+        }
+      ],
+      "scene": "最后部署",
+      "place": "议事处"
+    },
+    {
+      "id": "CB-RESOLVE-joint",
+      "speaker": "",
+      "text": "按前述准备与已经核实的军报落实最后部署。",
+      "routes": [
+        {
+          "when": {
+            "proof": 45,
+            "trust": 30
+          },
+          "next": "CB-END-joint-ready",
+          "requires": [
+            "CB-FACT-joint"
+          ]
+        },
+        {
+          "next": "CB-END-joint-short"
+        }
+      ]
+    },
+    {
+      "id": "CB-END-joint-ready",
+      "speaker": "同舟成约",
+      "text": "两岸军吏把最后一份名册核对完，船才离岸。伤卒有接收者，留岸者也有人照料。鲁肃没有说联盟从此再无争执，只把这套交接办法留下：下一次意见相左，仍可按人、按物、按回信核实。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "joint-ready",
+      "success": true,
+      "plan": "两营并渡",
+      "requirements": {
+        "proof": 45,
+        "trust": 30
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-joint"
+      ]
+    },
+    {
+      "id": "CB-END-joint-short",
+      "speaker": "两纸相违",
+      "text": "你提出共同安排，两营却对几项交接各有理解。首船平安到岸，后队因回令不一致停在江边。合作没有破裂，但这一次未能按计划全部推进。鲁肃要求先补清双方都认可的记录。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "joint-short",
+      "success": false,
+      "plan": "两营并渡",
+      "requirements": {
+        "proof": 45,
+        "trust": 30
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-joint"
+      ]
+    },
+    {
+      "id": "CB-RESOLVE-people",
+      "speaker": "",
+      "text": "按前述准备与已经核实的军报落实最后部署。",
+      "routes": [
+        {
+          "when": {
+            "care": 48,
+            "trust": 25
+          },
+          "next": "CB-END-people-ready",
+          "requires": [
+            "CB-FACT-people"
+          ]
+        },
+        {
+          "next": "CB-END-people-short"
+        }
+      ]
+    },
+    {
+      "id": "CB-END-people-ready",
+      "speaker": "灯下归人",
+      "text": "你把照料者、接收处和留岸名单一并落实。伤卒和家眷分批转移，军需晚到，鲁肃承担了向军中说明的责任。没有人因名单外的身份被抛在空岸，这并不是没有代价的胜利。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "people-ready",
+      "success": true,
+      "plan": "先渡伤民",
+      "requirements": {
+        "care": 48,
+        "trust": 25
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-people"
+      ]
+    },
+    {
+      "id": "CB-END-people-short",
+      "speaker": "空棚待渡",
+      "text": "船先载人离岸，接收照料却未能跟上全部人次。军医让后船暂停，已有的人得到安置，余下的人仍须等候。好意不能替代棚舍与照料者，鲁肃命你带着未渡名单继续办完。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "people-short",
+      "success": false,
+      "plan": "先渡伤民",
+      "requirements": {
+        "care": 48,
+        "trust": 25
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-people"
+      ]
+    },
+    {
+      "id": "CB-RESOLVE-supply",
+      "speaker": "",
+      "text": "按前述准备与已经核实的军报落实最后部署。",
+      "routes": [
+        {
+          "when": {
+            "stores": 38,
+            "proof": 35
+          },
+          "next": "CB-END-supply-ready",
+          "requires": [
+            "CB-FACT-supply"
+          ]
+        },
+        {
+          "next": "CB-END-supply-short"
+        }
+      ]
+    },
+    {
+      "id": "CB-END-supply-ready",
+      "speaker": "两岸有炊",
+      "text": "粮食没有重复记给两边，归船也按时轮换。今夜过江的人不算最多，次日却没有因缺粮停摆。船户拿到真实凭据，守军留有口粮，转运得以继续，不必每一趟都重新求人。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "supply-ready",
+      "success": true,
+      "plan": "保住后续",
+      "requirements": {
+        "stores": 38,
+        "proof": 35
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-supply"
+      ]
+    },
+    {
+      "id": "CB-END-supply-short",
+      "speaker": "账上余粮",
+      "text": "账上的安排看似够用，实际返程与耗粮却对不上。天亮时船仍能走，供应已迫使队伍缩减。你保住部分军需，却没能支撑原定规模；被延后的伤卒仍在等下一轮。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "supply-short",
+      "success": false,
+      "plan": "保住后续",
+      "requirements": {
+        "stores": 38,
+        "proof": 35
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-supply"
+      ]
+    },
+    {
+      "id": "CB-RESOLVE-quiet",
+      "speaker": "",
+      "text": "按前述准备与已经核实的军报落实最后部署。",
+      "routes": [
+        {
+          "when": {
+            "proof": 55,
+            "stores": 20
+          },
+          "next": "CB-END-quiet-ready",
+          "requires": [
+            "CB-FACT-quiet"
+          ]
+        },
+        {
+          "next": "CB-END-quiet-short"
+        }
+      ]
+    },
+    {
+      "id": "CB-END-quiet-ready",
+      "speaker": "江上微灯",
+      "text": "核过的灯号和备用航段让小队按约穿过夜色。人数有限，秘密联络却持续下来。鲁肃把后续会面改到安全地点，不能今夜过江的人得到明确留守安排，等待下一次扩大转运。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "quiet-ready",
+      "success": true,
+      "plan": "隐蔽往来",
+      "requirements": {
+        "proof": 55,
+        "stores": 20
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-quiet"
+      ]
+    },
+    {
+      "id": "CB-END-quiet-short",
+      "speaker": "误灯折返",
+      "text": "你选择暗渡，却没有足够的核验与备用安排支撑它。水手在雾里认不准回号，依暂停约定折返。无人因强闯而落水，联络却失了时机；两岸必须重新约定一套能用的办法。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "quiet-short",
+      "success": false,
+      "plan": "隐蔽往来",
+      "requirements": {
+        "proof": 55,
+        "stores": 20
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-quiet"
+      ]
+    },
+    {
+      "id": "CB-RESOLVE-shore",
+      "speaker": "",
+      "text": "按前述准备与已经核实的军报落实最后部署。",
+      "routes": [
+        {
+          "when": {
+            "care": 40,
+            "stores": 30
+          },
+          "next": "CB-END-shore-ready",
+          "requires": [
+            "CB-FACT-shore"
+          ]
+        },
+        {
+          "next": "CB-END-shore-short"
+        }
+      ]
+    },
+    {
+      "id": "CB-END-shore-ready",
+      "speaker": "留岸有家",
+      "text": "没有把所有人都送过江，但留下的人有饭、有药、有可找的军吏。船户愿按约继续借船，两营的联系仍在。鲁肃承认这不是最快的方案，却替后来抵达的人留下了能接住他们的地方。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "shore-ready",
+      "success": true,
+      "plan": "先稳本岸",
+      "requirements": {
+        "care": 40,
+        "stores": 30
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-shore"
+      ]
+    },
+    {
+      "id": "CB-END-shore-short",
+      "speaker": "散火各候",
+      "text": "本岸被选作依靠，照料与粮运准备却不足以支撑聚集的人群。各处只得分散安置，船次缩减，联络也更慢。没有一句命令能把这些缺口抹平，你带着名单逐处重新交接。 舆图上的下一段经历是公元222年的夷陵。那里是另一场危局，本次准备与凭据不会凭空带到十四年后。",
+      "ending": "shore-short",
+      "success": false,
+      "plan": "先稳本岸",
+      "requirements": {
+        "care": 40,
+        "stores": 30
+      },
+      "people": [],
+      "requiredClues": [
+        "CB-FACT-shore"
+      ]
+    },
+    {
+      "id": "CB-EXPLORE",
+      "speaker": "鲁肃",
+      "text": "离船队改调还有一段工夫，最多能新查三处：两营回札找接报军吏，接收人手找军医，归船的账找管粮军吏，水道回号问水手，留岸交班问留守军吏。已经去过却没办完的，可回去接着办。你先找谁？",
+      "scene": "出发前的查证",
+      "place": "临江议事处",
+      "dialogue": {
+        "listener": "鲁肃"
+      },
+      "choices": [
+        {
+          "id": "inspect-joint",
+          "text": "我想再去查清两营回札。",
+          "next": "CB-INV-joint",
+          "effects": {
+            "investigations": 1
+          },
+          "ceiling": {
+            "investigations": 3
+          },
+          "excludesVisited": [
+            "CB-INV-joint"
+          ],
+          "reason": "本处已查过，或三次查证已用完"
+        },
+        {
+          "id": "recheck-joint",
+          "text": "回到接报军吏那里，把两营回札尚未核实的事办完。",
+          "next": "CB-INV-joint-RECHECK",
+          "requiresVisited": [
+            "CB-INV-joint-DEFERRED"
+          ],
+          "excludesVisited": [
+            "CB-INV-joint-VERIFIED"
+          ],
+          "reason": "先到此处调查；已核实后无需再办"
+        },
+        {
+          "id": "inspect-people",
+          "text": "我想再去查清接收的人。",
+          "next": "CB-INV-people",
+          "effects": {
+            "investigations": 1
+          },
+          "ceiling": {
+            "investigations": 3
+          },
+          "excludesVisited": [
+            "CB-INV-people"
+          ],
+          "reason": "本处已查过，或三次查证已用完"
+        },
+        {
+          "id": "recheck-people",
+          "text": "回到军医那里，把接收的人尚未核实的事办完。",
+          "next": "CB-INV-people-RECHECK",
+          "requiresVisited": [
+            "CB-INV-people-DEFERRED"
+          ],
+          "excludesVisited": [
+            "CB-INV-people-VERIFIED"
+          ],
+          "reason": "先到此处调查；已核实后无需再办"
+        },
+        {
+          "id": "inspect-supply",
+          "text": "我想再去查清归船的账。",
+          "next": "CB-INV-supply",
+          "effects": {
+            "investigations": 1
+          },
+          "ceiling": {
+            "investigations": 3
+          },
+          "excludesVisited": [
+            "CB-INV-supply"
+          ],
+          "reason": "本处已查过，或三次查证已用完"
+        },
+        {
+          "id": "recheck-supply",
+          "text": "回到管粮军吏那里，把归船的账尚未核实的事办完。",
+          "next": "CB-INV-supply-RECHECK",
+          "requiresVisited": [
+            "CB-INV-supply-DEFERRED"
+          ],
+          "excludesVisited": [
+            "CB-INV-supply-VERIFIED"
+          ],
+          "reason": "先到此处调查；已核实后无需再办"
+        },
+        {
+          "id": "inspect-quiet",
+          "text": "我想再去查清雾里的回号。",
+          "next": "CB-INV-quiet",
+          "effects": {
+            "investigations": 1
+          },
+          "ceiling": {
+            "investigations": 3
+          },
+          "excludesVisited": [
+            "CB-INV-quiet"
+          ],
+          "reason": "本处已查过，或三次查证已用完"
+        },
+        {
+          "id": "recheck-quiet",
+          "text": "回到水手那里，把雾里的回号尚未核实的事办完。",
+          "next": "CB-INV-quiet-RECHECK",
+          "requiresVisited": [
+            "CB-INV-quiet-DEFERRED"
+          ],
+          "excludesVisited": [
+            "CB-INV-quiet-VERIFIED"
+          ],
+          "reason": "先到此处调查；已核实后无需再办"
+        },
+        {
+          "id": "inspect-shore",
+          "text": "我想再去查清留岸的名字。",
+          "next": "CB-INV-shore",
+          "effects": {
+            "investigations": 1
+          },
+          "ceiling": {
+            "investigations": 3
+          },
+          "excludesVisited": [
+            "CB-INV-shore"
+          ],
+          "reason": "本处已查过，或三次查证已用完"
+        },
+        {
+          "id": "recheck-shore",
+          "text": "回到留守军吏那里，把留岸的名字尚未核实的事办完。",
+          "next": "CB-INV-shore-RECHECK",
+          "requiresVisited": [
+            "CB-INV-shore-DEFERRED"
+          ],
+          "excludesVisited": [
+            "CB-INV-shore-VERIFIED"
+          ],
+          "reason": "先到此处调查；已核实后无需再办"
+        },
+        {
+          "id": "finish",
+          "text": "按已经办妥的事定最后部署，不再追加查证。",
+          "next": "CB-COUNCIL"
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-joint",
+      "speaker": "接报军吏",
+      "text": "两营各送来一张回札。一张写北岸旧埠，一张写新棚。船快到了，你准备怎样核清？",
+      "scene": "两营回札",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "接报军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请两岸接收军吏对照原件，写明同一泊位后再复签。",
+          "next": "CB-INV-joint-VERIFIED",
+          "effects": {
+            "trust": 4
+          }
+        },
+        {
+          "id": "defer",
+          "text": "只通知本岸先停船，回札等下一班再核。",
+          "next": "CB-INV-joint-DEFERRED",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-joint-VERIFIED",
+      "speaker": "眼前所见",
+      "text": "两名军吏对照了时刻。旧埠的回札先前漏了作废标记；新回札写明新棚，由两岸分别签收。",
+      "clue": "CB-FACT-joint",
+      "next": "CB-EXPLORE",
+      "scene": "两营回札"
+    },
+    {
+      "id": "CB-INV-joint-DEFERRED",
+      "speaker": "眼前所见",
+      "text": "本岸停了船。对岸究竟在哪一处接收，仍须有人问清。",
+      "next": "CB-EXPLORE",
+      "scene": "两营回札"
+    },
+    {
+      "id": "CB-INV-joint-RECHECK",
+      "speaker": "接报军吏",
+      "text": "两营各送来一张回札。一张写北岸旧埠，一张写新棚。船快到了，你准备怎样核清？",
+      "scene": "两营回札",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "接报军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请两岸接收军吏对照原件，写明同一泊位后再复签。",
+          "next": "CB-INV-joint-VERIFIED",
+          "effects": {
+            "trust": 4
+          }
+        },
+        {
+          "id": "return",
+          "text": "这件事暂不落实，我先回去核对其他准备。",
+          "next": "CB-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-people",
+      "speaker": "军医",
+      "text": "棚已经搭好，接收册上的照料者却有两人正在值守别处。你要我按册接人吗？",
+      "scene": "接收的人",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "军医"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请军吏换来两名照料者，当面清点能接收的人数。",
+          "next": "CB-INV-people-VERIFIED",
+          "effects": {
+            "care": 4
+          }
+        },
+        {
+          "id": "defer",
+          "text": "先让重伤者留在本岸，由我帮着照看。",
+          "next": "CB-INV-people-DEFERRED",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-people-VERIFIED",
+      "speaker": "眼前所见",
+      "text": "换班的军士到了棚下。军医逐人分了照护位置，把这一批可接收人数写给渡卒。",
+      "clue": "CB-FACT-people",
+      "next": "CB-EXPLORE",
+      "scene": "接收的人"
+    },
+    {
+      "id": "CB-INV-people-DEFERRED",
+      "speaker": "眼前所见",
+      "text": "重伤者暂留温暖处。对岸的缺人问题仍在，不能按原人数继续送。",
+      "next": "CB-EXPLORE",
+      "scene": "接收的人"
+    },
+    {
+      "id": "CB-INV-people-RECHECK",
+      "speaker": "军医",
+      "text": "棚已经搭好，接收册上的照料者却有两人正在值守别处。你要我按册接人吗？",
+      "scene": "接收的人",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "军医"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请军吏换来两名照料者，当面清点能接收的人数。",
+          "next": "CB-INV-people-VERIFIED",
+          "effects": {
+            "care": 4
+          }
+        },
+        {
+          "id": "return",
+          "text": "这件事暂不落实，我先回去核对其他准备。",
+          "next": "CB-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-supply",
+      "speaker": "管粮军吏",
+      "text": "去程船次都记了，返程有两趟没记。若按这张账放粮，明早本岸吃什么？",
+      "scene": "归船的账",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "管粮军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "把返程耗时与本岸留粮一起重算，先落实轮换再发船。",
+          "next": "CB-INV-supply-VERIFIED",
+          "effects": {
+            "stores": 4
+          }
+        },
+        {
+          "id": "defer",
+          "text": "先留下本岸下一餐的粮，缺的归船记录再查。",
+          "next": "CB-INV-supply-DEFERRED",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-supply-VERIFIED",
+      "speaker": "眼前所见",
+      "text": "归船时刻重新对齐，伙头也核过留粮。下一轮船与两岸口粮各有着落。",
+      "clue": "CB-FACT-supply",
+      "next": "CB-EXPLORE",
+      "scene": "归船的账"
+    },
+    {
+      "id": "CB-INV-supply-DEFERRED",
+      "speaker": "眼前所见",
+      "text": "本岸下一餐保住了。后续船次仍算不准，暂时只能缩小转运规模。",
+      "next": "CB-EXPLORE",
+      "scene": "归船的账"
+    },
+    {
+      "id": "CB-INV-supply-RECHECK",
+      "speaker": "管粮军吏",
+      "text": "去程船次都记了，返程有两趟没记。若按这张账放粮，明早本岸吃什么？",
+      "scene": "归船的账",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "管粮军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "把返程耗时与本岸留粮一起重算，先落实轮换再发船。",
+          "next": "CB-INV-supply-VERIFIED",
+          "effects": {
+            "stores": 4
+          }
+        },
+        {
+          "id": "return",
+          "text": "这件事暂不落实，我先回去核对其他准备。",
+          "next": "CB-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-quiet",
+      "speaker": "水手",
+      "text": "今晚的灯号有人认得，可备用水道还没走过。若主道被雾遮住，你让我们往哪里退？",
+      "scene": "雾里的回号",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "水手"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请小舟走一趟备用水道，两岸同时复核回号与折返处。",
+          "next": "CB-INV-quiet-VERIFIED",
+          "effects": {
+            "proof": 4
+          }
+        },
+        {
+          "id": "defer",
+          "text": "主道看不清就折返，不试备用水道。",
+          "next": "CB-INV-quiet-DEFERRED",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-quiet-VERIFIED",
+      "speaker": "眼前所见",
+      "text": "试舟从备用水道回来。两岸回号相合，船家指明了不能越过的浅滩和折返泊位。",
+      "clue": "CB-FACT-quiet",
+      "next": "CB-EXPLORE",
+      "scene": "雾里的回号"
+    },
+    {
+      "id": "CB-INV-quiet-DEFERRED",
+      "speaker": "眼前所见",
+      "text": "船家记下停航约定。能避免冒进，却还没有支撑连续暗渡的备用路线。",
+      "next": "CB-EXPLORE",
+      "scene": "雾里的回号"
+    },
+    {
+      "id": "CB-INV-quiet-RECHECK",
+      "speaker": "水手",
+      "text": "今晚的灯号有人认得，可备用水道还没走过。若主道被雾遮住，你让我们往哪里退？",
+      "scene": "雾里的回号",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "水手"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请小舟走一趟备用水道，两岸同时复核回号与折返处。",
+          "next": "CB-INV-quiet-VERIFIED",
+          "effects": {
+            "proof": 4
+          }
+        },
+        {
+          "id": "return",
+          "text": "这件事暂不落实，我先回去核对其他准备。",
+          "next": "CB-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-shore",
+      "speaker": "留守军吏",
+      "text": "人都记在这里，可下一班谁来接我？粮若调走，这张名单又能管什么？",
+      "scene": "留岸的名字",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "留守军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请两营派接替者到场，按名单核过守夜口粮与照护人手。",
+          "next": "CB-INV-shore-VERIFIED",
+          "effects": {
+            "care": 4
+          }
+        },
+        {
+          "id": "defer",
+          "text": "先由我留守，接替者和余粮再向营中申请。",
+          "next": "CB-INV-shore-DEFERRED",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CB-INV-shore-VERIFIED",
+      "speaker": "眼前所见",
+      "text": "接替者逐一认过人，伙头把留岸粮另放。交班双方在名单末尾留下姓名。",
+      "clue": "CB-FACT-shore",
+      "next": "CB-EXPLORE",
+      "scene": "留岸的名字"
+    },
+    {
+      "id": "CB-INV-shore-DEFERRED",
+      "speaker": "眼前所见",
+      "text": "军吏把眼前的伤者交给你。你能守住这一阵，长期安置还缺接替和余粮。",
+      "next": "CB-EXPLORE",
+      "scene": "留岸的名字"
+    },
+    {
+      "id": "CB-INV-shore-RECHECK",
+      "speaker": "留守军吏",
+      "text": "人都记在这里，可下一班谁来接我？粮若调走，这张名单又能管什么？",
+      "scene": "留岸的名字",
+      "place": "渡口查证",
+      "dialogue": {
+        "listener": "留守军吏"
+      },
+      "choices": [
+        {
+          "id": "verify",
+          "text": "请两营派接替者到场，按名单核过守夜口粮与照护人手。",
+          "next": "CB-INV-shore-VERIFIED",
+          "effects": {
+            "care": 4
+          }
+        },
+        {
+          "id": "return",
+          "text": "这件事暂不落实，我先回去核对其他准备。",
+          "next": "CB-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "CB-ENTRY-SOLDIER",
+      "speaker": "伤兵",
+      "text": "劳你替我跑一趟。我是刘使君军中的，腿上这伤实在走不得。信要送到鲁子敬那边，请他的人看看，能不能接应这一船。",
+      "next": "CB-ENTRY-SELF",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "clue": "CB-LETTER-ORIGIN"
+    },
+    {
+      "id": "CB-ENTRY-SELF",
+      "speaker": "我",
+      "text": "你先坐稳。我去问接信的人。可船上这些伤兵，等信的时候安置在哪儿？",
+      "next": "CB-ENTRY-BOAT",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-ENTRY-BOAT",
+      "speaker": "船家",
+      "text": "先别急着往营里闯。左边芦棚有军医，栅门边是接信的军吏。我帮着扶人，你问清楚再走。",
+      "next": "CB-S01-ASK",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口",
+      "clue": "CB-LANDING-CONTACTS"
+    },
+    {
+      "id": "CB-S01-ASK",
+      "speaker": "我",
+      "text": "这信该交给谁？我头一回来，不认得岸上的人。",
+      "next": "CB-S01-FACT",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S01-FACT",
+      "speaker": "船家",
+      "text": "接信的军吏在栅门边。信上没写收信人，得先请他验过。伤兵若撑不住，左边芦棚有军医，我替你看着信。",
+      "clue": "CB-CLUE-01",
+      "next": "CB-S01-D1",
+      "scene": "01 夜渡来书",
+      "place": "南岸渡口"
+    },
+    {
+      "id": "CB-S02-ASK",
+      "speaker": "我",
+      "text": "先生，若这边允了，船就能往对岸去么？",
+      "next": "CB-S02-FACT",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S02-FACT",
+      "speaker": "鲁肃",
+      "text": "我能派人随你去说。可对岸守军听的是他们的军令，不能拿我一句话就放船。先把这封信说清，再等他们的答复。",
+      "clue": "CB-CLUE-02",
+      "next": "CB-S02-D1",
+      "scene": "02 鲁肃帐外",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S03-ASK",
+      "speaker": "我",
+      "text": "这牌一直在用，今夜怎么拦下了？",
+      "next": "CB-S03-FACT",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S03-FACT",
+      "speaker": "守渡军士",
+      "text": "昨夜才换的防。你看，我手里的样牌，缺口在这里，跟他的不同。旧牌得请当值军吏重新验过，别拿着就催船。",
+      "clue": "CB-CLUE-03",
+      "next": "CB-S03-D1",
+      "scene": "03 查验渡牌",
+      "place": "旧渡口"
+    },
+    {
+      "id": "CB-S04-ASK",
+      "speaker": "我",
+      "text": "船家说能坐二十个人，您为何只让十个上船？",
+      "next": "CB-S04-FACT",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S04-FACT",
+      "speaker": "军医",
+      "text": "坐着是二十个。你把这副担架放下看看，旁边还得留人换药。别照能坐多少人来装，伤口经不起挤。",
+      "clue": "CB-CLUE-04",
+      "next": "CB-S04-D1",
+      "scene": "04 船位与伤卒",
+      "place": "芦棚"
+    },
+    {
+      "id": "CB-S05-ASK",
+      "speaker": "我",
+      "text": "信我可以带，可您究竟在等对面回什么？",
+      "next": "CB-S05-FACT",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S05-FACT",
+      "speaker": "营中使者",
+      "text": "船到哪处靠，谁接人，用什么灯号，都得写回来。我得把这张回札带给守军，否则船开到江心再争，谁也救不了。",
+      "clue": "CB-CLUE-05",
+      "next": "CB-S05-D1",
+      "scene": "05 营中使者",
+      "place": "使者帐"
+    },
+    {
+      "id": "CB-S06-ASK",
+      "speaker": "我",
+      "text": "两边都看见了灯，会不会是同一条船？",
+      "next": "CB-S06-FACT",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S06-FACT",
+      "speaker": "斥候",
+      "text": "说不准。我在上游看的，他比我晚了半个时辰，还隔着一道湾。先把站的地方和时刻对上，别急着说曹军来了两队。",
+      "clue": "CB-CLUE-06",
+      "next": "CB-S06-D1",
+      "scene": "06 江上侦候",
+      "place": "上游滩头"
+    },
+    {
+      "id": "CB-S07-ASK",
+      "speaker": "我",
+      "text": "册上还剩这些粮，能拨给渡口多少？",
+      "next": "CB-S07-FACT",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S07-FACT",
+      "speaker": "管粮军吏",
+      "text": "别只看最后那个数。守营的、划船的，明早也得吃。先扣下他们的口粮，余下的才是能挪的。你带来的人，也得数准。",
+      "clue": "CB-CLUE-07",
+      "next": "CB-S07-D1",
+      "scene": "07 仓廪之争",
+      "place": "沿江粮棚"
+    },
+    {
+      "id": "CB-S08-ASK",
+      "speaker": "我",
+      "text": "船里还有人么？能看出来是从哪边来的？",
+      "next": "CB-S08-FACT",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S08-FACT",
+      "speaker": "水手",
+      "text": "没有人。我只捞着这双小鞋和一个包裹，找不到认身份的东西。上游还有人在喊，隔着苇子，听不清是求救还是叫船。",
+      "clue": "CB-CLUE-08",
+      "next": "CB-S08-D1",
+      "scene": "08 无主小舟",
+      "place": "芦苇汊口"
+    },
+    {
+      "id": "CB-S09-ASK",
+      "speaker": "我",
+      "text": "你把原话再说一遍，别加后来解释的。",
+      "next": "CB-S09-FACT",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S09-FACT",
+      "speaker": "传令军士",
+      "text": "原话只说请先发一条船。我怕你们不肯，又说了句那边一定接。可这句真没人应过，是我自己添的。",
+      "clue": "CB-CLUE-09",
+      "next": "CB-S09-D1",
+      "scene": "09 双营口信",
+      "place": "会面亭"
+    },
+    {
+      "id": "CB-S10-ASK",
+      "speaker": "我",
+      "text": "刚才岸上都认得，到了水心怎么又分不清？",
+      "next": "CB-S10-FACT",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S10-FACT",
+      "speaker": "水手",
+      "text": "船一晃，灯就跟浪影混在一处。岸上站着看是一回事，得坐船走一趟，才知道在哪一段还能认准。",
+      "clue": "CB-CLUE-10",
+      "next": "CB-S10-D1",
+      "scene": "10 灯号试验",
+      "place": "背风河湾"
+    },
+    {
+      "id": "CB-S11-ASK",
+      "speaker": "我",
+      "text": "先生，渡口的事办下来了，帐里为何还在争？",
+      "next": "CB-S11-FACT",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S11-FACT",
+      "speaker": "鲁肃",
+      "text": "这条路能走，当然是好事。可要不要迎战曹操，还牵着两边的兵马和家口。你把亲手办过的说清，别替一场大战打包票。",
+      "clue": "CB-CLUE-11",
+      "next": "CB-S11-D1",
+      "scene": "11 主战与犹疑",
+      "place": "联络营帐"
+    },
+    {
+      "id": "CB-S12-ASK",
+      "speaker": "我",
+      "text": "您把船撑来了，怎么还不肯交给军士？",
+      "next": "CB-S12-FACT",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S12-FACT",
+      "speaker": "船户",
+      "text": "船是我家吃饭的东西。载人还是运军粮，何时归还，撞坏了找谁，总得有人写下来。我不是把船丢在这里不要了。",
+      "clue": "CB-CLUE-12",
+      "next": "CB-S12-D1",
+      "scene": "12 民船征用",
+      "place": "船户小院"
+    },
+    {
+      "id": "CB-S13-ASK",
+      "speaker": "我",
+      "text": "两封信落的时刻一样，怎能只凭哪封后到就换地方？",
+      "next": "CB-S13-FACT",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S13-FACT",
+      "speaker": "传令军吏",
+      "text": "正是这点说不通。一封叫去旧埠，一封写新棚。我把原件都留着了，得问签发的人，不能由送信的来定。",
+      "clue": "CB-CLUE-13",
+      "next": "CB-S13-D1",
+      "scene": "13 回令错页",
+      "place": "接报案前"
+    },
+    {
+      "id": "CB-S14-ASK",
+      "speaker": "我",
+      "text": "约好的时刻过了。岸上可有人看见他们？",
+      "next": "CB-S14-FACT",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S14-FACT",
+      "speaker": "船家",
+      "text": "没人回来报。我也没听见呼救。迟了是迟了，可别就说船沉了；若已靠岸，总该再送个信来。",
+      "clue": "CB-CLUE-14",
+      "next": "CB-S14-D1",
+      "scene": "14 失联的首船",
+      "place": "望江土台"
+    },
+    {
+      "id": "CB-S15-ASK",
+      "speaker": "我",
+      "text": "人已经在路上了，这里怎么只有这一座棚？",
+      "next": "CB-S15-FACT",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S15-FACT",
+      "speaker": "接岸军吏",
+      "text": "我收到的信只说十个人，没提有卧伤，也没说带着家眷。得把这一批到底来多少、要几个人照料，重新告诉我。",
+      "clue": "CB-CLUE-15",
+      "next": "CB-S15-D1",
+      "scene": "15 接岸无棚",
+      "place": "北岸接收点"
+    },
+    {
+      "id": "CB-S16-ASK",
+      "speaker": "我",
+      "text": "去时走得那么快，归船怎么迟了？",
+      "next": "CB-S16-FACT",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S16-FACT",
+      "speaker": "水手",
+      "text": "风转了。空船逆着风也快不了，照去程排下一趟，就要叫岸上的人白等。你去问粮船，也一样。",
+      "clue": "CB-CLUE-16",
+      "next": "CB-S16-D1",
+      "scene": "16 江风与军粮",
+      "place": "狭江码头"
+    },
+    {
+      "id": "CB-S17-ASK",
+      "speaker": "我",
+      "text": "只凭这身衣服，就能断定他是来探营的？",
+      "next": "CB-S17-FACT",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S17-FACT",
+      "speaker": "守营军士",
+      "text": "有人认得这衣样，说他在北岸当过兵。旁的还没问出来。我先把人留住，你若要问，就问清来路和同行的人。",
+      "clue": "CB-CLUE-17",
+      "next": "CB-S17-D1",
+      "scene": "17 逃卒疑案",
+      "place": "临时值房"
+    },
+    {
+      "id": "CB-S18-ASK",
+      "speaker": "我",
+      "text": "船都走后，这里剩下的人交给谁？",
+      "next": "CB-S18-FACT",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S18-FACT",
+      "speaker": "照护军士",
+      "text": "册上还有这么长一截呢。得有人守着，有粮吃，也得知道下一班何时来。别报完过江的人，就把没走的忘了。",
+      "clue": "CB-CLUE-18",
+      "next": "CB-S18-D1",
+      "scene": "18 留岸名单",
+      "place": "芦棚与渡口"
+    },
+    {
+      "id": "CB-S19-ASK",
+      "speaker": "我",
+      "text": "我先把已经接到的人报上来？",
+      "next": "CB-S19-FACT",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S19-FACT",
+      "speaker": "鲁肃",
+      "text": "报。还有借来的船、欠下的粮，没走成的人，也一并说。战事还没定，渡口不能因为这一趟回来就没人管了。",
+      "clue": "CB-CLUE-19",
+      "next": "CB-S19-D1",
+      "scene": "19 联盟的代价",
+      "place": "回营道"
+    },
+    {
+      "id": "CB-S20-ASK",
+      "speaker": "我",
+      "text": "天快亮了，剩下的船还照原先的安排走么？",
+      "next": "CB-S20-FACT",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    },
+    {
+      "id": "CB-S20-FACT",
+      "speaker": "鲁肃",
+      "text": "更多船要调走了。你把现有的人、粮、回札再核一遍，没办到的就说没办到。我得知道下一道令落下去，谁真能接住。",
+      "clue": "CB-CLUE-20",
+      "next": "CB-S20-D1",
+      "scene": "20 天明前的部署",
+      "place": "临江议事处"
+    }
+  ],
+  "clueTitles": {
+    "CB-LETTER-ORIGIN": "伤兵托来的信",
+    "CB-LANDING-CONTACTS": "船家指的两处去处",
+    "CB-CLUE-01": "夜渡来书",
+    "CB-CLUE-02": "鲁肃帐外",
+    "CB-CLUE-03": "查验渡牌",
+    "CB-CLUE-04": "船位与伤卒",
+    "CB-CLUE-05": "营中使者",
+    "CB-CLUE-06": "江上侦候",
+    "CB-CLUE-07": "仓廪之争",
+    "CB-CLUE-08": "无主小舟",
+    "CB-CLUE-09": "双营口信",
+    "CB-CLUE-10": "灯号试验",
+    "CB-CLUE-11": "主战与犹疑",
+    "CB-CLUE-12": "民船征用",
+    "CB-CLUE-13": "回令错页",
+    "CB-CLUE-14": "失联的首船",
+    "CB-CLUE-15": "接岸无棚",
+    "CB-CLUE-16": "江风与军粮",
+    "CB-CLUE-17": "逃卒疑案",
+    "CB-CLUE-18": "留岸名单",
+    "CB-CLUE-19": "联盟的代价",
+    "CB-CLUE-20": "天明前的部署",
+    "CB-FACT-joint": "两营回札",
+    "CB-FACT-people": "接收的人",
+    "CB-FACT-supply": "归船的账",
+    "CB-FACT-quiet": "雾里的回号",
+    "CB-FACT-shore": "留岸的名字"
+  }
+}

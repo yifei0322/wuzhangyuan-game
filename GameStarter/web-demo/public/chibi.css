@@ -1,0 +1,29 @@
+.chibi-scene .scene-image{animation:none}
+.chibi-content{position:absolute;z-index:2;inset:120px 12vw 44px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;overflow:visible}
+:root[data-ui-theme=xuan] #game-root .chibi-content .dialogue-box{position:relative;inset:auto;width:100%;max-height:none;margin:0;overflow:visible;flex-shrink:0}
+:root[data-ui-theme=xuan] #game-root .chibi-scene .dialogue-reading{max-height:none;overflow:visible;box-sizing:border-box}
+:root[data-ui-theme=xuan] #game-root .chibi-scene .dialogue-text{overflow-wrap:anywhere;box-sizing:border-box}
+.chibi-scene.chapter-ending .chibi-content{overflow-y:auto;overflow-x:hidden}
+.chibi-content .ending-copy{position:relative;inset:auto;margin:auto;max-width:760px}
+.chibi-content .ending-actions{display:flex;flex-wrap:wrap;gap:24px}
+.chibi-scene a,.chibi-clues{color:inherit}
+.chibi-clues{position:absolute;top:80px;left:12vw;z-index:4;max-width:76vw;background:#171b18ed;padding:8px 16px;max-height:45vh;overflow:auto}
+.chibi-clues p{max-width:640px;line-height:1.6}
+.chibi-content [role=status]{background:#171b18ed;padding:12px;color:#f8e3b0}
+:root[data-compact-viewport][data-ui-theme=xuan] #game-root .chibi-scene .chibi-content .dialogue-box{left:0;right:auto;bottom:auto;width:100%;max-height:none}
+@media(max-width:700px),(max-height:500px){.chibi-content{inset:108px 5vw 25px}.chibi-clues{top:65px;left:5vw}.chibi-scene .dialogue-place{font-size:16px}}
+/* Keep a single reading area; no nested text scrollbars. Short landscapes use two columns for final plans. */
+#game-root .chibi-scene{height:100dvh;min-height:0}
+.branch-premise{color:#e8dfcf;background:#171b18dd;padding:12px 18px;line-height:1.7}
+:root[data-ui-theme=xuan] #game-root .chibi-content .narrative-choice{box-sizing:border-box}
+@media(max-height:550px){
+ .chibi-content{inset:96px 5vw 24px}
+ :root[data-ui-theme=xuan] #game-root .chibi-content .narrative-choice{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;padding:10px 16px}
+ :root[data-ui-theme=xuan] #game-root .chibi-content .narrative-choice h2{grid-column:1/-1;margin:0;font-size:19px;line-height:1.4}
+ :root[data-ui-theme=xuan] #game-root .chibi-content .narrative-choice>button{margin:0;min-height:40px;padding:6px 10px;font-size:17px;line-height:1.4}
+ .branch-premise{font-size:14px;line-height:1.4;margin:0}
+}
+@media(max-height:320px),(max-width:500px){
+ .chibi-content{justify-content:safe flex-end;overflow-y:auto;overflow-x:hidden}
+}
+.branch-blocked{position:fixed;bottom:12px;left:5vw;right:5vw;z-index:8;background:#171b18ed;color:#f8e3b0;padding:12px}

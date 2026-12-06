@@ -1,0 +1,8 @@
+title = "Game source credential scan"
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Reviewed non-secret browser storage identifiers and story flags only"
+regexTarget = "secret"
+regexes = ['''^(wuzhang-chapter-session-v1|wuzhang-chapter-endings-v2|wuzhang-achievements-v1|wuzhang-jieting-save-v1|wuzhang-endings-v1|wuzhang-prologue-rate-v1|wuzhang-cinematics-v1|jingzhou-chapter-five-v1|jingzhou-expanded-v1|luofengpo-chapter-seven-v1|grain-chapter-two-films-v1|jieting-chapter-three-v1|verified-JT-C08|verified-JT-C09|verified-JT-C10)$''']

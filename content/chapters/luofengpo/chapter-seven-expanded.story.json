@@ -1,0 +1,4499 @@
+{
+  "version": "pangtong-expanded-20261203-v1",
+  "chapterId": "luofengpo",
+  "title": "第七章 · 庞统·归路",
+  "start": "PT-TIME",
+  "premise": "214年，雒城外。由五丈原回望更早的入蜀之战。死亡动机、陈简、假死及跨时空同行沿用本作架空设定，不是正史。",
+  "scoreLabels": {
+    "proof": "查验准备",
+    "care": "照料准备",
+    "trust": "交接准备",
+    "stores": "退路准备"
+  },
+  "clues": {
+    "PT-OPEN-6-CLUE": "陈简说明死讯是尚未送出的备稿。",
+    "PT-COMMON1-1-CLUE": "送件簿显示收件人为刘备；遇害由陈简添上、庞统划去；原稿仍在内帐。",
+    "PT-COMMON1-2-CLUE": "陈简说庞统的马受惊后，刘备将白马让给庞统，单凭这一点不能证明谋害。",
+    "PT-MOTIVE-1-CLUE": "庞统说若能回来便用不上死讯，同时担心刘备此时回头。",
+    "PT-MOTIVE-3-CLUE": "在本作架空情节中，庞统承认希望死讯成为刘备难以放下的事。",
+    "PT-MOTIVE-5-CLUE": "庞统承认己方先来夺城，因此划去遇害二字。",
+    "PT-MOTIVE-6-CLUE": "陈简提到同乡已死，希望给继续作战一个说法；这不证明另有人授意谋害。",
+    "PT-TRUTH-1-CLUE": "庞统认可玩家理解了他的想法，但尚未找到、也尚未同意另一条路。",
+    "PX-01-FACT": "马夫说明白马显眼但不足以确认身份，更不能证明刘备预谋加害；需分别核实路线和随行标识。",
+    "PX-02-FACT": "斥候只查到近路坡口，绕路有今晨回报但耗时更长；未见伏兵不等于排除危险。",
+    "PX-03-FACT": "陈简允许查看送件簿和已准许的原稿；送件簿可核收件人，封函仍未获拆阅许可。",
+    "PX-04-FACT": "伤卒关心前队弟弟的回撤与接应，不是单纯反对出兵；不能用一人态度代表全军。",
+    "PX-05-FACT": "庞统在意此前投入与停战代价，要求具体可行的替代安排；他并未因此同意退出。",
+    "PX-06-FACT": "护卫允许查验退路和接应，但实际撤队须有军师命令，准备不授予玩家调兵权。",
+    "PX-07-FACT": "陈简区分公开退隐与虚报死讯，后者涉及亲友、军令与知情者责任，尚无人同意承担。",
+    "PX-08-FACT": "庞统要求只讲已确认经历，未通关与未明人物不能被编造成全部死亡或全部获救。",
+    "PX-09-FACT": "庞统仅同意听取跨时空同行的风险，未承诺同行；诸葛亮须另行知情并决定，不可代答。",
+    "PX-10-FACT": "陈简要求已查、已答应和已执行分别记录；提议不能自动升级为许可或完成。"
+  },
+  "clueTitles": {
+    "PT-OPEN-6-CLUE": "未发备稿",
+    "PT-COMMON1-1-CLUE": "送件与改字",
+    "PT-COMMON1-2-CLUE": "借来的白马",
+    "PT-MOTIVE-1-CLUE": "活着回来的打算",
+    "PT-MOTIVE-3-CLUE": "死讯的用意",
+    "PT-MOTIVE-5-CLUE": "为何划去遇害",
+    "PT-MOTIVE-6-CLUE": "陈简的缘由",
+    "PT-TRUTH-1-CLUE": "听明白不等于答应",
+    "PX-01-FACT": "白马不能定罪",
+    "PX-02-FACT": "路程与未查地段",
+    "PX-03-FACT": "封函查验边界",
+    "PX-04-FACT": "前队家属的顾虑",
+    "PX-05-FACT": "庞统的追问",
+    "PX-06-FACT": "准备与撤军令",
+    "PX-07-FACT": "退隐与假死",
+    "PX-08-FACT": "回溯经历边界",
+    "PX-09-FACT": "同行须各自同意",
+    "PX-10-FACT": "提议与已办"
+  },
+  "nodes": [
+    {
+      "id": "PT-TIME",
+      "speaker": "旁白",
+      "text": "这一次回溯来到214年的雒城外，早于白帝城，也早于五丈原。每一程尝试回答一个旧日未解的问题；此前的结局只作为亲历，不会自动变成本次已经发生的事实。",
+      "next": "PT-OPEN-1",
+      "scene": "回溯 · 雒城",
+      "place": "214年"
+    },
+    {
+      "id": "PT-OPEN-1",
+      "speaker": "旁白",
+      "text": "雒城外，军营。帐前的白马甩了一下尾巴，马背上还没有人。远处有人喊军师，我循声望去，只看见一道钻入帐中的灰绿衣角。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-OPEN-2"
+    },
+    {
+      "id": "PT-OPEN-2",
+      "speaker": "我（心声）",
+      "text": "庞统还活着。这一次，我来得及见到他。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-OPEN-3"
+    },
+    {
+      "id": "PT-OPEN-3",
+      "speaker": "陈简",
+      "text": "别站在路中间。新拨来的书佐，是你吧？我叫陈简，先跟着我核一遍文书。封好的不能拆，案上的誊本可以看。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-OPEN-4"
+    },
+    {
+      "id": "PT-OPEN-4",
+      "speaker": "旁白",
+      "text": "陈简把一份誊本推到面前。庞统的姓名下面，已经写着“阵亡”。日期空着，“遇害”二字被一道墨线划去了。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-OPEN-5"
+    },
+    {
+      "id": "PT-OPEN-5",
+      "speaker": "我",
+      "text": "军师方才还在帐里。你写的这是什么？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-OPEN-6"
+    },
+    {
+      "id": "PT-OPEN-6",
+      "speaker": "陈简",
+      "text": "先放下。那是备稿，没送出去。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q1",
+      "clue": "PT-OPEN-6-CLUE"
+    },
+    {
+      "id": "PT-Q1",
+      "speaker": "陈简",
+      "text": "你想先核哪一处？能看的誊本和送件簿都在案上。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "陈简"
+      },
+      "choices": [
+        {
+          "id": "PT-Q1:when",
+          "text": "这份文书什么时候送？",
+          "next": "PT-Q1A-1"
+        },
+        {
+          "id": "PT-Q1:word",
+          "text": "“遇害”是谁改的？",
+          "next": "PT-Q1B-1"
+        },
+        {
+          "id": "PT-Q1:order",
+          "text": "是谁让你准备的？",
+          "next": "PT-Q1C-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-Q1A-1",
+      "speaker": "陈简",
+      "text": "等确报。人没回来，不算确报；路上听见的，也不算。没有核实，我不填日期。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-1"
+    },
+    {
+      "id": "PT-Q1B-1",
+      "speaker": "陈简",
+      "text": "“遇害”是我写的，军师划掉了。他说战场上生死未定，不许先替人安一个罪名。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-1"
+    },
+    {
+      "id": "PT-Q1C-1",
+      "speaker": "陈简",
+      "text": "有人交了原稿，我照着誊。原稿入了内帐，我不敢只凭记性跟你攀扯姓名。你要查，就核交稿簿。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-1"
+    },
+    {
+      "id": "PT-COMMON1-1",
+      "speaker": "旁白",
+      "text": "我把送件簿与誊本摆在一起。文书没有发出，收件人是刘备。“遇害”由陈简添上，后来被庞统划去。至于最先交来的原稿，仍在内帐。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-2",
+      "clue": "PT-COMMON1-1-CLUE"
+    },
+    {
+      "id": "PT-COMMON1-2",
+      "speaker": "陈简",
+      "text": "还有件事，你迟早会听说。军师自己的马惊过，主公便把这匹白马让给他骑。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-3",
+      "clue": "PT-COMMON1-2-CLUE"
+    },
+    {
+      "id": "PT-COMMON1-3",
+      "speaker": "我",
+      "text": "信交给主公，马也是主公的……",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COMMON1-4"
+    },
+    {
+      "id": "PT-COMMON1-4",
+      "speaker": "陈简",
+      "text": "你可想清楚再开口。把疑心写进告状的文书里，就不是闲谈了。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q2"
+    },
+    {
+      "id": "PT-Q2",
+      "speaker": "陈简",
+      "text": "收件人和白马都查到了，你准备据此说什么？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "陈简"
+      },
+      "choices": [
+        {
+          "id": "PT-Q2:trace",
+          "text": "先核交稿经过，收信的人未必是授意的人。",
+          "next": "PT-TRACE-1"
+        },
+        {
+          "id": "PT-Q2:accuse",
+          "text": "以死讯和换马为据，向军中告发刘备。",
+          "next": "PT-FAIL-ACCUSE-1"
+        },
+        {
+          "id": "PT-Q2:dismiss",
+          "text": "主公不至于留下这种把柄，不查了，把信送走。",
+          "next": "PT-FAIL-DISMISS-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-FAIL-ACCUSE-1",
+      "speaker": "旁白",
+      "text": "我把两件事写在同一份告状文书里，却答不出谁下了令、何时交稿。军吏收走文书，命人带我离开文书帐。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAIL-ACCUSE-2"
+    },
+    {
+      "id": "PT-FAIL-ACCUSE-2",
+      "speaker": "陈简",
+      "text": "你要查的是经过。如今先把罪名写了，我再说什么，都像是在替谁开脱。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-END-INV2"
+    },
+    {
+      "id": "PT-FAIL-DISMISS-1",
+      "speaker": "旁白",
+      "text": "我催陈简把文书收好，不再追问。他合上送件簿，转身进了内帐。等出营号声响起，我才发现自己从未查清这份备稿究竟想做什么。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-END-INV2"
+    },
+    {
+      "id": "PT-END-INV2",
+      "speaker": "疑心先成了定论",
+      "text": "收件人与换马都不足以证明授意。回到刚才，查清交稿经过。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "ending": "investigation-recipient",
+      "success": false,
+      "plan": "调查未竟"
+    },
+    {
+      "id": "PT-TRACE-1",
+      "speaker": "旁白",
+      "text": "交稿簿记下了时辰：孔明来信之后，军师帐中送出一份原稿，请陈简誊录。刘备只是收件人；换马时，随从听见的是主公劝军师仔细。案边另压着前哨的回报：落凤坡路窄，两侧林密，尚未排清伏兵；军师仍打算由此进兵。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-TRACE-2"
+    },
+    {
+      "id": "PT-TRACE-2",
+      "speaker": "陈简",
+      "text": "送孔明来信的人还在。有人说，军师读完不大高兴，嫌孔明怕他独占功劳。那是旁人的转述，我没亲耳听见。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q3"
+    },
+    {
+      "id": "PT-Q3",
+      "speaker": "庞统",
+      "text": "原稿还在内帐，你要怎么问军师？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-Q3:letter",
+          "text": "看完整来信，不只听一句转述。",
+          "next": "PT-LETTER-1"
+        },
+        {
+          "id": "PT-Q3:courier",
+          "text": "请送信的人说清送达经过。",
+          "next": "PT-COURIER-1"
+        },
+        {
+          "id": "PT-Q3:ask-pang",
+          "text": "当面问庞统为何把来信理解成争功。",
+          "next": "PT-ASKPANG-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-LETTER-1",
+      "speaker": "旁白",
+      "text": "我随陈简到内帐核阅来信。信中劝他谨慎，没有让他走哪条路，也没有命他冒险。所谓“怕人争功”，并不是信里的话。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-1"
+    },
+    {
+      "id": "PT-COURIER-1",
+      "speaker": "陈简",
+      "text": "来人交代得很清楚：原信一路封着，交到军师手上才拆。让军师慎行的话有，指使他走险路的话没有。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-COURIER-2"
+    },
+    {
+      "id": "PT-COURIER-2",
+      "speaker": "旁白",
+      "text": "陈简带我去核原信。送信人的说法与全文相符，“争功”是后来附上的解释。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-1"
+    },
+    {
+      "id": "PT-ASKPANG-1",
+      "speaker": "旁白",
+      "text": "陈简领我进内帐。庞统听见“争功”二字，把来信推到案边，让我从头看。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-ASKPANG-2"
+    },
+    {
+      "id": "PT-ASKPANG-2",
+      "speaker": "庞统",
+      "text": "孔明劝我慎行，没有叫我送命。至于我当时怎么想，那是我的气话，不能拿来作他的罪证。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-1"
+    },
+    {
+      "id": "PT-PANG-1",
+      "speaker": "旁白",
+      "text": "庞统没有收回信。我读完，把它压在死讯誊本旁边。原稿也找到了，字迹和修改处都对得上。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-2"
+    },
+    {
+      "id": "PT-PANG-2",
+      "speaker": "庞统",
+      "text": "原稿是我交出去的。陈简没有替谁隐瞒，你也不必再绕着他问。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-3"
+    },
+    {
+      "id": "PT-PANG-3",
+      "speaker": "我",
+      "text": "为什么？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-PANG-4"
+    },
+    {
+      "id": "PT-PANG-4",
+      "speaker": "庞统",
+      "text": "出征的人预备后事，并不稀奇。你既查到这里，想问的应当不止是谁写的。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q4"
+    },
+    {
+      "id": "PT-Q4",
+      "speaker": "庞统",
+      "text": "你看过原稿了，还有什么要问我？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-Q4:suicide",
+          "text": "既然是你写的，你早就决定求死。",
+          "next": "PT-Q4WRONG-1"
+        },
+        {
+          "id": "PT-Q4:routine",
+          "text": "只是预备后事，是我多虑了。",
+          "next": "PT-Q4WRONG-1"
+        },
+        {
+          "id": "PT-Q4:living",
+          "text": "若你能活着回来，希望这封信怎么办？",
+          "next": "PT-MOTIVE-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-Q4WRONG-1",
+      "speaker": "庞统",
+      "text": "预备一份后事，就一定是求死？换个说法，说将领都会预备，就一定没别的打算？你把两头都说尽了，倒不必听我答。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q4-REPAIR"
+    },
+    {
+      "id": "PT-Q4-REPAIR",
+      "speaker": "庞统",
+      "text": "我还在等你问清，不要先替我下结论。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-Q4-REPAIR:repair",
+          "text": "我还没查明缘由。若能活着回来，你希望这封信怎么办？",
+          "next": "PT-MOTIVE-1"
+        },
+        {
+          "id": "PT-Q4-REPAIR:insist",
+          "text": "原稿已经说明一切，不必再问。",
+          "next": "PT-FAIL-MOTIVE-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-FAIL-MOTIVE-1",
+      "speaker": "庞统",
+      "text": "那你拿着你的结论走吧。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAIL-MOTIVE-2"
+    },
+    {
+      "id": "PT-FAIL-MOTIVE-2",
+      "speaker": "旁白",
+      "text": "他把原信合起来。我知道是谁交了稿，却仍不知道这封死讯为什么非写不可。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-END-INV4"
+    },
+    {
+      "id": "PT-END-INV4",
+      "speaker": "查到了原稿，没查到缘由",
+      "text": "准备后事不等于主动求死，也不能据此排除另一层打算。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "ending": "investigation-motive",
+      "success": false,
+      "plan": "调查未竟"
+    },
+    {
+      "id": "PT-MOTIVE-1",
+      "speaker": "庞统",
+      "text": "我若回来，自然用不上。可主公还在犹疑。益州是我劝他取的，人也折损了这么多，他若此时回头……",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-MOTIVE-2",
+      "clue": "PT-MOTIVE-1-CLUE"
+    },
+    {
+      "id": "PT-MOTIVE-2",
+      "speaker": "我",
+      "text": "你想让他看见你的死讯，就不能回头。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-MOTIVE-3"
+    },
+    {
+      "id": "PT-MOTIVE-3",
+      "speaker": "庞统",
+      "text": "我活着，要一遍遍劝他负人。我若死在这里，他便多了一件不能放下的事。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-MOTIVE-4",
+      "clue": "PT-MOTIVE-3-CLUE"
+    },
+    {
+      "id": "PT-MOTIVE-4",
+      "speaker": "我",
+      "text": "可先来夺城的是我们。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-MOTIVE-5"
+    },
+    {
+      "id": "PT-MOTIVE-5",
+      "speaker": "庞统",
+      "text": "是。这句话洗不掉。人心却未必照着道理走。我知道，所以才叫陈简把“遇害”划了。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-MOTIVE-6",
+      "clue": "PT-MOTIVE-5-CLUE"
+    },
+    {
+      "id": "PT-MOTIVE-6",
+      "speaker": "陈简",
+      "text": "我改那两个字，是想让弟兄们知道为什么还要打。我同乡已经死在这里，总不能到头来只说一句，本不该来。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q5",
+      "clue": "PT-MOTIVE-6-CLUE"
+    },
+    {
+      "id": "PT-Q5",
+      "speaker": "庞统",
+      "text": "听过这些话，你还想核对哪一处？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-Q5:alive",
+          "text": "你活着继续劝，究竟哪里不够？",
+          "next": "PT-Q5A-1"
+        },
+        {
+          "id": "PT-Q5:sunk",
+          "text": "如果退兵，死去的人就真的白死了吗？",
+          "next": "PT-Q5B-1"
+        },
+        {
+          "id": "PT-Q5:revenge",
+          "text": "“遇害”送出去，会找谁报仇？",
+          "next": "PT-Q5C-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-Q5A-1",
+      "speaker": "庞统",
+      "text": "活着的人可以再劝，也可能再被驳回。死讯不能叫主公一定打赢，却能叫他难以停手。你要问我，我怕的是哪一种，我也不能说全是为了他。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-1"
+    },
+    {
+      "id": "PT-Q5B-1",
+      "speaker": "庞统",
+      "text": "我知道人活不过来。只是走了这么远，我还没学会怎样跟那些留下的人说，我们或许该回去了。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-1"
+    },
+    {
+      "id": "PT-Q5C-1",
+      "speaker": "陈简",
+      "text": "自然是……",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q5C-2"
+    },
+    {
+      "id": "PT-Q5C-2",
+      "speaker": "旁白",
+      "text": "他没把话说完。帐外有人在核降兵家属的名册，那几个名字与城里的守军同乡同姓。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q5C-3"
+    },
+    {
+      "id": "PT-Q5C-3",
+      "speaker": "庞统",
+      "text": "所以我改了。可我改得了这一份，未必改得了以后每个人的说法。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-1"
+    },
+    {
+      "id": "PT-FAMILY-1",
+      "speaker": "旁白",
+      "text": "安置处的门还关着。几户降兵家属已经获准离开，出营名册与接应回执却尚未对上。一个孩子抱着包袱，问母亲今天能不能走。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-2"
+    },
+    {
+      "id": "PT-FAMILY-2",
+      "speaker": "陈简",
+      "text": "军师说过，不许拿他们泄愤。可有这句话，还得核人、交接。接应处在等最后一份名册。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-3"
+    },
+    {
+      "id": "PT-FAMILY-3",
+      "speaker": "我",
+      "text": "把名字核清。我送过去，拿回他们已经接到人的回信。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAMILY-4"
+    },
+    {
+      "id": "PT-FAMILY-4",
+      "speaker": "旁白",
+      "text": "陈简重新摊开名册。这一次，他把“奉令放行”下面的接手人姓名也填上了。事情可以交给具体的人去办，不必等军师的生死。先一批出营的母子已由接应人领走，剩下几户也有了明确去处。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-RETURN-1"
+    },
+    {
+      "id": "PT-RETURN-1",
+      "speaker": "庞统",
+      "text": "你查了一圈，现在还觉得是主公或孔明要害我？",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-RETURN-2"
+    },
+    {
+      "id": "PT-RETURN-2",
+      "speaker": "我",
+      "text": "不。但也不能只用一句预备后事，把你的打算带过去。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-Q6"
+    },
+    {
+      "id": "PT-Q6",
+      "speaker": "庞统",
+      "text": "你查到这里，说说你以为我想让这封信做什么。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-Q6:duty",
+          "text": "你只是预备后事，愿意替主公挡下危险。",
+          "next": "PT-FAIL-TRUTH-1"
+        },
+        {
+          "id": "PT-Q6:truth",
+          "text": "你想让主公背上替你完成大业的责任；你自己也不愿承认，这条路可能该停了。",
+          "next": "PT-TRUTH-1"
+        },
+        {
+          "id": "PT-Q6:rival",
+          "text": "你想用死亡证明自己胜过孔明，让主公永远记得你。",
+          "next": "PT-FAIL-TRUTH-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-FAIL-TRUTH-1",
+      "speaker": "庞统",
+      "text": "若只为这些，我何必在意这封信会让主公怎样继续？你查到字是谁写的，却把它要做的事漏了。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-FAIL-TRUTH-2"
+    },
+    {
+      "id": "PT-FAIL-TRUTH-2",
+      "speaker": "旁白",
+      "text": "我没有把这些事连起来。庞统起身准备出营，谈话就此中断。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "next": "PT-END-INV6"
+    },
+    {
+      "id": "PT-END-INV6",
+      "speaker": "那封信仍未读懂",
+      "text": "是谁写的已经查清；他希望死讯让别人做什么，才是尚缺的一步。",
+      "scene": "雒城 · 书信调查",
+      "place": "军营",
+      "ending": "investigation-truth",
+      "success": false,
+      "plan": "调查未竟"
+    },
+    {
+      "id": "PT-TRUTH-1",
+      "speaker": "庞统",
+      "text": "……你说中了我不愿说的那一半。可听明白，不等于你替我找到了别的路。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-TRUTH-2",
+      "clue": "PT-TRUTH-1-CLUE"
+    },
+    {
+      "id": "PT-TRUTH-2",
+      "speaker": "我",
+      "text": "我见过一些比今天更晚的事。你可以不信，但先听我讲完。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-TRUTH-3"
+    },
+    {
+      "id": "PT-TRUTH-3",
+      "speaker": "旁白",
+      "text": "我从五丈原的那一夜讲起，将此后亲历的事一件件告诉庞统。他没有打断，只在听到熟悉的人名时抬眼看我。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-TRUTH-4"
+    },
+    {
+      "id": "PT-TRUTH-4",
+      "speaker": "我（心声）",
+      "text": "此前经历过什么，就说什么。能不能让他信服，还要听他的回答。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PX-01-INTRO"
+    },
+    {
+      "id": "PT-S0",
+      "speaker": "庞统",
+      "text": "你说见过后来的事。你想从哪一件说起？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-S0:loss",
+          "text": "把后来没能救回的人，以及战争留下的代价告诉他。",
+          "next": "PT-LOSS-1"
+        },
+        {
+          "id": "PT-S0:hope",
+          "text": "把这一程真正救回的人告诉他。",
+          "next": "PT-HOPE-1"
+        },
+        {
+          "id": "PT-S0:feign",
+          "text": "若你放不下进兵，有没有办法留下死讯，却保住性命？",
+          "next": "PT-FEIGN-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-LOSS-1",
+      "speaker": "我",
+      "text": "{lossText}",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-LOSS-2"
+    },
+    {
+      "id": "PT-LOSS-2",
+      "speaker": "庞统",
+      "text": "你看见的那些事，我没有看见。可后来每个人的决定，也都是我替他们作的吗？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-LOSS-3"
+    },
+    {
+      "id": "PT-LOSS-3",
+      "speaker": "我（心声）",
+      "text": "{lossReflection}",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-LOSS-CHOICE"
+    },
+    {
+      "id": "PT-LOSS-CHOICE",
+      "speaker": "庞统",
+      "text": "后来每个人的决定，也都是我替他们作的吗？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-LOSS-CHOICE:blame",
+          "text": "没有你的死，他们就不会走到那一步。你必须认下这些后果。",
+          "next": "PT-DEATH-1"
+        },
+        {
+          "id": "PT-LOSS-CHOICE:release",
+          "text": "不能全算在你身上。但你眼下正想用自己的死，让主公更难停手。",
+          "next": "PT-RETREAT-1"
+        },
+        {
+          "id": "PT-LOSS-CHOICE:compromise",
+          "text": "你若仍放不下进兵，就让信留下，人离开。",
+          "next": "PT-FEIGN-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-HOPE-1",
+      "speaker": "我",
+      "text": "{savedText}",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-HOPE-2"
+    },
+    {
+      "id": "PT-HOPE-2",
+      "speaker": "庞统",
+      "text": "救下一些人，总是好的。可我若跟你走，天下又能怎样？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-HOPE-3"
+    },
+    {
+      "id": "PT-HOPE-3",
+      "speaker": "我（心声）",
+      "text": "{savedReflection}",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-HOPE-CHOICE"
+    },
+    {
+      "id": "PT-HOPE-CHOICE",
+      "speaker": "庞统",
+      "text": "救下一些人，总是好的。可我若跟你走，天下又能怎样？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-HOPE-CHOICE:modest",
+          "text": "我不能保证天下怎样。但有人已经活下来了，你可以跟我去试另一条路。",
+          "next": "PT-FUTURE-1"
+        },
+        {
+          "id": "PT-HOPE-CHOICE:perfect",
+          "text": "只要你和孔明都在，后来的天下一定会更好。",
+          "next": "PT-PROMISE-1"
+        },
+        {
+          "id": "PT-HOPE-CHOICE:leave",
+          "text": "我不敢许诺后世。你可以先活下来，离开眼前这场仗。",
+          "next": "PT-RETREAT-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-PROMISE-1",
+      "speaker": "庞统",
+      "text": "你在怪我把一条路当成非走不可，如今又要我和孔明替你保证天下。若我们也做不到呢？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-PROMISE-CHOICE"
+    },
+    {
+      "id": "PT-PROMISE-CHOICE",
+      "speaker": "庞统",
+      "text": "这句话，我还可以收回来。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-PROMISE-CHOICE:withdraw",
+          "text": "我说过头了。你们可以去看、去学，能帮到谁，再一起想办法。",
+          "next": "PT-FUTURE-1"
+        },
+        {
+          "id": "PT-PROMISE-CHOICE:insist",
+          "text": "你们必须做到，否则我这一程就白走了。",
+          "next": "PT-DEATH-1"
+        },
+        {
+          "id": "PT-PROMISE-CHOICE:feign",
+          "text": "先不谈后世。我们把眼前的死局解开。",
+          "next": "PT-FEIGN-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-RETREAT-1",
+      "speaker": "庞统",
+      "text": "若不再打，我拿什么跟主公交代？那些已死的人呢？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-2"
+    },
+    {
+      "id": "PT-RETREAT-2",
+      "speaker": "我",
+      "text": "告诉他你现在的判断。你可以承认不愿再走下去，不必先证明自己这一生都错了。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-3"
+    },
+    {
+      "id": "PT-RETREAT-3",
+      "speaker": "庞统",
+      "text": "我劝他走到这里，又先退开。他未必肯原谅我。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-4"
+    },
+    {
+      "id": "PT-RETREAT-4",
+      "speaker": "我",
+      "text": "我也不能替他答应。但这个回答，你活着才听得到。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-5"
+    },
+    {
+      "id": "PT-RETREAT-5",
+      "speaker": "旁白",
+      "text": "庞统望着日期空白的文书，良久，把它翻了过去。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-6"
+    },
+    {
+      "id": "PT-RETREAT-6",
+      "speaker": "庞统",
+      "text": "那就不要替我编一个战死的名声。我去见主公。你和陈简把家属的交接办完，军务我亲自交。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-CONFIRM"
+    },
+    {
+      "id": "PT-RETREAT-CONFIRM",
+      "speaker": "庞统",
+      "text": "我准备亲自向主公说明退出。你要陪我去，还是还有话没说清？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-RETREAT-CONFIRM:confirm",
+          "text": "陪他去见刘备，承担真实退出的后果。",
+          "next": "PX-GATE-RETREAT"
+        },
+        {
+          "id": "PT-RETREAT-CONFIRM:back",
+          "text": "先等一等，我们再谈另一种办法。",
+          "next": "PT-S0"
+        }
+      ]
+    },
+    {
+      "id": "PT-RETREAT-END-1",
+      "speaker": "旁白",
+      "text": "刘备听完，没有当场挽留。庞统交出手中的军务，撤回死讯。临走前，陈简送来回执：名册上的几户人，接应处都已收到。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-END-2"
+    },
+    {
+      "id": "PT-RETREAT-END-2",
+      "speaker": "旁白",
+      "text": "在这条改写后的岁月里，刘备未能顺利取得益州，最终退回荆州。关羽、张飞还在等他。三人也曾再谋进取，后来谈得越来越少。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-END-3"
+    },
+    {
+      "id": "PT-RETREAT-END-3",
+      "speaker": "旁白",
+      "text": "又过了许多年。他们各自越过了原本的死期，却在一两年间相继病逝。割据仍延续了一段时间，直到国力更强的魏完成统一。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-RETREAT-END-4"
+    },
+    {
+      "id": "PT-RETREAT-END-4",
+      "speaker": "旁白",
+      "text": "山中，庞统修好漏雨的屋顶，又把炉上的水添满。天下没有照他年轻时想的那样走，他也终于不再日日问自己，这一生是否算赢。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-END-RETREAT"
+    },
+    {
+      "id": "PT-END-RETREAT",
+      "speaker": "山中有归人",
+      "text": "庞统撤回死讯，退出战局。大业未成，这一条岁月里，仍有人多活了几年。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "ending": "retreat",
+      "success": true,
+      "plan": "架空结局",
+      "requirements": {
+        "proof": 10,
+        "care": 10
+      },
+      "requiredClues": [
+        "PX-06-FACT",
+        "PX-10-FACT"
+      ]
+    },
+    {
+      "id": "PT-FEIGN-1",
+      "speaker": "庞统",
+      "text": "你要我活着，却让主公当我已经死了。往后他们拿我的名字做什么，我连开口的资格也没有。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-2"
+    },
+    {
+      "id": "PT-FEIGN-2",
+      "speaker": "我",
+      "text": "是。这个办法保得住人，收不回死讯。你得自己选。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-3"
+    },
+    {
+      "id": "PT-FEIGN-3",
+      "speaker": "陈简",
+      "text": "军师不死，文书便是假的。我愿意送人走，可不愿再替你们编谁杀了谁。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-4"
+    },
+    {
+      "id": "PT-FEIGN-4",
+      "speaker": "庞统",
+      "text": "不写遇害，不添敌军的罪名，不让随行的人陪葬。先把那几户人交出去。我换下衣物，从接应用的侧路离营。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-5"
+    },
+    {
+      "id": "PT-FEIGN-5",
+      "speaker": "旁白",
+      "text": "陈简核过退路与交接的人。他仍不赞成这件事，却答应不让更多人被卷进来。呈报只有一份，由他亲手递送。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-CONFIRM"
+    },
+    {
+      "id": "PT-FEIGN-CONFIRM",
+      "speaker": "庞统",
+      "text": "死讯送出就收不回了，你准备按约定安排，还是再谈？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-FEIGN-CONFIRM:confirm",
+          "text": "按约定安排假死与秘密离营。",
+          "next": "PX-GATE-FEIGN"
+        },
+        {
+          "id": "PT-FEIGN-CONFIRM:back",
+          "text": "不送这封假死讯，回去重新谈。",
+          "next": "PT-S0"
+        }
+      ]
+    },
+    {
+      "id": "PT-FEIGN-END-1",
+      "speaker": "旁白",
+      "text": "文书送到刘备手中时，庞统已经脱下旧衣，离开军营。没有找到遗体的疑问，渐渐淹没在继续进兵的号令里。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-END-2"
+    },
+    {
+      "id": "PT-FEIGN-END-2",
+      "speaker": "旁白",
+      "text": "刘备仍攻取益州。后来的大事，大体沿着我熟悉的方向发生。已交接的家属平安离去，这件事没有被死讯夺走。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-END-3"
+    },
+    {
+      "id": "PT-FEIGN-END-3",
+      "speaker": "旁白",
+      "text": "多年后，一个行客在庞统面前谈起凤雏之死，说得比当年的呈报还详尽。庞统听了半晌，把热水递给他，没有纠正。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FEIGN-END-4"
+    },
+    {
+      "id": "PT-FEIGN-END-4",
+      "speaker": "我（心声）",
+      "text": "他活过了原本的死期，却得一辈子听别人讲述自己的死。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-END-FEIGN"
+    },
+    {
+      "id": "PT-END-FEIGN",
+      "speaker": "无名者听旧事",
+      "text": "人离开了，死讯仍在流传。他保住了性命，也失去了公开解释自己的资格。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "ending": "feign",
+      "success": true,
+      "plan": "架空结局",
+      "requirements": {
+        "proof": 10,
+        "stores": 8
+      },
+      "requiredClues": [
+        "PX-06-FACT",
+        "PX-10-FACT"
+      ]
+    },
+    {
+      "id": "PT-DEATH-1",
+      "speaker": "庞统",
+      "text": "你拿后来所有人的命压我，却不能证明他们只有这一条路。我不能因为你替我算完了一生，就照着你的结论活。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-2"
+    },
+    {
+      "id": "PT-DEATH-2",
+      "speaker": "我",
+      "text": "我是不想再看见有人死。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-3"
+    },
+    {
+      "id": "PT-DEATH-3",
+      "speaker": "庞统",
+      "text": "我知道。可你如今也听不见别的回答了。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-4"
+    },
+    {
+      "id": "PT-DEATH-4",
+      "speaker": "旁白",
+      "text": "我把查明的险路再说了一遍，也把可用的退路留给他。庞统仍决定随军出营。他知道危险，仍把希望押在自己的判断上。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-ACT"
+    },
+    {
+      "id": "PT-DEATH-ACT",
+      "speaker": "庞统",
+      "text": "出营号声已经响起。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-DEATH-ACT:family",
+          "text": "去安置处完成交接，把眼前能带走的人送出去。",
+          "next": "PT-DEATH-END-1"
+        },
+        {
+          "id": "PT-DEATH-ACT:last",
+          "text": "再到营门追劝一次，把交接交给陈简。",
+          "next": "PT-DEATH-LAST-1"
+        }
+      ]
+    },
+    {
+      "id": "PT-DEATH-LAST-1",
+      "speaker": "旁白",
+      "text": "我追到营门，又说了一遍那条退路。庞统勒马听完，没有回头。陈简拿着补齐的名册从侧门离开，去办我们已经答应的事。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-END-1"
+    },
+    {
+      "id": "PT-DEATH-END-1",
+      "speaker": "旁白",
+      "text": "庞统没能回来。确报送到时，陈简才在那份文书上填了日期。此前查明的危险成了战场上的事实，却没有因此变成一场值得的死亡。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-END-2"
+    },
+    {
+      "id": "PT-DEATH-END-2",
+      "speaker": "陈简",
+      "text": "我仍写阵亡。军师说过，不许添罪名。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-END-3"
+    },
+    {
+      "id": "PT-DEATH-END-3",
+      "speaker": "旁白",
+      "text": "死讯坚定了进兵的意志，却没有让夺城变得容易。“替军师报仇”的声音越来越响，他留下的约束却未必有人听。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-END-4"
+    },
+    {
+      "id": "PT-DEATH-END-4",
+      "speaker": "陈简",
+      "text": "另一份回信也到了。那几户人都接到了，一个不少。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-DEATH-END-5"
+    },
+    {
+      "id": "PT-DEATH-END-5",
+      "speaker": "我（心声）",
+      "text": "我没能劝住他，也不能再说什么都没改变。这些人活着，不是为了证明我们谁赢了那场争论。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-END-DEATH"
+    },
+    {
+      "id": "PT-END-DEATH",
+      "speaker": "死讯未能回答的事",
+      "text": "庞统仍然牺牲，没有换来期待的局面。另一份回执留下了获救者的名字。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "ending": "sacrifice",
+      "success": true,
+      "plan": "架空结局"
+    },
+    {
+      "id": "PT-FUTURE-1",
+      "speaker": "庞统",
+      "text": "去到那里，我能做什么？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-2"
+    },
+    {
+      "id": "PT-FUTURE-2",
+      "speaker": "我",
+      "text": "我不知道你能做到多少。你得先了解他们的难处，也得学许多从没见过的东西。我只是不想再让一封死讯替你过完这一生。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-3"
+    },
+    {
+      "id": "PT-FUTURE-3",
+      "speaker": "庞统",
+      "text": "孔明呢？",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-4"
+    },
+    {
+      "id": "PT-FUTURE-4",
+      "speaker": "我",
+      "text": "我先带你去见他。他还有军务要交代，也得自己愿意走。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-5"
+    },
+    {
+      "id": "PT-FUTURE-5",
+      "speaker": "旁白",
+      "text": "庞统把原稿交还陈简，让他注明作废。他没有替刘备许诺撤军，只亲自交代自己的退出、军务与家属安置。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-6"
+    },
+    {
+      "id": "PT-FUTURE-6",
+      "speaker": "陈简",
+      "text": "我不懂你们要去哪。这里已经答应的事，办完再走。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-CONFIRM"
+    },
+    {
+      "id": "PT-FUTURE-CONFIRM",
+      "speaker": "庞统",
+      "text": "我愿意再往前走一步。但这里的交接，要先办完。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "dialogue": {
+        "listener": "庞统"
+      },
+      "choices": [
+        {
+          "id": "PT-FUTURE-CONFIRM:confirm",
+          "text": "完成交接，带他去见诸葛亮，再一起回到后世。",
+          "next": "PX-GATE-FUTURE"
+        },
+        {
+          "id": "PT-FUTURE-CONFIRM:back",
+          "text": "我还不能替他决定，先把话说清楚。",
+          "next": "PT-S0"
+        }
+      ]
+    },
+    {
+      "id": "PT-FUTURE-END-1",
+      "speaker": "旁白",
+      "text": "接应的回执送回，军务也有了接手的人。庞统主动伸出手，触到归途的光。这次我没有拉他，是他自己走了过来。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-END-2"
+    },
+    {
+      "id": "PT-FUTURE-END-2",
+      "speaker": "旁白",
+      "text": "五丈原，灯仍亮着。诸葛亮看见庞统，久久没有开口。随后问的，却是外面军情怎样、退军安排交给了谁。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-END-3"
+    },
+    {
+      "id": "PT-FUTURE-END-3",
+      "speaker": "诸葛亮",
+      "text": "我想去看。但有些事，不能因我想走，就留给旁人猜。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-FUTURE-END-4"
+    },
+    {
+      "id": "PT-FUTURE-END-4",
+      "speaker": "旁白",
+      "text": "军务与退军安排交代妥当，诸葛亮才收起案上的笔。他病势未愈，庞统扶着他。归途的光将我们带向一个他们从未见过的早晨。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-MODERN-1"
+    },
+    {
+      "id": "PT-MODERN-1",
+      "speaker": "旁白",
+      "text": "现代。诸葛亮先接受了治疗与休养。庞统也发现，听得懂一句话，并不等于懂得这个时代怎样运转。我们花了很长时间学习。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-MODERN-2"
+    },
+    {
+      "id": "PT-MODERN-2",
+      "speaker": "旁白",
+      "text": "后来，一场暴雨过后，我们来到临时安置处。有人在找失散的家人，登记的人手不够。庞统坐下核对去向，诸葛亮把重复的名字逐项问清。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-MODERN-3"
+    },
+    {
+      "id": "PT-MODERN-3",
+      "speaker": "庞统",
+      "text": "这个名字有两处记录。先别说他失踪，去问问后面那辆车。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-MODERN-4"
+    },
+    {
+      "id": "PT-MODERN-4",
+      "speaker": "旁白",
+      "text": "车门打开，一个老人被搀下来。等待的人迎了上去。庞统把笔搁下，看着他们走进屋里。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-MODERN-5"
+    },
+    {
+      "id": "PT-MODERN-5",
+      "speaker": "我（心声）",
+      "text": "没有人知道这一次能改变多少。至少今天，有一个人等到了。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "next": "PT-END-FUTURE"
+    },
+    {
+      "id": "PT-END-FUTURE",
+      "speaker": "还有人等着回来",
+      "text": "庞统与诸葛亮来到后世。从重新学习，到参与一次具体的救援，他们开始了未曾设想的生活。",
+      "scene": "雒城 · 去向",
+      "place": "军营",
+      "ending": "future",
+      "success": true,
+      "plan": "架空结局",
+      "requirements": {
+        "proof": 10,
+        "trust": 12
+      },
+      "requiredClues": [
+        "PX-06-FACT",
+        "PX-10-FACT"
+      ]
+    },
+    {
+      "id": "PX-01-INTRO",
+      "speaker": "旁白",
+      "text": "白马在槽边低头喝水，马夫解开鞍带，摸了摸马腹被压出的汗痕。军师还在帐里，出发的号令尚未响。",
+      "next": "PX-01-ASK",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-ASK",
+      "speaker": "我",
+      "text": "换了主公的马，就一定会被人认作主公吗？",
+      "next": "PX-01-FACT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-FACT",
+      "speaker": "马夫",
+      "text": "认人看旗、看随从，也看脸。白马显眼是真的，拿它就说谁要害谁，我没见过这样的凭据。",
+      "next": "PX-01-WAIT",
+      "scene": "帐外的缰绳",
+      "place": "马棚",
+      "clue": "PX-01-FACT"
+    },
+    {
+      "id": "PX-01-WAIT",
+      "speaker": "旁白",
+      "text": "他把松开的鞍带放回原处，等我说完。马并不知道围着它生出了多少猜测，只向水桶又挪了一步。",
+      "next": "PX-01-Q1",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-1-REPLY",
+      "speaker": "马夫",
+      "text": "我亲眼见主公让马，至于他心里想什么，我答不了。",
+      "next": "PX-01-Q1-1-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "换马经过被记作见闻，未附加没有证据的谋害动机。",
+      "next": "PX-01-Q2",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-2-REPLY",
+      "speaker": "马夫",
+      "text": "这条带子松了，我正要换。",
+      "next": "PX-01-Q1-2-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "松带被换下，实际行路隐患得到处理。",
+      "next": "PX-01-Q2",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-3-REPLY",
+      "speaker": "马夫",
+      "text": "旗由护卫带，你得去问他们。",
+      "next": "PX-01-Q1-3-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "查验方向转向护卫，未把马色当作完整敌情。",
+      "next": "PX-01-Q2",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q1",
+      "speaker": "马夫",
+      "text": "要查这匹马，你先查哪一处？",
+      "scene": "帐外的缰绳",
+      "place": "马棚",
+      "dialogue": {
+        "listener": "马夫",
+        "clue": "PX-01-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-01-Q1-1",
+          "text": "请你说清换马的经过，亲见的与听来的分开。",
+          "next": "PX-01-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-01-Q1-2",
+          "text": "看看鞍具是否合适，先免去行路时能查出的险处。",
+          "next": "PX-01-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-01-Q1-3",
+          "text": "问清出发时随行旗号，不能只盯着马的颜色。",
+          "next": "PX-01-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-01-Q2-1-REPLY",
+      "speaker": "马夫",
+      "text": "这样我愿意陪你说，别叫我作没见过的证。",
+      "next": "PX-01-Q2-1-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "换马成为待商量的减险办法，没有被包装成破获阴谋。",
+      "next": "PX-01-Q3",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2-2-REPLY",
+      "speaker": "马夫",
+      "text": "走得稳才成，陌生马也有脾气。",
+      "next": "PX-01-Q2-2-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "马夫准备牵马试步，未强迫军师立即换乘。",
+      "next": "PX-01-Q3",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2-3-REPLY",
+      "speaker": "马夫",
+      "text": "我管马，他们管路，得一块儿问。",
+      "next": "PX-01-Q2-3-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "减险安排涉及真实经手者，而非换一匹马便宣告安全。",
+      "next": "PX-01-Q3",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q2",
+      "speaker": "马夫",
+      "text": "若劝军师换一匹不显眼的马，你怎么说？",
+      "scene": "帐外的缰绳",
+      "place": "马棚",
+      "dialogue": {
+        "listener": "马夫",
+        "clue": "PX-01-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-01-Q2-1",
+          "text": "只说白马易被注意，请他考虑，不把推测当成伏兵已经认准他。",
+          "next": "PX-01-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-01-Q2-2",
+          "text": "先请他试走几步，看身体和鞍具是否合适。",
+          "next": "PX-01-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-01-Q2-3",
+          "text": "请护卫一并调整随行间距，换马不能代替护卫。",
+          "next": "PX-01-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-01-Q3-1-REPLY",
+      "speaker": "马夫",
+      "text": "我留一匹养足的，不让它先去驮粮。",
+      "next": "PX-01-Q3-1-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "备用坐骑留在可接应处，后续不凭空出现。",
+      "next": "PX-02-INTRO",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3-2-REPLY",
+      "speaker": "马夫",
+      "text": "前蹄我再看一次，你把护卫叫来。",
+      "next": "PX-01-Q3-2-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "护卫当面听见检查结果，马具状况不再靠转述。",
+      "next": "PX-02-INTRO",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3-3-REPLY",
+      "speaker": "马夫",
+      "text": "别写他已经答应，他还没有开口。",
+      "next": "PX-01-Q3-3-RESULT",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "记录保留提议与实际决定的区别。",
+      "next": "PX-02-INTRO",
+      "scene": "帐外的缰绳",
+      "place": "马棚"
+    },
+    {
+      "id": "PX-01-Q3",
+      "speaker": "马夫",
+      "text": "他如果不肯换，马棚还能做什么？",
+      "scene": "帐外的缰绳",
+      "place": "马棚",
+      "dialogue": {
+        "listener": "马夫",
+        "clue": "PX-01-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-01-Q3-1",
+          "text": "把备用马留好，伤马时可以替换。",
+          "next": "PX-01-Q3-1-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-01-Q3-2",
+          "text": "照常验蹄验鞍，把查过的地方告诉护卫。",
+          "next": "PX-01-Q3-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-01-Q3-3",
+          "text": "尊重他的决定，但把换马的请求和理由留在记录里。",
+          "next": "PX-01-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-02-INTRO",
+      "speaker": "旁白",
+      "text": "斥候用刀背拨开路边枯草，露出一串深浅不一的蹄印。山道在前方分岔，一路近城，一路绕过低坡。",
+      "next": "PX-02-ASK",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-ASK",
+      "speaker": "我",
+      "text": "近路已经查过了吗？",
+      "next": "PX-02-FACT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-FACT",
+      "speaker": "斥候",
+      "text": "昨夜查到坡口，里头没有走完。绕路今晨有人回来，但路远。没看见伏兵，不是保证没有。",
+      "next": "PX-02-WAIT",
+      "scene": "两条进路",
+      "place": "营外岔道",
+      "clue": "PX-02-FACT"
+    },
+    {
+      "id": "PX-02-WAIT",
+      "speaker": "旁白",
+      "text": "远处传来伐木声，斥候停下来听了片刻，又摇头。隔着坡，他还不能判断声音来自哪里。",
+      "next": "PX-02-Q1",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-1-REPLY",
+      "speaker": "斥候",
+      "text": "我领两个人进去，回报前别让大队跟进。",
+      "next": "PX-02-Q1-1-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "补查队先行，主队没有把不完整回报当作放行。",
+      "next": "PX-02-Q2",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-2-REPLY",
+      "speaker": "斥候",
+      "text": "绕路要带水，走到半途没有井。",
+      "next": "PX-02-Q1-2-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "改路提议包含耗时与供水，仍待军师决定。",
+      "next": "PX-02-Q2",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-3-REPLY",
+      "speaker": "斥候",
+      "text": "等可以，别把所有人挤在一个弯里。",
+      "next": "PX-02-Q1-3-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "等待位置分散到安全空地，急于赶路没有变成盲进。",
+      "next": "PX-02-Q2",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q1",
+      "speaker": "斥候",
+      "text": "军师要赶时辰，近路怎么报？",
+      "scene": "两条进路",
+      "place": "营外岔道",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "PX-02-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-02-Q1-1",
+          "text": "写清只查到坡口，请求补查里面，不报全路安全。",
+          "next": "PX-02-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-02-Q1-2",
+          "text": "建议改走已回报的绕路，把多用的时辰一并说明。",
+          "next": "PX-02-Q1-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-02-Q1-3",
+          "text": "请主队在岔道等回报，护卫守住两侧。",
+          "next": "PX-02-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-02-Q2-1-REPLY",
+      "speaker": "斥候",
+      "text": "我看清再说，不编一个人数给你。",
+      "next": "PX-02-Q2-1-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "声音保留为待查事项，没有变成虚构敌军。",
+      "next": "PX-02-Q3",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2-2-REPLY",
+      "speaker": "斥候",
+      "text": "别惊马，我去告诉前队。",
+      "next": "PX-02-Q2-2-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "警戒提高，队伍没有因无证惊报四散。",
+      "next": "PX-02-Q3",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2-3-REPLY",
+      "speaker": "斥候",
+      "text": "这段够两匹马错身，车先靠外。",
+      "next": "PX-02-Q2-3-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "退路保留，谨慎行动不依赖先猜中敌情。",
+      "next": "PX-02-Q3",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q2",
+      "speaker": "斥候",
+      "text": "木声一直没停，要把它算敌情吗？",
+      "scene": "两条进路",
+      "place": "营外岔道",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "PX-02-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-02-Q2-1",
+          "text": "标作未明声响，请斥候看清来源再报。",
+          "next": "PX-02-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-02-Q2-2",
+          "text": "先提醒随行人留意，不高喊有埋伏。",
+          "next": "PX-02-Q2-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-02-Q2-3",
+          "text": "让后队留出退路，前方不明时不堵住回身处。",
+          "next": "PX-02-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-02-Q3-1-REPLY",
+      "speaker": "斥候",
+      "text": "我把回报送到那人手上，不再满营找你。",
+      "next": "PX-02-Q3-1-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "接报对象明确，斥候与主队建立实际联络。",
+      "next": "PX-03-INTRO",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3-2-REPLY",
+      "speaker": "斥候",
+      "text": "水囊留给前排，后面还有车。",
+      "next": "PX-02-Q3-2-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "等待的物资被安排好，伤弱者不必硬站在路中。",
+      "next": "PX-03-INTRO",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3-3-REPLY",
+      "speaker": "斥候",
+      "text": "近路短，没查完；绕路长，今晨有人走过，就这样写。",
+      "next": "PX-02-Q3-3-RESULT",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "路线比较不混淆速度与安全确定性。",
+      "next": "PX-03-INTRO",
+      "scene": "两条进路",
+      "place": "营外岔道"
+    },
+    {
+      "id": "PX-02-Q3",
+      "speaker": "斥候",
+      "text": "回报若迟了，谁来决定继续等还是走？",
+      "scene": "两条进路",
+      "place": "营外岔道",
+      "dialogue": {
+        "listener": "斥候",
+        "clue": "PX-02-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-02-Q3-1",
+          "text": "请军师定时限，并指定接报护卫，不能由传话人擅改。",
+          "next": "PX-02-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-02-Q3-2",
+          "text": "先备水和遮阳处，让等待不是空耗体力。",
+          "next": "PX-02-Q3-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-02-Q3-3",
+          "text": "把两条路的已知与未知并排呈上，请他权衡。",
+          "next": "PX-02-Q3-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-03-INTRO",
+      "speaker": "旁白",
+      "text": "陈简把封好的书函放在案内，另把可查的送件簿推到灯下。印泥已经干了，绳结却没有拆动。",
+      "next": "PX-03-ASK",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-ASK",
+      "speaker": "我",
+      "text": "我若想核对受信者，是否一定要拆封？",
+      "next": "PX-03-FACT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-FACT",
+      "speaker": "陈简",
+      "text": "送件簿写得明白，封函不必拆。原稿看过什么，你可以记；没有准许的封件，不要拿查真相作由头。",
+      "next": "PX-03-WAIT",
+      "scene": "封口的印",
+      "place": "书帐",
+      "clue": "PX-03-FACT"
+    },
+    {
+      "id": "PX-03-WAIT",
+      "speaker": "旁白",
+      "text": "帐口的人影从纸面上掠过。陈简用手压住卷角，等风停下才继续翻页。",
+      "next": "PX-03-Q1",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-1-REPLY",
+      "speaker": "陈简",
+      "text": "能查的先查，不必用偷拆来证明认真。",
+      "next": "PX-03-Q1-1-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "受信人与日期由可阅文书核对，封缄完整。",
+      "next": "PX-03-Q2",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-2-REPLY",
+      "speaker": "陈简",
+      "text": "我陪你去问，不能替他点头。",
+      "next": "PX-03-Q1-2-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "查阅申请送达，获准前仍不拆封。",
+      "next": "PX-03-Q2",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-3-REPLY",
+      "speaker": "陈简",
+      "text": "他知道何时走，不一定知道信里写什么。",
+      "next": "PX-03-Q1-3-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "递送安排被核实，送件人未被逼着猜内容。",
+      "next": "PX-03-Q2",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q1",
+      "speaker": "陈简",
+      "text": "有人说不拆就永远不知道，你怎么查？",
+      "scene": "封口的印",
+      "place": "书帐",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-03-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-03-Q1-1",
+          "text": "先对送件簿与原稿的身份、日期，不动封函。",
+          "next": "PX-03-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-03-Q1-2",
+          "text": "向军师说明疑处，请他决定是否亲自开封。",
+          "next": "PX-03-Q1-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-03-Q1-3",
+          "text": "请送件人说明递送约定，只问他亲自经手的部分。",
+          "next": "PX-03-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-03-Q2-1-REPLY",
+      "speaker": "陈简",
+      "text": "哪笔是我写的，我认，不必把别人的也算给我。",
+      "next": "PX-03-Q2-1-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "誊写差错得到具体更正，未扩成无证的整册造假。",
+      "next": "PX-03-Q3",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2-2-REPLY",
+      "speaker": "陈简",
+      "text": "两个人看，漏字少些。",
+      "next": "PX-03-Q2-2-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "互校形成新的查验记录，原件未被毁掉。",
+      "next": "PX-03-Q3",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2-3-REPLY",
+      "speaker": "陈简",
+      "text": "我会报延后的时辰，不让送件的人白等。",
+      "next": "PX-03-Q2-3-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "递送暂缓有了明确原因，未在仓促中发出错稿。",
+      "next": "PX-03-Q3",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q2",
+      "speaker": "陈简",
+      "text": "我誊错过一个字，你要把这一册全废掉吗？",
+      "scene": "封口的印",
+      "place": "书帐",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-03-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-03-Q2-1",
+          "text": "把错字与原稿对照，标明改处，其他逐项复核。",
+          "next": "PX-03-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-03-Q2-2",
+          "text": "请另一名书佐与你互校，留住原稿和改稿。",
+          "next": "PX-03-Q2-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-03-Q2-3",
+          "text": "先暂停这份递送，给你时间核完再交。",
+          "next": "PX-03-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-03-Q3-1-REPLY",
+      "speaker": "陈简",
+      "text": "这样后来人不用把每封都重新拆一遍。",
+      "next": "PX-03-Q3-1-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "查阅记录保留证据边界，已知与未知不混写。",
+      "next": "PX-04-INTRO",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3-2-REPLY",
+      "speaker": "陈简",
+      "text": "誊本封面写清不是原件。",
+      "next": "PX-03-Q3-2-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "副本身份明确，玩家没有私自带走封函。",
+      "next": "PX-04-INTRO",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3-3-REPLY",
+      "speaker": "陈简",
+      "text": "我叫送件的回来一起认。",
+      "next": "PX-03-Q3-3-RESULT",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "各人确认自己经手的部分，没人替所有人担保。",
+      "next": "PX-04-INTRO",
+      "scene": "封口的印",
+      "place": "书帐"
+    },
+    {
+      "id": "PX-03-Q3",
+      "speaker": "陈简",
+      "text": "核过的东西要怎么留给后来的人看？",
+      "scene": "封口的印",
+      "place": "书帐",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-03-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-03-Q3-1",
+          "text": "注明来源、谁准许看、哪一处仍未开封。",
+          "next": "PX-03-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-03-Q3-2",
+          "text": "留一份校过的誊本，原件仍归原主保管。",
+          "next": "PX-03-Q3-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-03-Q3-3",
+          "text": "请经手人当面认过记载，再由书帐保存。",
+          "next": "PX-03-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-04-INTRO",
+      "speaker": "旁白",
+      "text": "伤卒正在给同伴削一根拐杖。他把木屑拢到脚边，听见军师的名字，手上的小刀停住了。",
+      "next": "PX-04-ASK",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-ASK",
+      "speaker": "我",
+      "text": "你为什么听到出兵就不说话？",
+      "next": "PX-04-FACT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-FACT",
+      "speaker": "伤卒",
+      "text": "我弟弟还在前队。我不是不想打，只是不知道他们回来以后谁接着。每回都说先赢这一仗。",
+      "next": "PX-04-WAIT",
+      "scene": "被省略的人",
+      "place": "营后伤棚",
+      "clue": "PX-04-FACT"
+    },
+    {
+      "id": "PX-04-WAIT",
+      "speaker": "旁白",
+      "text": "拐杖还差一个握柄。他试着扶了一下，摇摇头，又把突出的木刺慢慢削平。",
+      "next": "PX-04-Q1",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-1-REPLY",
+      "speaker": "伤卒",
+      "text": "别替我喊那样大的话，我只想他回来有人接。",
+      "next": "PX-04-Q1-1-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "诉求保持个人来源，没有被扩大成未经核实的军心结论。",
+      "next": "PX-04-Q2",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-2-REPLY",
+      "speaker": "伤卒",
+      "text": "在前头第二队，跟着老董。",
+      "next": "PX-04-Q1-2-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "查验落实到具体队伍，担忧有了可追问的对象。",
+      "next": "PX-04-Q2",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-3-REPLY",
+      "speaker": "伤卒",
+      "text": "我不敢进帐，你可以请书佐来听。",
+      "next": "PX-04-Q1-3-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "书佐被请到伤棚，伤卒保有自己的表达方式。",
+      "next": "PX-04-Q2",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q1",
+      "speaker": "伤卒",
+      "text": "你会把我的话怎么带给军师？",
+      "scene": "被省略的人",
+      "place": "营后伤棚",
+      "dialogue": {
+        "listener": "伤卒",
+        "clue": "PX-04-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-04-Q1-1",
+          "text": "照实说你担心弟弟的接应，不说全军都不肯再战。",
+          "next": "PX-04-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-04-Q1-2",
+          "text": "先问清弟弟所属的队伍，看看接应安排能否查到。",
+          "next": "PX-04-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-04-Q1-3",
+          "text": "请你愿意的话当面说，我不替你添一句。",
+          "next": "PX-04-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-04-Q2-1-REPLY",
+      "speaker": "伤卒",
+      "text": "我能削木，不能跑远路，你就这样说。",
+      "next": "PX-04-Q2-1-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "劳作能力和照料需求分别记录，没有把伤者一概视为无用。",
+      "next": "PX-04-Q3",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2-2-REPLY",
+      "speaker": "伤卒",
+      "text": "今日的粥有人管，明日才说得上。",
+      "next": "PX-04-Q2-2-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "当日照料被呈到主事处，未被遥远胜负替代。",
+      "next": "PX-04-Q3",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2-3-REPLY",
+      "speaker": "伤卒",
+      "text": "有多少说多少，我们自己也要打算。",
+      "next": "PX-04-Q2-3-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "诉求没有附带虚构库存，后续可按实数商议。",
+      "next": "PX-04-Q3",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q2",
+      "speaker": "伤卒",
+      "text": "如果军师问，停下来的人谁来养活？",
+      "scene": "被省略的人",
+      "place": "营后伤棚",
+      "dialogue": {
+        "listener": "伤卒",
+        "clue": "PX-04-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-04-Q2-1",
+          "text": "把伤棚实际饭药需求说清，再问能安排哪些工作。",
+          "next": "PX-04-Q2-1-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-04-Q2-2",
+          "text": "说明照料不能只等打完仗，先请主事接今日的事。",
+          "next": "PX-04-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-04-Q2-3",
+          "text": "核对现有供给，不许诺人人都能一直足食。",
+          "next": "PX-04-Q2-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-04-Q3-1-REPLY",
+      "speaker": "伤卒",
+      "text": "他总得知道哪边有人接，不是闷着头往前冲。",
+      "next": "PX-04-Q3-1-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "伤卒同意传达而非代作决定，亲人关系没有变成行动授权。",
+      "next": "PX-05-INTRO",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3-2-REPLY",
+      "speaker": "伤卒",
+      "text": "别因我一句担心，就叫他私自离队。",
+      "next": "PX-04-Q3-2-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "传话保留军令约束，没有鼓励私离队伍。",
+      "next": "PX-05-INTRO",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3-3-REPLY",
+      "speaker": "伤卒",
+      "text": "这根拐杖也带过去，先给用得着的人。",
+      "next": "PX-04-Q3-3-RESULT",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "救伤准备被安排到实际人员，关心落实为可执行的照料。",
+      "next": "PX-05-INTRO",
+      "scene": "被省略的人",
+      "place": "营后伤棚"
+    },
+    {
+      "id": "PX-04-Q3",
+      "speaker": "伤卒",
+      "text": "我弟弟若不愿撤，你也要把他强拉回来吗？",
+      "scene": "被省略的人",
+      "place": "营后伤棚",
+      "dialogue": {
+        "listener": "伤卒",
+        "clue": "PX-04-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-04-Q3-1",
+          "text": "先把风险和退路告诉他，请他亲自决定。",
+          "next": "PX-04-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-04-Q3-2",
+          "text": "请护卫查回撤时机，危险时仍按军令行动。",
+          "next": "PX-04-Q3-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-04-Q3-3",
+          "text": "把接应和救伤准备好，不论他最后怎么选。",
+          "next": "PX-04-Q3-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-05-INTRO",
+      "speaker": "旁白",
+      "text": "庞统听完伤棚的话，伸手把案上的地图卷起一边，露出下面几张小小的供粮单。他盯着那些数字，没有马上反驳。",
+      "next": "PX-05-ASK",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-ASK",
+      "speaker": "我",
+      "text": "他们问的是明天谁来接，并非只问这一仗赢不赢。",
+      "next": "PX-05-FACT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-FACT",
+      "speaker": "庞统",
+      "text": "我知道。可若停在这里，前头流的血又算什么？你若说都能救，我不能只凭这句话信你。",
+      "next": "PX-05-WAIT",
+      "scene": "不是一句胜负",
+      "place": "内帐",
+      "clue": "PX-05-FACT"
+    },
+    {
+      "id": "PX-05-WAIT",
+      "speaker": "旁白",
+      "text": "帐外有脚步经过，庞统抬眼听了听。他的目光又回到地图上，等我回答刚才的问题。",
+      "next": "PX-05-Q1",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-1-REPLY",
+      "speaker": "庞统",
+      "text": "我能听这个。斥候回来前，不要替我报已经无险。",
+      "next": "PX-05-Q1-1-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "庞统愿意等待具体回报，但没有被一句话说服放弃全部进兵。",
+      "next": "PX-05-Q2",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-2-REPLY",
+      "speaker": "庞统",
+      "text": "把经手者带来，我当面问他接得住多少。",
+      "next": "PX-05-Q1-2-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "安置请求进入当面核问，实际承接尚待确认。",
+      "next": "PX-05-Q2",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-3-REPLY",
+      "speaker": "庞统",
+      "text": "我看过再定。别把退路写成不用付代价。",
+      "next": "PX-05-Q1-3-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "替代计划保留耗时与物资成本，没有凭空抹平两难。",
+      "next": "PX-05-Q2",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q1",
+      "speaker": "庞统",
+      "text": "你说还有别的路，先让我听见眼前能做的一件。",
+      "scene": "不是一句胜负",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-05-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-05-Q1-1",
+          "text": "先让近路补查和接应落实，今日不拿未明风险换快。",
+          "next": "PX-05-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-05-Q1-2",
+          "text": "先把伤棚和回撤者交给接手的人，免得只顾前队。",
+          "next": "PX-05-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-05-Q1-3",
+          "text": "把绕路与撤回的耗用列给你，由你权衡，不许诺全无损失。",
+          "next": "PX-05-Q1-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-05-Q2-1-REPLY",
+      "speaker": "庞统",
+      "text": "你没说能把过去换回来。这样我还能与你谈。",
+      "next": "PX-05-Q2-1-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "对话从抽象偿还转向眼前选择，没有把死亡当作新增授权。",
+      "next": "PX-05-Q3",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2-2-REPLY",
+      "speaker": "庞统",
+      "text": "他们未必肯当面反对我，你得让他们真敢开口。",
+      "next": "PX-05-Q2-2-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "庞统承认需听具体人的意见，玩家仍未替全军作结论。",
+      "next": "PX-05-Q3",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2-3-REPLY",
+      "speaker": "庞统",
+      "text": "把伤棚的名字拿来，不要只说伤者两个字。",
+      "next": "PX-05-Q2-3-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "具体人员进入讨论，照料从泛泛劝善变成能核对的事情。",
+      "next": "PX-05-Q3",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q2",
+      "speaker": "庞统",
+      "text": "过去的人已经死了，留下来就对得起他们吗？",
+      "scene": "不是一句胜负",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-05-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-05-Q2-1",
+          "text": "他们的死不能证明下一批也必须死，我只能把眼前能减的险说清。",
+          "next": "PX-05-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-05-Q2-2",
+          "text": "问问活着的人愿意承担什么，不能只替他们想。",
+          "next": "PX-05-Q2-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-05-Q2-3",
+          "text": "先保住有机会回来的伤者，不能让过去吞掉所有照料。",
+          "next": "PX-05-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-05-Q3-1-REPLY",
+      "speaker": "庞统",
+      "text": "那就把负责的人找齐，我听他们说。",
+      "next": "PX-05-Q3-1-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "风险准备不被当作逼迫军师接受某种结局的筹码。",
+      "next": "PX-06-INTRO",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3-2-REPLY",
+      "speaker": "庞统",
+      "text": "这句话记住。别替我活，也别替我死。",
+      "next": "PX-05-Q3-2-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "记录中保留庞统尚未决定的状态。",
+      "next": "PX-06-INTRO",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3-3-REPLY",
+      "speaker": "庞统",
+      "text": "不许从伤棚现用的份里硬抽。",
+      "next": "PX-05-Q3-3-RESULT",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "准备以不侵占当前救伤为前提，资源限制仍然存在。",
+      "next": "PX-06-INTRO",
+      "scene": "不是一句胜负",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-05-Q3",
+      "speaker": "庞统",
+      "text": "若我明日还要走，你方才说的还作数吗？",
+      "scene": "不是一句胜负",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-05-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-05-Q3-1",
+          "text": "作数。接应和查路都应继续，不以你接受劝说为条件。",
+          "next": "PX-05-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-05-Q3-2",
+          "text": "我会如实说明仍存的风险，不把不同意写成已经同意。",
+          "next": "PX-05-Q3-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-05-Q3-3",
+          "text": "我先去把能准备的水、药和担架备齐。",
+          "next": "PX-05-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-06-INTRO",
+      "speaker": "旁白",
+      "text": "护卫把备用担架靠在树旁，旁边只有两只水囊。他问我军师是否已经决定撤回，我摇头。",
+      "next": "PX-06-ASK",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-ASK",
+      "speaker": "我",
+      "text": "还未决定。先准备退路，会被误会成擅自退兵吗？",
+      "next": "PX-06-FACT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-FACT",
+      "speaker": "护卫",
+      "text": "准备和下令是两回事。通道可以查，接应可以问；军师不下令，我们不能凭你一句话撤队。",
+      "next": "PX-06-WAIT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道",
+      "clue": "PX-06-FACT"
+    },
+    {
+      "id": "PX-06-WAIT",
+      "speaker": "旁白",
+      "text": "护卫把担架重新放稳，取了一根细绳量过树间的距离。担架可以过去，两匹马却不能并排。",
+      "next": "PX-06-Q1",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-1-REPLY",
+      "speaker": "护卫",
+      "text": "我去看拐弯处，那里最容易卡。",
+      "next": "PX-06-Q1-1-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "通行顺序按实际宽度拟好，尚未擅自命令全队撤离。",
+      "next": "PX-06-Q2",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-2-REPLY",
+      "speaker": "护卫",
+      "text": "车轴比人肩宽，这个得实量。",
+      "next": "PX-06-Q1-2-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "车辆被确认需走另一条道，避免临时堵在窄处。",
+      "next": "PX-06-Q2",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-3-REPLY",
+      "speaker": "护卫",
+      "text": "留人要报军师，我可以先点出合适的人。",
+      "next": "PX-06-Q1-3-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "接应人选提出并待核准，未凭空增加护卫。",
+      "next": "PX-06-Q2",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q1",
+      "speaker": "护卫",
+      "text": "这条道只能慢走，怎么安排才不堵？",
+      "scene": "退路不是逃路",
+      "place": "营门侧道",
+      "dialogue": {
+        "listener": "护卫",
+        "clue": "PX-06-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-06-Q1-1",
+          "text": "伤者和步行者分段过，护卫守住两头，别把马车一起塞进来。",
+          "next": "PX-06-Q1-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-06-Q1-2",
+          "text": "先量车宽与最窄处，不能凭眼看说都能过去。",
+          "next": "PX-06-Q1-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-06-Q1-3",
+          "text": "请两头各留一名接应者，传回通行情况。",
+          "next": "PX-06-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-06-Q2-1-REPLY",
+      "speaker": "护卫",
+      "text": "营后水桶还有一担，要找管水的。",
+      "next": "PX-06-Q2-1-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "补水请求找到具体经手者，没有把水源当成无限。",
+      "next": "PX-06-Q3",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2-2-REPLY",
+      "speaker": "护卫",
+      "text": "得检查他们真带了，不是名册上写过就算。",
+      "next": "PX-06-Q2-2-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "水囊逐一核对，缺额明确列出。",
+      "next": "PX-06-Q3",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2-3-REPLY",
+      "speaker": "护卫",
+      "text": "路上取水点我去认，不能领到才发现干了。",
+      "next": "PX-06-Q2-3-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "照料优先得到提出，取水点仍要实际查验。",
+      "next": "PX-06-Q3",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q2",
+      "speaker": "护卫",
+      "text": "两只水囊不够全队，你要从哪里拿？",
+      "scene": "退路不是逃路",
+      "place": "营门侧道",
+      "dialogue": {
+        "listener": "护卫",
+        "clue": "PX-06-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-06-Q2-1",
+          "text": "先查空余供水，按人数分配，不动伤棚急用。",
+          "next": "PX-06-Q2-1-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-06-Q2-2",
+          "text": "请需远行的人自带已分到的水，再补确有缺口者。",
+          "next": "PX-06-Q2-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-06-Q2-3",
+          "text": "先保障担架上的伤者，其他人到可取水处补。",
+          "next": "PX-06-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-06-Q3-1-REPLY",
+      "speaker": "护卫",
+      "text": "这样我们才认得，不是见谁喊得响就听谁的。",
+      "next": "PX-06-Q3-1-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "指挥请求明确，玩家没有把自己的传话升成军令。",
+      "next": "PX-07-INTRO",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3-2-REPLY",
+      "speaker": "护卫",
+      "text": "地名写清，别只画几根线。",
+      "next": "PX-06-Q3-2-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "领队可读的路线备好，行军仍等待实际命令。",
+      "next": "PX-07-INTRO",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3-3-REPLY",
+      "speaker": "护卫",
+      "text": "末队要有人照看，我把人数报上去。",
+      "next": "PX-06-Q3-3-RESULT",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "末队照看纳入请求，撤回不只计算前队抵达。",
+      "next": "PX-07-INTRO",
+      "scene": "退路不是逃路",
+      "place": "营门侧道"
+    },
+    {
+      "id": "PX-06-Q3",
+      "speaker": "护卫",
+      "text": "真正撤回时，谁发令谁接令？",
+      "scene": "退路不是逃路",
+      "place": "营门侧道",
+      "dialogue": {
+        "listener": "护卫",
+        "clue": "PX-06-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-06-Q3-1",
+          "text": "请军师指定一位领队，当面说清信号和回报处。",
+          "next": "PX-06-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-06-Q3-2",
+          "text": "把原路与替代路画明，发令时一并交给领队。",
+          "next": "PX-06-Q3-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-06-Q3-3",
+          "text": "请领队带上救伤安排，不能只顾走在前面的人。",
+          "next": "PX-06-Q3-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-07-INTRO",
+      "speaker": "旁白",
+      "text": "陈简收起誊本，却留下了一张空纸。他说军师若真的不再出仕，也不能让活着的人一直背着一份错误死讯。",
+      "next": "PX-07-ASK",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-ASK",
+      "speaker": "我",
+      "text": "退隐与假死，不能混写成一件事吧？",
+      "next": "PX-07-FACT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-FACT",
+      "speaker": "陈简",
+      "text": "当然。退隐是活着离开，别人知道；假死是让人信他死了。后者瞒住一个人，也会伤到另一个人。",
+      "next": "PX-07-WAIT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧",
+      "clue": "PX-07-FACT"
+    },
+    {
+      "id": "PX-07-WAIT",
+      "speaker": "旁白",
+      "text": "他把空纸压在案角，没有写标题。走向哪条路尚未决定，这张纸暂时不属于任何结局。",
+      "next": "PX-07-Q1",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-1-REPLY",
+      "speaker": "陈简",
+      "text": "愿意与能走也得分开，一样没说定都不能写成定局。",
+      "next": "PX-07-Q1-1-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "退隐讨论保留本人意愿和职事交接两项条件。",
+      "next": "PX-07-Q2",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-2-REPLY",
+      "speaker": "陈简",
+      "text": "有人愿接也要本人知道，不是把他藏过去。",
+      "next": "PX-07-Q1-2-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "去处查验成为实际事项，没有浪漫化为自动安稳生活。",
+      "next": "PX-07-Q2",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-3-REPLY",
+      "speaker": "陈简",
+      "text": "这一点我愿意记，活着也得有音信。",
+      "next": "PX-07-Q1-3-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "家属知情被纳入退隐方案，没有沿用虚假阵亡文书。",
+      "next": "PX-07-Q2",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q1",
+      "speaker": "陈简",
+      "text": "若准备退隐，先问哪件实际的事？",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-07-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-07-Q1-1",
+          "text": "先问军师本人是否愿意，再问交还职事的安排。",
+          "next": "PX-07-Q1-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-07-Q1-2",
+          "text": "先核可落脚的地方，不把隐居当成没人吃饭。",
+          "next": "PX-07-Q1-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-07-Q1-3",
+          "text": "先说明哪些人应得实信，别让家人仍等死讯。",
+          "next": "PX-07-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-07-Q2-1-REPLY",
+      "speaker": "陈简",
+      "text": "别把我写在同意的人里，我还没有答。",
+      "next": "PX-07-Q2-1-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "知情者未被擅列为共谋，虚报仍是尚未执行的设想。",
+      "next": "PX-07-Q3",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2-2-REPLY",
+      "speaker": "陈简",
+      "text": "你可以劝，不能替他答，也不能替家里答。",
+      "next": "PX-07-Q2-2-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "较少伤害的替代方案进入讨论，没有强制某种结局。",
+      "next": "PX-07-Q3",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2-3-REPLY",
+      "speaker": "陈简",
+      "text": "这会比写一份死讯麻烦得多。",
+      "next": "PX-07-Q2-3-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "隐瞒的实际代价被展开，而非一句换名便算完成。",
+      "next": "PX-07-Q3",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q2",
+      "speaker": "陈简",
+      "text": "若军师提出假死，你会立刻替他写吗？",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-07-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-07-Q2-1",
+          "text": "不会，先说明会欺骗谁、谁承担后果，并确认知情者同意。",
+          "next": "PX-07-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-07-Q2-2",
+          "text": "先问有没有不欺骗家人的离开办法，再请他权衡。",
+          "next": "PX-07-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-07-Q2-3",
+          "text": "请他把必须保密与必须告知的部分说清，做不到就暂缓。",
+          "next": "PX-07-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-07-Q3-1-REPLY",
+      "speaker": "陈简",
+      "text": "我放在未定稿里，送件的人碰不到。",
+      "next": "PX-07-Q3-1-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "未定稿与正式文书分开保存，讨论未造成虚假事实。",
+      "next": "PX-08-INTRO",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3-2-REPLY",
+      "speaker": "陈简",
+      "text": "我会亲手递给他。",
+      "next": "PX-07-Q3-2-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "本人得到审看机会，玩家没有代替庞统作出结局决定。",
+      "next": "PX-08-INTRO",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3-3-REPLY",
+      "speaker": "陈简",
+      "text": "那页只问去处，不写死讯。",
+      "next": "PX-07-Q3-3-RESULT",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "准备工作限定在实际接收，不提前制造阵亡消息。",
+      "next": "PX-08-INTRO",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧"
+    },
+    {
+      "id": "PX-07-Q3",
+      "speaker": "陈简",
+      "text": "空纸最后归谁保管？",
+      "scene": "信中没有的退隐",
+      "place": "书帐后侧",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-07-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-07-Q3-1",
+          "text": "交回书帐，注明只是讨论，不能被拿去当成已发文书。",
+          "next": "PX-07-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-07-Q3-2",
+          "text": "由军师看过再决定，别人不替他写最后一句。",
+          "next": "PX-07-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-07-Q3-3",
+          "text": "把涉及安置的人单列，先去问他们能否承接。",
+          "next": "PX-07-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-08-INTRO",
+      "speaker": "旁白",
+      "text": "庞统让我坐在案边，没有叫陈简退下。他问起那些我曾见过的人，语气比先前低了一些。",
+      "next": "PX-08-ASK",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-ASK",
+      "speaker": "我",
+      "text": "我可以讲经历，但未走到的地方，我不能说自己见过。",
+      "next": "PX-08-FACT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-FACT",
+      "speaker": "庞统",
+      "text": "那就只讲你知道的。死去的人、救回的人、还不知道下落的人，不要为了劝我，把他们都改成同一种结局。",
+      "next": "PX-08-WAIT",
+      "scene": "可以说出的经历",
+      "place": "内帐",
+      "clue": "PX-08-FACT"
+    },
+    {
+      "id": "PX-08-WAIT",
+      "speaker": "旁白",
+      "text": "我想起一个个不同的夜晚，也想起那些没能等到答复的问话。它们不必整齐，才能留住原来的重量。",
+      "next": "PX-08-Q1",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-1-REPLY",
+      "speaker": "庞统",
+      "text": "你若只来给我定罪，这话谈不到现在。",
+      "next": "PX-08-Q1-1-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "因果没有被夸大为一人决定所有后来战争。",
+      "next": "PX-08-Q2",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-2-REPLY",
+      "speaker": "庞统",
+      "text": "说他们做了什么，不要只报一个大数。",
+      "next": "PX-08-Q1-2-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "劝说落在人物处境，未以虚构统计制造压力。",
+      "next": "PX-08-Q2",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-3-REPLY",
+      "speaker": "庞统",
+      "text": "陈简记着，别只留下你有把握的那一半。",
+      "next": "PX-08-Q1-3-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "知识边界被保留，无法确认的经历不自动补全。",
+      "next": "PX-08-Q2",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q1",
+      "speaker": "庞统",
+      "text": "你见过的损失，能证明都是我的错吗？",
+      "scene": "可以说出的经历",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-08-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-08-Q1-1",
+          "text": "不能。后来有许多人的选择，不能全部算在你身上。",
+          "next": "PX-08-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-08-Q1-2",
+          "text": "我能说那些损失怎样影响活着的人，请你听具体的人。",
+          "next": "PX-08-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-08-Q1-3",
+          "text": "我愿把知道与不知道的分开，让你自己判断。",
+          "next": "PX-08-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-08-Q2-1-REPLY",
+      "speaker": "庞统",
+      "text": "这句话我能听懂。你没有拿他们替天下担保。",
+      "next": "PX-08-Q2-1-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "局部成果没有被夸张为历史必然逆转。",
+      "next": "PX-08-Q3",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2-2-REPLY",
+      "speaker": "庞统",
+      "text": "人若真回来了，也不该只剩一个名字。",
+      "next": "PX-08-Q2-2-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "获救者的后续生活进入讨论，不沦为说服分数。",
+      "next": "PX-08-Q3",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2-3-REPLY",
+      "speaker": "庞统",
+      "text": "地不同、人不同，能用的才拿来。",
+      "next": "PX-08-Q2-3-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "经验按当地条件重新查验，没有跨章凭空继承兵力与授权。",
+      "next": "PX-08-Q3",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q2",
+      "speaker": "庞统",
+      "text": "救回一人，是否就能保证改写天下？",
+      "scene": "可以说出的经历",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-08-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-08-Q2-1",
+          "text": "不能保证，但已经接住的人不该因此被说成毫无意义。",
+          "next": "PX-08-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-08-Q2-2",
+          "text": "先问获救者愿怎样活，不只把他们当作我劝你的例子。",
+          "next": "PX-08-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-08-Q2-3",
+          "text": "把实际接应办法讲给你，看看这里哪些能用，哪些不能。",
+          "next": "PX-08-Q2-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-08-Q3-1-REPLY",
+      "speaker": "庞统",
+      "text": "你肯这么说，我们便还能查下去。",
+      "next": "PX-08-Q3-1-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "回溯记忆与当前事实分开，避免用未来知识直接跳过查证。",
+      "next": "PX-09-INTRO",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3-2-REPLY",
+      "speaker": "庞统",
+      "text": "我要听你能解释的，不要听神谕。",
+      "next": "PX-08-Q3-2-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "分歧变为可继续的问答，没有把玩家塑造成不许质疑的先知。",
+      "next": "PX-09-INTRO",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3-3-REPLY",
+      "speaker": "庞统",
+      "text": "先把门外那几个人叫来，他们还在等。",
+      "next": "PX-08-Q3-3-RESULT",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "照料不因历史争论而停下，未知也未被强作结论。",
+      "next": "PX-09-INTRO",
+      "scene": "可以说出的经历",
+      "place": "内帐"
+    },
+    {
+      "id": "PX-08-Q3",
+      "speaker": "庞统",
+      "text": "如果你的经历与我眼前所见不同，你信哪一个？",
+      "scene": "可以说出的经历",
+      "place": "内帐",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-08-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-08-Q3-1",
+          "text": "先核眼前证据，不把记忆当成这里已经发生的事。",
+          "next": "PX-08-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-08-Q3-2",
+          "text": "请你说出不同处，我再说明自己为何记得那样。",
+          "next": "PX-08-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-08-Q3-3",
+          "text": "先处理眼前受伤和等待的人，未知的事继续保留。",
+          "next": "PX-08-Q3-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-09-INTRO",
+      "speaker": "旁白",
+      "text": "风把帐帘掀开，外头仍是雒城的营地。庞统看向我，像在判断我说的另一种年月究竟是夸口，还是一次不知归途的远行。",
+      "next": "PX-09-ASK",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-ASK",
+      "speaker": "我",
+      "text": "若有机会去我来的地方，你愿意先听风险，再作决定吗？",
+      "next": "PX-09-FACT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-FACT",
+      "speaker": "庞统",
+      "text": "愿意听，不等于愿意走。路若真能开，你也不能保证我一定回来，更不能替孔明答应。",
+      "next": "PX-09-WAIT",
+      "scene": "另一种年月",
+      "place": "帐口",
+      "clue": "PX-09-FACT"
+    },
+    {
+      "id": "PX-09-WAIT",
+      "speaker": "旁白",
+      "text": "这是本作虚构的回溯之路，史书里没有这样的门户。即使它存在，未知的另一端也不该变成一句毫无代价的许诺。",
+      "next": "PX-09-Q1",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-1-REPLY",
+      "speaker": "庞统",
+      "text": "若什么都能解决，反倒像哄我。",
+      "next": "PX-09-Q1-1-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "另一时代的介绍保留知识与归路限制，没有万能救援许诺。",
+      "next": "PX-09-Q2",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-2-REPLY",
+      "speaker": "庞统",
+      "text": "那是一起找，不是把命交给一个神术。",
+      "next": "PX-09-Q1-2-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "同行理由落在学习与照料，而非神迹。",
+      "next": "PX-09-Q2",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-3-REPLY",
+      "speaker": "庞统",
+      "text": "先问他，不要说我已经替他选了。",
+      "next": "PX-09-Q1-3-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "诸葛亮的意愿保持独立，庞统的同意不能代替另一人。",
+      "next": "PX-09-Q2",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q1",
+      "speaker": "庞统",
+      "text": "你会怎样说那个地方？",
+      "scene": "另一种年月",
+      "place": "帐口",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-09-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-09-Q1-1",
+          "text": "说明我确实知道的生活与未知的归路，不保证什么病都能治。",
+          "next": "PX-09-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-09-Q1-2",
+          "text": "先说那里的人也有生老病死，但可以一同寻找照料办法。",
+          "next": "PX-09-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "PX-09-Q1-3",
+          "text": "把需要各自同意的事项说清，包括是否联系孔明。",
+          "next": "PX-09-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-09-Q2-1-REPLY",
+      "speaker": "庞统",
+      "text": "留下的不是一张空案子，我要听他能否接住。",
+      "next": "PX-09-Q2-1-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "同行前的交接成为实际条件，没有用时空设定跳过责任。",
+      "next": "PX-09-Q3",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2-2-REPLY",
+      "speaker": "庞统",
+      "text": "若走的是这条路，死讯便不该替我说话。",
+      "next": "PX-09-Q2-2-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "跨时空去向与假死文书分开，不混成同一个结果。",
+      "next": "PX-09-Q3",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2-3-REPLY",
+      "speaker": "庞统",
+      "text": "人接不住，纸写得再好也没用。",
+      "next": "PX-09-Q2-3-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "实际照料纳入准备，而非只写完成交接。",
+      "next": "PX-09-Q3",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q2",
+      "speaker": "庞统",
+      "text": "若我想去，营里这些事能一走了之吗？",
+      "scene": "另一种年月",
+      "place": "帐口",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-09-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-09-Q2-1",
+          "text": "不能，先交还职事，让接任者知道哪些尚未完成。",
+          "next": "PX-09-Q2-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-09-Q2-2",
+          "text": "把文书、待查消息和安置一并交明，不伪造已经阵亡。",
+          "next": "PX-09-Q2-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-09-Q2-3",
+          "text": "先给需要照料的人留下稳定接手处，再谈出发。",
+          "next": "PX-09-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-09-Q3-1-REPLY",
+      "speaker": "庞统",
+      "text": "那我可以认真听了。",
+      "next": "PX-09-Q3-1-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "拒绝与撤回被保留，结局不是劝说者单方面决定。",
+      "next": "PX-10-INTRO",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3-2-REPLY",
+      "speaker": "庞统",
+      "text": "有可留的地方，人才能真说愿不愿。",
+      "next": "PX-09-Q3-2-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "留守与退隐作为真实备选，同行不靠逼迫达成。",
+      "next": "PX-10-INTRO",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3-3-REPLY",
+      "speaker": "庞统",
+      "text": "等孔明听过，也给他答话的工夫。",
+      "next": "PX-09-Q3-3-RESULT",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "不同人物保有独立回应，未把共同行动写成自动成功。",
+      "next": "PX-10-INTRO",
+      "scene": "另一种年月",
+      "place": "帐口"
+    },
+    {
+      "id": "PX-09-Q3",
+      "speaker": "庞统",
+      "text": "若有人最后不愿走，你还会强求吗？",
+      "scene": "另一种年月",
+      "place": "帐口",
+      "dialogue": {
+        "listener": "庞统",
+        "clue": "PX-09-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-09-Q3-1",
+          "text": "不会。任何人都能改变主意，不能把先前的好奇当成承诺。",
+          "next": "PX-09-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-09-Q3-2",
+          "text": "先把留下的去处安排好，让选择不只剩跟我走。",
+          "next": "PX-09-Q3-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "PX-09-Q3-3",
+          "text": "让每个人分别说明担忧，不用一人的话压过另一个人。",
+          "next": "PX-09-Q3-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-10-INTRO",
+      "speaker": "旁白",
+      "text": "陈简把送件簿合上，听了听外头的脚步。护卫、马夫和送药的人已经各自回来，等军师最后开口。",
+      "next": "PX-10-ASK",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-ASK",
+      "speaker": "我",
+      "text": "查到这里，还缺哪一处没有实际答复？",
+      "next": "PX-10-FACT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-FACT",
+      "speaker": "陈简",
+      "text": "查过的写在前头，提过却没答应的留在后头。你去说服军师时，不要把后头那几页也当成办妥了。",
+      "next": "PX-10-WAIT",
+      "scene": "出发之前",
+      "place": "营门",
+      "clue": "PX-10-FACT"
+    },
+    {
+      "id": "PX-10-WAIT",
+      "speaker": "旁白",
+      "text": "我翻开几页记录。有人说可以准备，有人说还要问，有人已真的把东西送到了门口。不同的话，不能用同一个记号。",
+      "next": "PX-10-Q1",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-1-REPLY",
+      "speaker": "陈简",
+      "text": "把没答应的也念出来，别只念顺耳的。",
+      "next": "PX-10-Q1-1-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "汇报保留未决事项，庞统能看见真实限制。",
+      "next": "PX-10-Q2",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-2-REPLY",
+      "speaker": "陈简",
+      "text": "护卫就在门外，我叫他进来。",
+      "next": "PX-10-Q1-2-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "实际经手者参与最后说明，玩家不包办所有人的承诺。",
+      "next": "PX-10-Q2",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-3-REPLY",
+      "speaker": "陈简",
+      "text": "送药的人还没走，你跟他核。",
+      "next": "PX-10-Q1-3-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "最后等待期间照料仍在继续，不被决策仪式打断。",
+      "next": "PX-10-Q2",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q1",
+      "speaker": "陈简",
+      "text": "军师问准备如何，你先报哪一种？",
+      "scene": "出发之前",
+      "place": "营门",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-10-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-10-Q1-1",
+          "text": "先报已核实的事实，再列仍待决定的请求。",
+          "next": "PX-10-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-10-Q1-2",
+          "text": "先让真正接手的人开口，说清接到了什么。",
+          "next": "PX-10-Q1-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-10-Q1-3",
+          "text": "先查伤棚和接应者是否仍有人照料，不让他们为等答复饿着。",
+          "next": "PX-10-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-10-Q2-1-REPLY",
+      "speaker": "陈简",
+      "text": "他不肯的未必是整件事，问清楚。",
+      "next": "PX-10-Q2-1-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "后续交涉保留可澄清的问题，没有机械重复说服。",
+      "next": "PX-10-Q3",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2-2-REPLY",
+      "speaker": "陈简",
+      "text": "这一条我会照记。",
+      "next": "PX-10-Q2-2-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "记录不把争论的结束当作成功授权。",
+      "next": "PX-10-Q3",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2-3-REPLY",
+      "speaker": "陈简",
+      "text": "那我让他们各回岗位，不必都守在这里。",
+      "next": "PX-10-Q2-3-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "基础照料继续，未被撤回当作惩罚。",
+      "next": "PX-10-Q3",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q2",
+      "speaker": "陈简",
+      "text": "若军师仍不接受你的办法，你怎么办？",
+      "scene": "出发之前",
+      "place": "营门",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-10-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-10-Q2-1",
+          "text": "听他拒绝的具体理由，只补尚缺的一项，不把同一套话重说。",
+          "next": "PX-10-Q2-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-10-Q2-2",
+          "text": "如实保留不同意见，不谎报他已经改变主意。",
+          "next": "PX-10-Q2-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-10-Q2-3",
+          "text": "把救伤与退路继续准备，不拿它们作交换。",
+          "next": "PX-10-Q2-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-10-Q3-1-REPLY",
+      "speaker": "陈简",
+      "text": "原件留这里，你带副本，他要看原件我送。",
+      "next": "PX-10-Q3-1-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "副本进入内帐，原件仍可复核，未被玩家私自带走。",
+      "next": "PT-S0",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3-2-REPLY",
+      "speaker": "陈简",
+      "text": "他们可以各说自己的，不必凑成一个答案。",
+      "next": "PX-10-Q3-2-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "证言保持独立，不以多数在场强迫同意。",
+      "next": "PT-S0",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3-3-REPLY",
+      "speaker": "陈简",
+      "text": "缺的就写缺，他该看见。",
+      "next": "PX-10-Q3-3-RESULT",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "实际准备进入最终交涉，没有补造运力与接收人。",
+      "next": "PT-S0",
+      "scene": "出发之前",
+      "place": "营门"
+    },
+    {
+      "id": "PX-10-Q3",
+      "speaker": "陈简",
+      "text": "最后，你带什么进去？",
+      "scene": "出发之前",
+      "place": "营门",
+      "dialogue": {
+        "listener": "陈简",
+        "clue": "PX-10-FACT"
+      },
+      "choices": [
+        {
+          "id": "PX-10-Q3-1",
+          "text": "带已经核对的记录，让他说不明白的地方还能追查。",
+          "next": "PX-10-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "PX-10-Q3-2",
+          "text": "请愿意说明的人同行，不替沉默的人作证。",
+          "next": "PX-10-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "PX-10-Q3-3",
+          "text": "带接应的实数和已经落实的去处，不带空许诺。",
+          "next": "PX-10-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-GATE-RETREAT",
+      "speaker": "旁白",
+      "text": "核对已经落实的准备。",
+      "routes": [
+        {
+          "when": {
+            "proof": 10,
+            "care": 10
+          },
+          "requires": [
+            "PX-06-FACT",
+            "PX-10-FACT"
+          ],
+          "next": "PT-RETREAT-END-1"
+        },
+        {
+          "next": "PX-RECHECK"
+        }
+      ]
+    },
+    {
+      "id": "PX-GATE-FEIGN",
+      "speaker": "旁白",
+      "text": "核对已经落实的准备。",
+      "routes": [
+        {
+          "when": {
+            "proof": 10,
+            "stores": 8
+          },
+          "requires": [
+            "PX-06-FACT",
+            "PX-10-FACT"
+          ],
+          "next": "PT-FEIGN-END-1"
+        },
+        {
+          "next": "PX-RECHECK"
+        }
+      ]
+    },
+    {
+      "id": "PX-GATE-FUTURE",
+      "speaker": "旁白",
+      "text": "核对已经落实的准备。",
+      "routes": [
+        {
+          "when": {
+            "proof": 10,
+            "trust": 12
+          },
+          "requires": [
+            "PX-06-FACT",
+            "PX-10-FACT"
+          ],
+          "next": "PT-FUTURE-END-1"
+        },
+        {
+          "next": "PX-RECHECK"
+        }
+      ]
+    },
+    {
+      "id": "PX-REPAIR-proof-1",
+      "speaker": "陈简",
+      "text": "已核的我逐项对过了。没有回话的仍在后页，你不能把它们算作应允。",
+      "next": "PX-REPAIR-proof-Q",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-proof-Q",
+      "speaker": "陈简",
+      "text": "这一处已对清。把实际结果带回去吗？",
+      "scene": "补交准备",
+      "choices": [
+        {
+          "id": "PX-REPAIR-proof-confirm",
+          "text": "把已落实和仍欠缺的分开带回，不增加没有的承诺。",
+          "next": "PX-REPAIR-proof-2",
+          "effects": {
+            "proof": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-REPAIR-proof-2",
+      "speaker": "旁白",
+      "text": "原稿与回报完成一次集中互校，未决请求仍清楚标明。",
+      "next": "PX-RECHECK",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-care-1",
+      "speaker": "医佐",
+      "text": "愿走的我问过了，暂时不能走的留下。照料有人接，但不能把每个人都算成已经安顿。",
+      "next": "PX-REPAIR-care-Q",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-care-Q",
+      "speaker": "医佐",
+      "text": "这一处已对清。把实际结果带回去吗？",
+      "scene": "补交准备",
+      "choices": [
+        {
+          "id": "PX-REPAIR-care-confirm",
+          "text": "把已落实和仍欠缺的分开带回，不增加没有的承诺。",
+          "next": "PX-REPAIR-care-2",
+          "effects": {
+            "care": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-REPAIR-care-2",
+      "speaker": "旁白",
+      "text": "伤棚与家属的当日照料得到补交，未知去向仍保留。",
+      "next": "PX-RECHECK",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-trust-1",
+      "speaker": "陈简",
+      "text": "护卫和接报的人都来了，各自认过要接哪一段。没人替不在场的人答应。",
+      "next": "PX-REPAIR-trust-Q",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-trust-Q",
+      "speaker": "陈简",
+      "text": "这一处已对清。把实际结果带回去吗？",
+      "scene": "补交准备",
+      "choices": [
+        {
+          "id": "PX-REPAIR-trust-confirm",
+          "text": "把已落实和仍欠缺的分开带回，不增加没有的承诺。",
+          "next": "PX-REPAIR-trust-2",
+          "effects": {
+            "trust": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-REPAIR-trust-2",
+      "speaker": "旁白",
+      "text": "一轮当面交接完成，实际负责人可被找到。",
+      "next": "PX-RECHECK",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-stores-1",
+      "speaker": "护卫",
+      "text": "短缺我另写了，现有的也点过。你按这个数安排，不要再多许。",
+      "next": "PX-REPAIR-stores-Q",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-REPAIR-stores-Q",
+      "speaker": "护卫",
+      "text": "这一处已对清。把实际结果带回去吗？",
+      "scene": "补交准备",
+      "choices": [
+        {
+          "id": "PX-REPAIR-stores-confirm",
+          "text": "把已落实和仍欠缺的分开带回，不增加没有的承诺。",
+          "next": "PX-REPAIR-stores-2",
+          "effects": {
+            "stores": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "PX-REPAIR-stores-2",
+      "speaker": "旁白",
+      "text": "退路与现有物资完成补核，安排仍受实际数量限制。",
+      "next": "PX-RECHECK",
+      "scene": "补交准备"
+    },
+    {
+      "id": "PX-RECHECK",
+      "speaker": "陈简",
+      "text": "还有准备没有接上。可以补查一次，或者先暂停这次离营；不要用同一份回报反复充数。",
+      "scene": "补交准备",
+      "choices": [
+        {
+          "id": "PX-REPAIR-proof",
+          "text": "回到书帐，请陈简逐项核对原稿、回报与未获准的请求。",
+          "next": "PX-REPAIR-proof-1",
+          "excludesVisited": [
+            "PX-REPAIR-proof-1"
+          ]
+        },
+        {
+          "id": "PX-REPAIR-care",
+          "text": "到伤棚确认照料和家属接应，不替本人决定去向。",
+          "next": "PX-REPAIR-care-1",
+          "excludesVisited": [
+            "PX-REPAIR-care-1"
+          ]
+        },
+        {
+          "id": "PX-REPAIR-trust",
+          "text": "请实际经手者当面交接，再让军师听他们自己的回答。",
+          "next": "PX-REPAIR-trust-1",
+          "excludesVisited": [
+            "PX-REPAIR-trust-1"
+          ]
+        },
+        {
+          "id": "PX-REPAIR-stores",
+          "text": "核查退路、水和接收名额，把缺额如实留给军师。",
+          "next": "PX-REPAIR-stores-1",
+          "excludesVisited": [
+            "PX-REPAIR-stores-1"
+          ]
+        },
+        {
+          "id": "PX-RETRY",
+          "text": "带着现在已经核实的准备，再与军师谈去向。",
+          "next": "PT-S0"
+        },
+        {
+          "id": "PX-WAIT",
+          "text": "暂缓离营，保留未了事项，不冒称已经完成。",
+          "next": "PX-END-WAIT"
+        }
+      ]
+    },
+    {
+      "id": "PX-END-WAIT",
+      "speaker": "未寄出的归期",
+      "text": "庞统没有在交接未明时离营。书函仍留在书帐，退路和接应继续等待核实。保住一段谈话的余地，不等于已经改写历史；这一次的准备还没有走到可以承诺离开的地方。",
+      "ending": "wait",
+      "success": false,
+      "plan": "暂缓离营",
+      "scene": "雒城"
+    }
+  ]
+}

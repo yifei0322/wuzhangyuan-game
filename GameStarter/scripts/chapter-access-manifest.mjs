@@ -1,0 +1,22 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+/** Derive migration evidence from actual authored nodes, rather than a second plot graph. */
+export function writeChapterAccess(workspace, destination) {
+ const read = path => JSON.parse(readFileSync(resolve(workspace,path),'utf8'));
+ const chibi = read('content/chapters/chibi/chapter-chibi.story.json');
+ const jieting = read('content/chapters/jieting/chapter-three.story.json');
+ // Retain completed legacy-save access without shipping the retired story.
+ const yilingCompletedNodes = ['YL-END-COMPLETE', 'YL-END-STOP'];
+ const baidi=read('content/chapters/baidi/chapter-six.story.json');
+ const pangtong = read('content/chapters/luofengpo/chapter-seven.story.json');
+ const sources = [
+  {id:'wuzhang',title:'第一章·五丈原',saveKey:'wuzhang-chapter-session-v1',format:'first',collectionKey:'wuzhang-chapter-endings-v2',successEndings:['safe','radio-relay','light-signal','item-plan'],nodes:[],successNodes:[]},
+  {id:'jieting',title:'第二章·马谡街亭',saveKey:'jieting-chapter-three-v1',format:'graph',completedKey:'jieting-chapter-three-completed-v1',collectionKey:'jieting-chapter-three-v1:endings',successEndings:jieting.endings.filter(e=>e.success).map(e=>e.id),nodes:jieting.nodes.map(n=>n.id),successNodes:jieting.nodes.filter(n=>n.kind==='ending'&&jieting.endings.some(e=>e.id===n.ending&&e.success)).map(n=>n.id)},
+  {id:'chibi',title:'第三章·赤壁',saveKey:'chibi-chapter-three-v1',format:'chibi',successEndings:[],nodes:chibi.nodes.map(n=>n.id),successNodes:chibi.nodes.filter(n=>n.ending&&n.success===true).map(n=>n.id)},
+  {id:'yiling',title:'第四章·夷陵',saveKey:'yiling-chapter-four-v1',format:'yiling',completedKey:'yiling-chapter-four-completed-v1',successEndings:[],nodes:['YL-ARRIVE',...yilingCompletedNodes],successNodes:yilingCompletedNodes},
+  {id:'jingzhou',title:'第五章·荆州',saveKey:'jingzhou-chapter-five-v1',format:'jingzhou',successEndings:[],nodes:[],successNodes:[]},
+  {id:'baidi',title:'第六章·白帝城',saveKey:'baidi-expanded-v1',format:'chibi',successEndings:[],nodes:baidi.nodes.map(n=>n.id),successNodes:baidi.nodes.filter(n=>n.success).map(n=>n.id)},
+  {id:'luofengpo',title:'第七章·庞统',saveKey:'luofengpo-chapter-seven-v1',format:'yiling',successEndings:pangtong.endings.filter(e=>e.kind==='complete').map(e=>e.id),nodes:pangtong.nodes.map(n=>n.id),successNodes:pangtong.nodes.filter(n=>n.kind==='ending'&&pangtong.endings.some(e=>e.id===n.ending&&e.kind==='complete')).map(n=>n.id)},
+ ];
+ writeFileSync(resolve(destination,'story/chapter-access.json'),JSON.stringify(sources));
+}

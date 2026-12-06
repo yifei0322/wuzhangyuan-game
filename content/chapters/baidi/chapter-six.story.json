@@ -1,0 +1,4269 @@
+{
+  "version": "baidi-20261203-v1",
+  "chapterId": "baidi",
+  "title": "第六章 · 白帝城·托付",
+  "start": "BD-OPEN-1",
+  "premise": "223年，永安。这是从五丈原回望旧事的一次回溯，不是五丈原之后的战役。刘备病重与托孤为历史背景；本章书佐、军民安置事件与可改变的结果为游戏创作。",
+  "scoreLabels": {
+    "proof": "查验准备",
+    "care": "照料准备",
+    "trust": "交接准备",
+    "stores": "运送准备"
+  },
+  "clues": {
+    "BD-S01-FACT": "渡头吏说明：昨夜伤兵转入西院，渡头旧册尚未合并，漏名不能证明死亡。",
+    "BD-S02-FACT": "医佐确认空床病人只是转往后屋，西院转床小册记录去向；遗留衣物不能证明死亡。",
+    "BD-S03-FACT": "押粮吏确认同名粮单可能来自旧营与西院；须核对所属与领用时辰，不能直接停发。",
+    "BD-S04-FACT": "门吏只确认吴方来书等待接收，来书不等于议和已经成立，也没有授权玩家代作答复。",
+    "BD-S05-FACT": "老卒愿意归乡但暂不能远行，归期未获医佐确认；他担心停粮，不代表已经同意带伤赶路。",
+    "BD-S06-FACT": "军需吏允许登记借用旧学舍，入住前须处理北墙与灶火，领取钥匙不等于安置已经完成。",
+    "BD-S07-FACT": "驿卒只见灯火未见敌船，敌情传闻须向渡头或巡守核实，不能据此虚构敌军规模。",
+    "BD-S08-FACT": "什长确认代领口粮不等于本人归队，点名需本人、去处与伤情对应。",
+    "BD-S09-FACT": "侍从明确安置事务可呈诸葛亮过问；病榻不接受所有琐务，须说明当下紧急事项和等待者。",
+    "BD-S10-FACT": "诸葛亮要求未寻获者继续列为待查，换任不得抹去未了事项；具体接任仍需逐项明确。",
+    "BD-S11-FACT": "渡头等待者需要分别获知亲人、口粮与去向；张贴总册不能代替向本人核对答复。",
+    "BD-S12-FACT": "诸葛亮确认待查名单可保持未明，不应以虚构结局填满；最后部署需按实际准备选择。",
+    "BD-I1-FACT": "船工确认旧船需修底才可长程逆水航行，现只能短程接运。",
+    "BD-I2-FACT": "接收处只确认三户名额，其他名额待核，不可无限扩大。",
+    "BD-I3-FACT": "妇人希望暂留渡头等待失踪孩子，尚未同意迁走。",
+    "BD-I4-FACT": "夜班接报由军门什长负责，急伤送西院，迁移安排仍需主事核准。",
+    "BD-I5-FACT": "正副册分别随行与留守，更正需双向回告，副册不是自动同步。",
+    "BD-I6-FACT": "医佐确认某伤者可短程行走，但去向尚待本人意愿与接收条件确认。"
+  },
+  "clueTitles": {
+    "BD-S01-FACT": "两处名册",
+    "BD-S02-FACT": "转床记录",
+    "BD-S03-FACT": "重名粮单",
+    "BD-S04-FACT": "来书与回信",
+    "BD-S05-FACT": "留院与归乡",
+    "BD-S06-FACT": "学舍缺口",
+    "BD-S07-FACT": "灯火传闻",
+    "BD-S08-FACT": "代领不是归队",
+    "BD-S09-FACT": "接报入口",
+    "BD-S10-FACT": "未了事项留存",
+    "BD-S11-FACT": "回告不是张贴",
+    "BD-S12-FACT": "待查页保留",
+    "BD-I1-FACT": "逆水的船",
+    "BD-I2-FACT": "接收处的回信",
+    "BD-I3-FACT": "不愿离开的母亲",
+    "BD-I4-FACT": "夜里的值守",
+    "BD-I5-FACT": "留下的副册",
+    "BD-I6-FACT": "再问一遍本人"
+  },
+  "nodes": [
+    {
+      "id": "BD-OPEN-1",
+      "speaker": "旁白",
+      "text": "回望223年的永安。夷陵的火已经熄了，战后的人却没有都找到去处。无论此前你救回过谁，这里都不会替未知的人写上死亡，也不会把另一条回溯的成功当作本次已经发生。",
+      "next": "BD-OPEN-2",
+      "scene": "回溯 · 永安",
+      "place": "223年"
+    },
+    {
+      "id": "BD-OPEN-2",
+      "speaker": "我（心声）",
+      "text": "守住五丈原的一盏灯，是否就能挽回后来的一切？我还不知道。眼前有人在等家人，有人在等一碗饭。我先走向渡头。",
+      "next": "BD-S01-INTRO",
+      "scene": "回溯 · 永安",
+      "place": "223年"
+    },
+    {
+      "id": "BD-S01-INTRO",
+      "speaker": "旁白",
+      "text": "江风从峡口吹来，木船撞了两下岸桩。城门下挤着等消息的人，一个妇人把写着名字的布条攥在手里，布边已经磨毛。",
+      "next": "BD-S01-ASK",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-ASK",
+      "speaker": "我",
+      "text": "这些人都是来等船的？",
+      "next": "BD-S01-FACT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-FACT",
+      "speaker": "渡头吏",
+      "text": "有等船的，也有找人的。昨夜伤兵送进西院，旧册却还在渡头。册上没名字，不等于人没回来。",
+      "next": "BD-S01-WAIT",
+      "scene": "江边的名字",
+      "place": "永安渡头",
+      "clue": "BD-S01-FACT"
+    },
+    {
+      "id": "BD-S01-WAIT",
+      "speaker": "旁白",
+      "text": "妇人听见“西院”，往城门望了一眼，却没有离开队伍。她怕走了以后，来船的人便找不到她。",
+      "next": "BD-S01-Q1",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "我替她留个记号。你回来时找我，别让她再挨个问。",
+      "next": "BD-S01-Q1-1-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "渡头吏把布条系在待查册旁，姓名留在未明一栏。",
+      "next": "BD-S01-Q2",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "棚下还有位置。她昨晚一直站在这里，问话也得让她缓口气。",
+      "next": "BD-S01-Q1-2-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "妇人终于坐下，仍把布条留在掌心；这次照应没有查明丈夫去向。",
+      "next": "BD-S01-Q2",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "可以问，但黑里看不清脸，听见的先别写成确报。",
+      "next": "BD-S01-Q1-3-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "两个船工留下了可追问的名字，旁边注明只是口述。",
+      "next": "BD-S01-Q2",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q1",
+      "speaker": "渡头吏",
+      "text": "她丈夫不在旧册上。你打算怎么跟她说？",
+      "scene": "江边的名字",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S01-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S01-Q1-1",
+          "text": "先记下姓名和来处，再到西院核对，不能现在就报死讯。",
+          "next": "BD-S01-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q1-2",
+          "text": "先请她到棚下喝水，我替她看着下一条船。",
+          "next": "BD-S01-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q1-3",
+          "text": "请船工回想昨夜上岸的人，先找认识她丈夫的同乡。",
+          "next": "BD-S01-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S01-Q2-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "抬人的先来。其他人别散，我一个一个记。",
+      "next": "BD-S01-Q2-1-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "栈桥中央让出一条担架通道，问讯的人仍能看见登记处。",
+      "next": "BD-S01-Q3",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "绳没稳，人挤上去要翻。你站这头，替我挡一挡。",
+      "next": "BD-S01-Q2-2-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "船身贴住岸桩后才放行，卸人慢了些，却没有人跳踏板。",
+      "next": "BD-S01-Q3",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "有领队的这样办，落单的别叫他们自己找队伍。",
+      "next": "BD-S01-Q2-3-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "大队人马先分开，落单者另排一列，没有被误当作逃兵。",
+      "next": "BD-S01-Q3",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q2",
+      "speaker": "渡头吏",
+      "text": "新船到了，队伍又往前挤。先腾哪一处？",
+      "scene": "江边的名字",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S01-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S01-Q2-1",
+          "text": "请抬伤员的人先过，问名的在柱边排开。",
+          "next": "BD-S01-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q2-2",
+          "text": "先请船工稳住缆绳，再按一船一批放人。",
+          "next": "BD-S01-Q2-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q2-3",
+          "text": "请每条船报一名领队，领队留下，其余人到空地等。",
+          "next": "BD-S01-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S01-Q3-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "好，名字别只写在你那张纸上。我这里得能查到。",
+      "next": "BD-S01-Q3-1-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "两份待查名单互相对上，后来问讯的人有了明确接报处。",
+      "next": "BD-S02-INTRO",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "她的兄长就在后头。让他去，免得只听姓名认错。",
+      "next": "BD-S01-Q3-2-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "同乡跟在我身后，带着伤者惯用的称呼，等待实际辨认。",
+      "next": "BD-S02-INTRO",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "阿成认得那边的人，他送过两回药。",
+      "next": "BD-S01-Q3-3-RESULT",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "阿成带上来船时间，准备到西院查验；没有提前宣称找到失踪者。",
+      "next": "BD-S02-INTRO",
+      "scene": "江边的名字",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S01-Q3",
+      "speaker": "渡头吏",
+      "text": "你去西院时，这边有人再问同一个名字怎么办？",
+      "scene": "江边的名字",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S01-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S01-Q3-1",
+          "text": "把待查名单留一份，核实后我回来告诉你。",
+          "next": "BD-S01-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q3-2",
+          "text": "请她挑一位同乡陪我去西院，当面认人。",
+          "next": "BD-S01-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S01-Q3-3",
+          "text": "请你派熟悉西院的吏员领路，我把来船时辰告诉他。",
+          "next": "BD-S01-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S02-INTRO",
+      "speaker": "旁白",
+      "text": "屋内的药味很浓。靠窗的床铺空着，床脚却留着一双湿鞋。医佐把刚煮好的布巾拧干，抬头看我。",
+      "next": "BD-S02-ASK",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-ASK",
+      "speaker": "我",
+      "text": "空着这张床的人去了哪里？渡头有人在找。",
+      "next": "BD-S02-FACT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-FACT",
+      "speaker": "医佐",
+      "text": "今早转到后屋了，伤重的要近些照料。转床的小册在我这里，那双鞋不能拿去当他的遗物。",
+      "next": "BD-S02-WAIT",
+      "scene": "西院空床",
+      "place": "西院",
+      "clue": "BD-S02-FACT"
+    },
+    {
+      "id": "BD-S02-WAIT",
+      "speaker": "旁白",
+      "text": "后屋传来压低的咳声。一个年轻兵卒听见家里有人来寻，撑着床沿想坐起来，又被医佐按回枕上。",
+      "next": "BD-S02-Q1",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-1-REPLY",
+      "speaker": "医佐",
+      "text": "别围上床。听得出声音，也得把来处问准。",
+      "next": "BD-S02-Q1-1-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "同乡和伤者认出了彼此，医佐在查验栏记下两人的说法。",
+      "next": "BD-S02-Q2",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-2-REPLY",
+      "speaker": "医佐",
+      "text": "这一回药快好了。告诉她人在照料，别替我许诺哪天能走。",
+      "next": "BD-S02-Q1-2-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "询问推迟到换药后，门外得到的是照料现状而非康复保证。",
+      "next": "BD-S02-Q2",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-3-REPLY",
+      "speaker": "医佐",
+      "text": "我只记他说得清的。昏睡时喊的名字不能当口供。",
+      "next": "BD-S02-Q1-3-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "登记吏接到一份有限的答复，没有把呓语写进归队名单。",
+      "next": "BD-S02-Q2",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q1",
+      "speaker": "医佐",
+      "text": "他还不能起身，你要怎样认这个人？",
+      "scene": "西院空床",
+      "place": "西院",
+      "dialogue": {
+        "listener": "医佐",
+        "clue": "BD-S02-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S02-Q1-1",
+          "text": "请同乡在门边叫他惯用的名字，再与你核对转床记录。",
+          "next": "BD-S02-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q1-2",
+          "text": "先让他歇着，等换过药再问，家属由我去安抚。",
+          "next": "BD-S02-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q1-3",
+          "text": "请你把他能答的话告诉登记吏，不让他反复解释。",
+          "next": "BD-S02-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S02-Q2-1-REPLY",
+      "speaker": "医佐",
+      "text": "我先看过再搬，能走不一定能吹风。",
+      "next": "BD-S02-Q2-1-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "医佐逐一查看轻伤者，外间添铺后才腾出位置。",
+      "next": "BD-S02-Q3",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2-2-REPLY",
+      "speaker": "医佐",
+      "text": "隔壁归军需管，你去问准。我不能先把病人放过去。",
+      "next": "BD-S02-Q2-2-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "我向军需登记借屋，床位尚未核准前，病人留在原处。",
+      "next": "BD-S02-Q3",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2-3-REPLY",
+      "speaker": "医佐",
+      "text": "这正是我顾不上的事。门口的牌也一并换了。",
+      "next": "BD-S02-Q2-3-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "旧门牌被改正，新的问讯路径送往渡头。",
+      "next": "BD-S02-Q3",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q2",
+      "speaker": "医佐",
+      "text": "前屋要腾床，可他现在经不起搬动。你帮我想想。",
+      "scene": "西院空床",
+      "place": "西院",
+      "dialogue": {
+        "listener": "医佐",
+        "clue": "BD-S02-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S02-Q2-1",
+          "text": "把能自行走动的人转到外间，重伤者留下。",
+          "next": "BD-S02-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q2-2",
+          "text": "先借隔壁空屋，连床板一起抬，别只催这里赶人。",
+          "next": "BD-S02-Q2-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q2-3",
+          "text": "把转床时辰写给渡头，让寻亲的人少走错门。",
+          "next": "BD-S02-Q2-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S02-Q3-1-REPLY",
+      "speaker": "医佐",
+      "text": "对，归队要另报。今日他还走不到院门。",
+      "next": "BD-S02-Q3-1-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "名单分开记录寻获与归队，伤者没有被排进明日行军。",
+      "next": "BD-S03-INTRO",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3-2-REPLY",
+      "speaker": "医佐",
+      "text": "只进一个人，别惊动隔床。",
+      "next": "BD-S02-Q3-2-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "家属在床边坐下，没有自行把病人扶走。",
+      "next": "BD-S03-INTRO",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3-3-REPLY",
+      "speaker": "医佐",
+      "text": "粮单是旧队伍开的，去找押粮的核。",
+      "next": "BD-S02-Q3-3-RESULT",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "补粮请求被送到押粮处，床头留下待接续的记号。",
+      "next": "BD-S03-INTRO",
+      "scene": "西院空床",
+      "place": "西院"
+    },
+    {
+      "id": "BD-S02-Q3",
+      "speaker": "医佐",
+      "text": "有人要把他的名字从失踪册里划掉，划到哪里？",
+      "scene": "西院空床",
+      "place": "西院",
+      "dialogue": {
+        "listener": "医佐",
+        "clue": "BD-S02-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S02-Q3-1",
+          "text": "改为已寻获、留院，不能写成已经归队。",
+          "next": "BD-S02-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q3-2",
+          "text": "先请家属进来见一面，接走的事等你说可以再办。",
+          "next": "BD-S02-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S02-Q3-3",
+          "text": "把留院口粮接上，姓名更正不能断了饭。",
+          "next": "BD-S02-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S03-INTRO",
+      "speaker": "旁白",
+      "text": "仓门开着半扇，一车粮袋停在秤边。押粮吏从袋底抽出一根断绳，拿给我看，随后指了指两张盖有不同记号的粮单。",
+      "next": "BD-S03-ASK",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-ASK",
+      "speaker": "我",
+      "text": "同一个伤兵，怎么会有两张单？",
+      "next": "BD-S03-FACT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-FACT",
+      "speaker": "押粮吏",
+      "text": "一张是旧营带来的，一张是西院新开的。不是多了一个人，也不能见到重名就把两张都停掉。",
+      "next": "BD-S03-WAIT",
+      "scene": "两张粮单",
+      "place": "仓门",
+      "clue": "BD-S03-FACT"
+    },
+    {
+      "id": "BD-S03-WAIT",
+      "speaker": "旁白",
+      "text": "外头有人喊着锅已经烧开。押粮吏把两张单压在秤砣下面，等我先说怎样处理这顿饭。",
+      "next": "BD-S03-Q1",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-1-REPLY",
+      "speaker": "押粮吏",
+      "text": "我叫两个经手人过来，你别先把名字抹了。",
+      "next": "BD-S03-Q1-1-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "核对后重复份额被暂扣，伤兵实际所需仍在发放册上。",
+      "next": "BD-S03-Q2",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-2-REPLY",
+      "speaker": "押粮吏",
+      "text": "一顿我能记临支，往后不能日日这样。",
+      "next": "BD-S03-Q1-2-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "西院收到当天口粮，临支账留下限于一顿的说明。",
+      "next": "BD-S03-Q2",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-3-REPLY",
+      "speaker": "押粮吏",
+      "text": "有人当面交，我就能把旧单收回来。",
+      "next": "BD-S03-Q1-3-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "两处经手人约定交接，未到场的份额仍标为待核。",
+      "next": "BD-S03-Q2",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q1",
+      "speaker": "押粮吏",
+      "text": "饭不能一直等，两张单你怎么核？",
+      "scene": "两张粮单",
+      "place": "仓门",
+      "dialogue": {
+        "listener": "押粮吏",
+        "clue": "BD-S03-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S03-Q1-1",
+          "text": "先对来处和领用时辰，只停重复的一份，保留实领。",
+          "next": "BD-S03-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q1-2",
+          "text": "按西院今日实际人数先送一顿，差额另查。",
+          "next": "BD-S03-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q1-3",
+          "text": "让旧营领粮人同去西院交接，后面由一处领取。",
+          "next": "BD-S03-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S03-Q2-1-REPLY",
+      "speaker": "押粮吏",
+      "text": "行军的别来混拿，袋口系两种绳。",
+      "next": "BD-S03-Q2-1-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "当日食用与行军携带分堆，双方都看见各自的数量。",
+      "next": "BD-S03-Q3",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2-2-REPLY",
+      "speaker": "押粮吏",
+      "text": "那根断绳就在受潮袋上，搬的时候底下垫高些。",
+      "next": "BD-S03-Q2-2-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "潮袋被分开复验，没有混入已经点清的干粮。",
+      "next": "BD-S03-Q3",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2-3-REPLY",
+      "speaker": "押粮吏",
+      "text": "车能留，人也要吃饭，我替他们登记一份。",
+      "next": "BD-S03-Q2-3-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "运车往返被排进时间表，车夫补给也有了着落。",
+      "next": "BD-S03-Q3",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q2",
+      "speaker": "押粮吏",
+      "text": "这车粮要分给伤院和明早出发的人，先卸哪边？",
+      "scene": "两张粮单",
+      "place": "仓门",
+      "dialogue": {
+        "listener": "押粮吏",
+        "clue": "BD-S03-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S03-Q2-1",
+          "text": "先卸伤院今日要吃的，行军粮在旁边另数。",
+          "next": "BD-S03-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q2-2",
+          "text": "先验受潮的袋底，不能把坏粮一路背走。",
+          "next": "BD-S03-Q2-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q2-3",
+          "text": "请车夫把空车留到傍晚，先送近处再折回来。",
+          "next": "BD-S03-Q2-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S03-Q3-1-REPLY",
+      "speaker": "押粮吏",
+      "text": "我陪你问。真有军令，也该知道哪里会断粮。",
+      "next": "BD-S03-Q3-1-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "来人被请到仓案前说明来源，未核实的口头催促没有立即清空仓门。",
+      "next": "BD-S04-INTRO",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3-2-REPLY",
+      "speaker": "押粮吏",
+      "text": "写清是几顿，别只说不够。",
+      "next": "BD-S03-Q3-2-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "主事接到具体缺额，押粮吏没有背上两份相互冲突的许诺。",
+      "next": "BD-S04-INTRO",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3-3-REPLY",
+      "speaker": "押粮吏",
+      "text": "那边还没封仓，你带他找管库的。",
+      "next": "BD-S03-Q3-3-RESULT",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "急运转向未分配库存核查，已登记的伤院份额暂时留住。",
+      "next": "BD-S04-INTRO",
+      "scene": "两张粮单",
+      "place": "仓门"
+    },
+    {
+      "id": "BD-S03-Q3",
+      "speaker": "押粮吏",
+      "text": "有人拿着急令要整车运走，原来的两处怎么办？",
+      "scene": "两张粮单",
+      "place": "仓门",
+      "dialogue": {
+        "listener": "押粮吏",
+        "clue": "BD-S03-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S03-Q3-1",
+          "text": "请他报清发令者和去处，先留下已经核给伤院的份额。",
+          "next": "BD-S03-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q3-2",
+          "text": "把今日缺额写给主事，请他定夺，不替两边私下答应。",
+          "next": "BD-S03-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S03-Q3-3",
+          "text": "先请他用空车去调未分配的粮，这车已有领用的人。",
+          "next": "BD-S03-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S04-INTRO",
+      "speaker": "旁白",
+      "text": "一个衣衫整齐的来客站在军门外，手里没有兵刃，只带着封好的书函。等候的兵卒见到他的来处，脸色变了。",
+      "next": "BD-S04-ASK",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-ASK",
+      "speaker": "我",
+      "text": "他来求见谁，为什么不让他进？",
+      "next": "BD-S04-FACT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-FACT",
+      "speaker": "门吏",
+      "text": "他说是送吴方来书。接书的人还在议事。我只验来处，不替上头答复，也不能让外头的人动手。",
+      "next": "BD-S04-WAIT",
+      "scene": "军门外的来客",
+      "place": "军府外",
+      "clue": "BD-S04-FACT"
+    },
+    {
+      "id": "BD-S04-WAIT",
+      "speaker": "旁白",
+      "text": "人群里有人想起去年没回来的兄弟，往前挤了一步。来客没有退，只把书函往怀里收紧。",
+      "next": "BD-S04-Q1",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-1-REPLY",
+      "speaker": "门吏",
+      "text": "我叫守门的站开些。你把他们劝到旁边。",
+      "next": "BD-S04-Q1-1-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "来客与人群隔开，书函仍保持封缄。",
+      "next": "BD-S04-Q2",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-2-REPLY",
+      "speaker": "门吏",
+      "text": "姓名、来处可以说，封里写什么不能逼他说。",
+      "next": "BD-S04-Q1-2-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "身份被记录，旁观者没有得到未经拆验的信文。",
+      "next": "BD-S04-Q2",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-3-REPLY",
+      "speaker": "门吏",
+      "text": "老程在旁边点人，他说话他们听得进。",
+      "next": "BD-S04-Q1-3-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "什长把兵卒领开，问讯恢复秩序。",
+      "next": "BD-S04-Q2",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q1",
+      "speaker": "门吏",
+      "text": "你看见他们围上来了，先说什么？",
+      "scene": "军门外的来客",
+      "place": "军府外",
+      "dialogue": {
+        "listener": "门吏",
+        "clue": "BD-S04-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S04-Q1-1",
+          "text": "请大家先让开，书由门吏接验，怨愤不能由送信人承受。",
+          "next": "BD-S04-Q1-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q1-2",
+          "text": "请来客当众说明送信身份，内容留给接书者看。",
+          "next": "BD-S04-Q1-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q1-3",
+          "text": "请熟悉这些兵卒的什长过来，我守在书函旁。",
+          "next": "BD-S04-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S04-Q2-1-REPLY",
+      "speaker": "门吏",
+      "text": "候屋可以用，我会让人看着通道。",
+      "next": "BD-S04-Q2-1-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "来客进入候屋休息，议事处的门仍未开放。",
+      "next": "BD-S04-Q3",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2-2-REPLY",
+      "speaker": "门吏",
+      "text": "这回我写姓名，不只写有客。",
+      "next": "BD-S04-Q2-2-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "接书请求明确到人，门吏拿到了下一次回问的对象。",
+      "next": "BD-S04-Q3",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2-3-REPLY",
+      "speaker": "门吏",
+      "text": "凭记在这里，你对日期，我去问随行者。",
+      "next": "BD-S04-Q2-3-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "日期与随行人数相符，内容是否可信仍等待读信。",
+      "next": "BD-S04-Q3",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q2",
+      "speaker": "门吏",
+      "text": "里面迟迟没回话，要让他一直站着吗？",
+      "scene": "军门外的来客",
+      "place": "军府外",
+      "dialogue": {
+        "listener": "门吏",
+        "clue": "BD-S04-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S04-Q2-1",
+          "text": "请他到门内候屋坐，仍由守门人陪同，不进议事处。",
+          "next": "BD-S04-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q2-2",
+          "text": "再报一次到达时辰和来书性质，问清谁来接。",
+          "next": "BD-S04-Q2-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q2-3",
+          "text": "核对驿路凭记，等候时先把能查的查清。",
+          "next": "BD-S04-Q2-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S04-Q3-1-REPLY",
+      "speaker": "门吏",
+      "text": "就这样说，谁也不许添一句已经议定。",
+      "next": "BD-S04-Q3-1-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "外头得到的是收书进度，未形成虚假的停战消息。",
+      "next": "BD-S05-INTRO",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3-2-REPLY",
+      "speaker": "门吏",
+      "text": "我把他们的话一并呈上，不许借这事抹掉名字。",
+      "next": "BD-S04-Q3-2-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "兵卒留下请求，来书与抚恤没有互相抵消。",
+      "next": "BD-S05-INTRO",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3-3-REPLY",
+      "speaker": "门吏",
+      "text": "等接书的人出来，我当面请。",
+      "next": "BD-S04-Q3-3-RESULT",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "统一说明的请求送达，玩家没有越权发布军令。",
+      "next": "BD-S05-INTRO",
+      "scene": "军门外的来客",
+      "place": "军府外"
+    },
+    {
+      "id": "BD-S04-Q3",
+      "speaker": "门吏",
+      "text": "兵卒问我是不是马上要与吴人和好，我怎么答？",
+      "scene": "军门外的来客",
+      "place": "军府外",
+      "dialogue": {
+        "listener": "门吏",
+        "clue": "BD-S04-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S04-Q3-1",
+          "text": "只说来书已经送到，回信还没作出。",
+          "next": "BD-S04-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q3-2",
+          "text": "告诉他们伤亡仍会登记，请他们把要问的话留下。",
+          "next": "BD-S04-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S04-Q3-3",
+          "text": "请接书者派人向各队说明，免得各处传不同说法。",
+          "next": "BD-S04-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S05-INTRO",
+      "speaker": "旁白",
+      "text": "老卒把一张写坏的家书翻过来，又翻回来。他的右手少了两根手指，握笔时只能把笔杆夹得很紧。",
+      "next": "BD-S05-ASK",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-ASK",
+      "speaker": "我",
+      "text": "要我替你写吗？",
+      "next": "BD-S05-FACT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-FACT",
+      "speaker": "老卒",
+      "text": "我能写。就是不知道该写归期，还是叫家里别等。医佐说我暂时不能走，队里又说粮快停了。",
+      "next": "BD-S05-WAIT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋",
+      "clue": "BD-S05-FACT"
+    },
+    {
+      "id": "BD-S05-WAIT",
+      "speaker": "旁白",
+      "text": "棚口晾着洗净的旧军衣。袖子随风摆动，老卒看了一会儿，把纸推到我面前，仍用左手按着一角。",
+      "next": "BD-S05-Q1",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-1-REPLY",
+      "speaker": "老卒",
+      "text": "这一句我敢写。别让他们收了信又天天到路口等。",
+      "next": "BD-S05-Q1-1-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "信中留下可确认的近况，归期空着，等以后续报。",
+      "next": "BD-S05-Q2",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-2-REPLY",
+      "speaker": "老卒",
+      "text": "别写得太客气，我娘一看就知道不是我。",
+      "next": "BD-S05-Q1-2-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "我按老卒自己的说法誊写，他逐句看过后才收起。",
+      "next": "BD-S05-Q2",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-3-REPLY",
+      "speaker": "老卒",
+      "text": "后屋换过两次，别叫回信又送错营。",
+      "next": "BD-S05-Q1-3-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "家书标明当前安置处，回信不再只写已经撤去的旧营号。",
+      "next": "BD-S05-Q2",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q1",
+      "speaker": "老卒",
+      "text": "你说这封信先写什么好？",
+      "scene": "未送出的家书",
+      "place": "营后棚屋",
+      "dialogue": {
+        "listener": "老卒",
+        "clue": "BD-S05-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S05-Q1-1",
+          "text": "先写你还活着、正在养伤，归期等医佐确认再补。",
+          "next": "BD-S05-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q1-2",
+          "text": "把要托给家人的话告诉我，我替你誊清，你自己过目。",
+          "next": "BD-S05-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q1-3",
+          "text": "先问驿卒哪天能捎走，再把回信的地址写清。",
+          "next": "BD-S05-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S05-Q2-1-REPLY",
+      "speaker": "老卒",
+      "text": "我怕的是没人管。你若肯陪我去问，我就先不签。",
+      "next": "BD-S05-Q2-1-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "老卒留下真实伤情，待核的粮单没有被假归队掩盖。",
+      "next": "BD-S05-Q3",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2-2-REPLY",
+      "speaker": "老卒",
+      "text": "有这碗热的，晚些谈也成。",
+      "next": "BD-S05-Q2-2-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "他吃完饭才去问粮，没有在饥饿催促下签下未看清的文字。",
+      "next": "BD-S05-Q3",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2-3-REPLY",
+      "speaker": "老卒",
+      "text": "老程知道我伤在哪一回，他要肯作证，我信。",
+      "next": "BD-S05-Q2-3-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "什长被请来核实留队情况，粮籍归属有了实际经手人。",
+      "next": "BD-S05-Q3",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q2",
+      "speaker": "老卒",
+      "text": "有人说只要签字归队，就能继续领粮。要签吗？",
+      "scene": "未送出的家书",
+      "place": "营后棚屋",
+      "dialogue": {
+        "listener": "老卒",
+        "clue": "BD-S05-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S05-Q2-1",
+          "text": "请医佐说明伤情，把留院粮单接好，不用假报归队换饭。",
+          "next": "BD-S05-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q2-2",
+          "text": "先把今日饭送来，等有力气了再一起找押粮吏。",
+          "next": "BD-S05-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q2-3",
+          "text": "请什长作证，他仍在本队安置，领粮由队里续办。",
+          "next": "BD-S05-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S05-Q3-1-REPLY",
+      "speaker": "老卒",
+      "text": "我总怕叫他们难过，可瞒着，到家也瞒不住。",
+      "next": "BD-S05-Q3-1-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "老卒亲自补上伤情，家书没有把未来写成已经确定的绝路。",
+      "next": "BD-S06-INTRO",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3-2-REPLY",
+      "speaker": "老卒",
+      "text": "若能做看仓的活，我愿意试。你别替我说一定能干。",
+      "next": "BD-S05-Q3-2-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "老卒的意愿被记下，差事仍需实际试做与主事安排。",
+      "next": "BD-S06-INTRO",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3-3-REPLY",
+      "speaker": "老卒",
+      "text": "村名后来改过，照我这张旧契上的写。",
+      "next": "BD-S05-Q3-3-RESULT",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "驿卒收下更正后的地址，家书进入可追查的送达名单。",
+      "next": "BD-S06-INTRO",
+      "scene": "未送出的家书",
+      "place": "营后棚屋"
+    },
+    {
+      "id": "BD-S05-Q3",
+      "speaker": "老卒",
+      "text": "回去以后我做不了从前的活，信里要不要提？",
+      "scene": "未送出的家书",
+      "place": "营后棚屋",
+      "dialogue": {
+        "listener": "老卒",
+        "clue": "BD-S05-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S05-Q3-1",
+          "text": "可以写清伤势，和家里商量，别替他们认定养不起你。",
+          "next": "BD-S05-Q3-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q3-2",
+          "text": "先问安置吏有哪些可做的差事，再把实情告诉家里。",
+          "next": "BD-S05-Q3-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S05-Q3-3",
+          "text": "把收信人和家乡查准，先保证这封信能到。",
+          "next": "BD-S05-Q3-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S06-INTRO",
+      "speaker": "旁白",
+      "text": "学舍的门闩锈住了，军需吏用肩膀抵了两次才推开。屋内还有旧席，梁上积灰，窗边却能照进完整的一片天光。",
+      "next": "BD-S06-ASK",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-ASK",
+      "speaker": "我",
+      "text": "这里能安置不必住伤院的人吗？",
+      "next": "BD-S06-FACT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-FACT",
+      "speaker": "军需吏",
+      "text": "能住人，但北墙漏风，灶也没修。钥匙在我这里，借出去要留经手人，明日送粮才找得到地方。",
+      "next": "BD-S06-WAIT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍",
+      "clue": "BD-S06-FACT"
+    },
+    {
+      "id": "BD-S06-WAIT",
+      "speaker": "旁白",
+      "text": "一个孩子在门外望着屋里的旧席，没有踏进来。随行的家属先问能住几日，然后才问今天有没有热饭。",
+      "next": "BD-S06-Q1",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-1-REPLY",
+      "speaker": "军需吏",
+      "text": "墙缝用旧席先遮，别把屋里唯一透气的窗也堵了。",
+      "next": "BD-S06-Q1-1-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "临时铺位避开漏风处，通风口仍保留。",
+      "next": "BD-S06-Q2",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-2-REPLY",
+      "speaker": "军需吏",
+      "text": "有烟回屋就熄，不许关着门硬烧。",
+      "next": "BD-S06-Q1-2-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "试火发现一处堵塞，清通后才开始煮水。",
+      "next": "BD-S06-Q2",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-3-REPLY",
+      "speaker": "军需吏",
+      "text": "窗边那张腿松，别只看面上平整。",
+      "next": "BD-S06-Q1-3-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "松动床架被挑出，实际可住的位置重新计数。",
+      "next": "BD-S06-Q2",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q1",
+      "speaker": "军需吏",
+      "text": "手边只有几个人，先修什么？",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍",
+      "dialogue": {
+        "listener": "军需吏",
+        "clue": "BD-S06-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S06-Q1-1",
+          "text": "先挡北墙的风，把干燥能睡的一角清出来。",
+          "next": "BD-S06-Q1-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q1-2",
+          "text": "先验灶道和柴堆，再点火试灶。",
+          "next": "BD-S06-Q1-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q1-3",
+          "text": "把能用的床席逐项点清，坏的另堆，免得搬进去又塌。",
+          "next": "BD-S06-Q1-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S06-Q2-1-REPLY",
+      "speaker": "军需吏",
+      "text": "两个人互相对着数，比只找一个识字的稳妥。",
+      "next": "BD-S06-Q2-1-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "点收者当面认过粮数，学舍有了能找到的经手人。",
+      "next": "BD-S06-Q3",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2-2-REPLY",
+      "speaker": "军需吏",
+      "text": "你把仓门认给他们，别让这里一直等你回来。",
+      "next": "BD-S06-Q2-2-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "送粮路线和接粮办法当面走过一遍，住户开始接手。",
+      "next": "BD-S06-Q3",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2-3-REPLY",
+      "speaker": "军需吏",
+      "text": "那边盖过记号的转入单拿来，我照单改。",
+      "next": "BD-S06-Q2-3-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "西院与学舍的实际人数同步，转住的人没有失去口粮。",
+      "next": "BD-S06-Q3",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q2",
+      "speaker": "军需吏",
+      "text": "住处定了，谁来收第一趟粮？",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍",
+      "dialogue": {
+        "listener": "军需吏",
+        "clue": "BD-S06-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S06-Q2-1",
+          "text": "请住在这里的两位成年人共同点收，给他们看人数单。",
+          "next": "BD-S06-Q2-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q2-2",
+          "text": "第一趟我跟着车来，教清楚以后由住户自己接。",
+          "next": "BD-S06-Q2-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q2-3",
+          "text": "先与西院对转来的人数，不能两处都按旧数领取。",
+          "next": "BD-S06-Q2-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S06-Q3-1-REPLY",
+      "speaker": "军需吏",
+      "text": "我把借用登记拿来，他们不能当这是空屋。",
+      "next": "BD-S06-Q3-1-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "双方到主事处说明用途，屋内的人暂留，未被立即清退。",
+      "next": "BD-S07-INTRO",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3-2-REPLY",
+      "speaker": "军需吏",
+      "text": "灶不能被值房锁进去。先把门路说妥。",
+      "next": "BD-S06-Q3-2-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "共用范围由双方确认，住户仍有独立出入口。",
+      "next": "BD-S07-INTRO",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3-3-REPLY",
+      "speaker": "军需吏",
+      "text": "旧库也空着，不过要多搬两趟东西。",
+      "next": "BD-S06-Q3-3-RESULT",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "主事收到两个地点的实际代价，能据此安排而非争先占屋。",
+      "next": "BD-S07-INTRO",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍"
+    },
+    {
+      "id": "BD-S06-Q3",
+      "speaker": "军需吏",
+      "text": "有军士想把整间屋拿去做值房。你怎样说？",
+      "scene": "空屋的钥匙",
+      "place": "旧学舍",
+      "dialogue": {
+        "listener": "军需吏",
+        "clue": "BD-S06-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S06-Q3-1",
+          "text": "请他看已安置的人数，请主事另议值房，先别赶人。",
+          "next": "BD-S06-Q3-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q3-2",
+          "text": "量一量侧间，若能分开出入，问住户是否接受共用。",
+          "next": "BD-S06-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S06-Q3-3",
+          "text": "把修缮耗用与可替代的空屋一起报上去。",
+          "next": "BD-S06-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S07-INTRO",
+      "speaker": "旁白",
+      "text": "驿卒拆下磨破的绑腿，露出脚踝上一圈血痕。他说上一程有人看见江边灯火，以为敌船来了，连夜把消息往城里送。",
+      "next": "BD-S07-ASK",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-ASK",
+      "speaker": "我",
+      "text": "你亲眼看见船了吗？",
+      "next": "BD-S07-FACT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-FACT",
+      "speaker": "驿卒",
+      "text": "我只见过灯，没有看清船。下游渡头的人能查船籍，城外巡守的能问动静，不能叫我补一个没见过的敌军数目。",
+      "next": "BD-S07-WAIT",
+      "scene": "沿江的灯",
+      "place": "驿亭",
+      "clue": "BD-S07-FACT"
+    },
+    {
+      "id": "BD-S07-WAIT",
+      "speaker": "旁白",
+      "text": "急报上的字比旁边的日常文书大了一圈。驿卒将“敌船”两字指给我看，指尖停住，没有往后读。",
+      "next": "BD-S07-Q1",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-1-REPLY",
+      "speaker": "驿卒",
+      "text": "这个我能担。看见多少灯，就写多少灯。",
+      "next": "BD-S07-Q1-1-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "急报保留事实与未知，未把猜测伪装成亲见敌情。",
+      "next": "BD-S07-Q2",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-2-REPLY",
+      "speaker": "驿卒",
+      "text": "我找近处那班，他们今夜正好换岗。",
+      "next": "BD-S07-Q1-2-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "查验任务实际派出，第一份未经核实的报告没有被当成终报。",
+      "next": "BD-S07-Q2",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-3-REPLY",
+      "speaker": "驿卒",
+      "text": "守夜可以加，船还得照常接伤员。",
+      "next": "BD-S07-Q1-3-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "渡头加强观察，接运未因传闻完全停止。",
+      "next": "BD-S07-Q2",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q1",
+      "speaker": "驿卒",
+      "text": "这份报要送进去了，怎样注明？",
+      "scene": "沿江的灯",
+      "place": "驿亭",
+      "dialogue": {
+        "listener": "驿卒",
+        "clue": "BD-S07-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S07-Q1-1",
+          "text": "写明只见灯火、船只未明，保留观察时辰。",
+          "next": "BD-S07-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q1-2",
+          "text": "请巡守先看一趟，两路各送回见闻，再作判断。",
+          "next": "BD-S07-Q1-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q1-3",
+          "text": "先提醒渡头留人守夜，不传整城撤离的消息。",
+          "next": "BD-S07-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S07-Q2-1-REPLY",
+      "speaker": "驿卒",
+      "text": "前面岔道要认旧井，让他记住。",
+      "next": "BD-S07-Q2-1-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "新驿卒复述过岔道位置，再带着报告出发。",
+      "next": "BD-S07-Q3",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2-2-REPLY",
+      "speaker": "驿卒",
+      "text": "能在河湾换人就快些，别让我撑到倒下才换。",
+      "next": "BD-S07-Q2-2-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "接力地点被定下，伤脚驿卒留在驿亭处理。",
+      "next": "BD-S07-Q3",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2-3-REPLY",
+      "speaker": "驿卒",
+      "text": "西道马瘦，东道多一站，却有人喂过。",
+      "next": "BD-S07-Q2-3-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "路线按实际换乘条件安排，没有只凭地图距离选路。",
+      "next": "BD-S07-Q3",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q2",
+      "speaker": "驿卒",
+      "text": "下一程必须有人跑，我这脚怕是赶不及。",
+      "scene": "沿江的灯",
+      "place": "驿亭",
+      "dialogue": {
+        "listener": "驿卒",
+        "clue": "BD-S07-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S07-Q2-1",
+          "text": "换一名有脚力的，你当面说清沿途，别只交一张纸。",
+          "next": "BD-S07-Q2-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q2-2",
+          "text": "请医佐先处理脚伤，报告由近路接力送。",
+          "next": "BD-S07-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q2-3",
+          "text": "核清马匹和沿途换乘处，再决定哪一路能赶上。",
+          "next": "BD-S07-Q2-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S07-Q3-1-REPLY",
+      "speaker": "驿卒",
+      "text": "前封别烧，接报的人得知道改在哪儿。",
+      "next": "BD-S07-Q3-1-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "更正与原报并存，接报者能追溯消息如何变化。",
+      "next": "BD-S08-INTRO",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3-2-REPLY",
+      "speaker": "驿卒",
+      "text": "我把那孩子叫回来，他不是故意夸大。",
+      "next": "BD-S07-Q3-2-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "最初传信者得到更新，没有因更正而被无证指责。",
+      "next": "BD-S08-INTRO",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3-3-REPLY",
+      "speaker": "驿卒",
+      "text": "就到驿亭，姓名写在案边。",
+      "next": "BD-S07-Q3-3-RESULT",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "两路回报有了共同落点，避免各自流转而无法比对。",
+      "next": "BD-S08-INTRO",
+      "scene": "沿江的灯",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-S07-Q3",
+      "speaker": "驿卒",
+      "text": "后来的报告若不同，前一封怎么办？",
+      "scene": "沿江的灯",
+      "place": "驿亭",
+      "dialogue": {
+        "listener": "驿卒",
+        "clue": "BD-S07-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S07-Q3-1",
+          "text": "注明哪条已被查实、哪条要更正，两封一同交接。",
+          "next": "BD-S07-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q3-2",
+          "text": "请最初送信的人也来听，免得他继续传旧话。",
+          "next": "BD-S07-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S07-Q3-3",
+          "text": "约定回报到同一处，别让两路各找一位主事。",
+          "next": "BD-S07-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S08-INTRO",
+      "speaker": "旁白",
+      "text": "什长念到一个名字，队伍后面有人应了，前排却也举起了手。两人都说自己替伤员领过东西，口袋里各有一张纸。",
+      "next": "BD-S08-ASK",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-ASK",
+      "speaker": "我",
+      "text": "是重名，还是替人报了到？",
+      "next": "BD-S08-FACT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-FACT",
+      "speaker": "什长",
+      "text": "前排是同乡，后排才是本人。替领过粮不算归队，人在哪里、能做什么，都得当面问。",
+      "next": "BD-S08-WAIT",
+      "scene": "队伍中的空位",
+      "place": "点名场",
+      "clue": "BD-S08-FACT"
+    },
+    {
+      "id": "BD-S08-WAIT",
+      "speaker": "旁白",
+      "text": "同乡把纸展开，解释自己只是怕伤员饿着。本人没有怪他，反而向前挪了一步，想替他说话。",
+      "next": "BD-S08-Q1",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-1-REPLY",
+      "speaker": "什长",
+      "text": "改名册就改名册，别把帮忙的人写成冒领。",
+      "next": "BD-S08-Q1-1-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "名册留下代领关系，重复点名被纠正。",
+      "next": "BD-S08-Q2",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-2-REPLY",
+      "speaker": "什长",
+      "text": "他们昨夜共分一碗，问的时候别只盯着印。",
+      "next": "BD-S08-Q1-2-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "两人的实际处境被查清，帮助同乡没有被误判成欺骗。",
+      "next": "BD-S08-Q2",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-3-REPLY",
+      "speaker": "什长",
+      "text": "我来办，他们拿着两张旧纸还会再被拦。",
+      "next": "BD-S08-Q1-3-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "旧单收回留底，两人的去向分别写清。",
+      "next": "BD-S08-Q2",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q1",
+      "speaker": "什长",
+      "text": "你看这个代领的人该怎样记？",
+      "scene": "队伍中的空位",
+      "place": "点名场",
+      "dialogue": {
+        "listener": "什长",
+        "clue": "BD-S08-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S08-Q1-1",
+          "text": "注明代领和实际收粮者，把重复归队记号改掉。",
+          "next": "BD-S08-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q1-2",
+          "text": "先问两人是否都吃到饭，再查纸上的差错。",
+          "next": "BD-S08-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q1-3",
+          "text": "请什长统一收回旧单，给两人分别写明下一处。",
+          "next": "BD-S08-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S08-Q2-1-REPLY",
+      "speaker": "什长",
+      "text": "我会陪着。他总怕一歇就被队伍丢下。",
+      "next": "BD-S08-Q2-1-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "伤者说出担忧，临时留营安排由医佐与什长共同确认。",
+      "next": "BD-S08-Q3",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2-2-REPLY",
+      "speaker": "什长",
+      "text": "得先让医佐点头，不能拿试活逼他证明自己。",
+      "next": "BD-S08-Q2-2-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "试做申请提出，未获同意前不把伤者算作可用劳力。",
+      "next": "BD-S08-Q3",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2-3-REPLY",
+      "speaker": "什长",
+      "text": "有这张我就能向上说，不必只凭我一句话。",
+      "next": "BD-S08-Q2-3-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "留院状态进入队册，点名缺席不再自动变成逃散。",
+      "next": "BD-S08-Q3",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q2",
+      "speaker": "什长",
+      "text": "他想马上归队，医佐却说还得歇。",
+      "scene": "队伍中的空位",
+      "place": "点名场",
+      "dialogue": {
+        "listener": "什长",
+        "clue": "BD-S08-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S08-Q2-1",
+          "text": "请医佐和本人当面谈能承担的事，不让他带伤上路。",
+          "next": "BD-S08-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q2-2",
+          "text": "先安排短时看守轻物，试过不适就停，归队另定。",
+          "next": "BD-S08-Q2-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q2-3",
+          "text": "把伤情证明附在队册，明确留院仍在本队名下。",
+          "next": "BD-S08-Q2-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S08-Q3-1-REPLY",
+      "speaker": "什长",
+      "text": "我宁肯晚走半刻，也不能把空位都写成齐了。",
+      "next": "BD-S08-Q3-1-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "交接保留未明人数，没有用整齐队列掩盖缺员。",
+      "next": "BD-S09-INTRO",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3-2-REPLY",
+      "speaker": "什长",
+      "text": "新帐在南门，我领他们认一次。",
+      "next": "BD-S08-Q3-2-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "家属看见新接报处，后续找人有了去处。",
+      "next": "BD-S09-INTRO",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3-3-REPLY",
+      "speaker": "什长",
+      "text": "光收一张名册，我接不住这些人。",
+      "next": "BD-S08-Q3-3-RESULT",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "接任者拿到实际安置情况，点名不再脱离吃住。",
+      "next": "BD-S09-INTRO",
+      "scene": "队伍中的空位",
+      "place": "点名场"
+    },
+    {
+      "id": "BD-S08-Q3",
+      "speaker": "什长",
+      "text": "明日换防，旧什长走了，这些事谁知道？",
+      "scene": "队伍中的空位",
+      "place": "点名场",
+      "dialogue": {
+        "listener": "什长",
+        "clue": "BD-S08-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S08-Q3-1",
+          "text": "请新旧什长当面逐名交接，未寻获的人另列。",
+          "next": "BD-S08-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q3-2",
+          "text": "请伤者与家属知道新什长在哪儿，别只让官吏知道。",
+          "next": "BD-S08-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S08-Q3-3",
+          "text": "把粮、铺位、差事一并交到新什长手里。",
+          "next": "BD-S08-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S09-INTRO",
+      "speaker": "旁白",
+      "text": "帘内有人低声说话，外头的人都不自觉压低脚步。侍从接过文书，先看了一眼题目，再看我鞋边的泥。",
+      "next": "BD-S09-ASK",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-ASK",
+      "speaker": "我",
+      "text": "我带来的是安置与失踪名册。谁能接下这些事？",
+      "next": "BD-S09-FACT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-FACT",
+      "speaker": "侍从",
+      "text": "丞相今日会过问军民安置。陛下病中，不是每封册子都送到榻前。你说清哪件急、谁正在等。",
+      "next": "BD-S09-WAIT",
+      "scene": "帘外的等候",
+      "place": "永安宫外",
+      "clue": "BD-S09-FACT"
+    },
+    {
+      "id": "BD-S09-WAIT",
+      "speaker": "旁白",
+      "text": "我把渡头、西院和学舍的名字摆在同一页上。纸上的墨有新有旧，彼此不齐，却终于能看出每个人现在在哪里。",
+      "next": "BD-S09-Q1",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-1-REPLY",
+      "speaker": "侍从",
+      "text": "这件不能等明日，我放在最上面。",
+      "next": "BD-S09-Q1-1-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "当日口粮缺口优先呈入，其他事项仍留在待办册。",
+      "next": "BD-S09-Q2",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-2-REPLY",
+      "speaker": "侍从",
+      "text": "把错在哪队标出来，别只写名册有误。",
+      "next": "BD-S09-Q1-2-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "需要纠正的队别被圈明，主事能定位错误而非泛泛责备。",
+      "next": "BD-S09-Q2",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-3-REPLY",
+      "speaker": "侍从",
+      "text": "我请丞相定经手者，不替你口头许人。",
+      "next": "BD-S09-Q1-3-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "接任安排进入请示，未有回覆前仍由原经手者照管。",
+      "next": "BD-S09-Q2",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q1",
+      "speaker": "侍从",
+      "text": "只能先呈一件，你先说哪件？",
+      "scene": "帘外的等候",
+      "place": "永安宫外",
+      "dialogue": {
+        "listener": "侍从",
+        "clue": "BD-S09-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S09-Q1-1",
+          "text": "先呈今日可能断粮的留院者，人数和经手人都写清。",
+          "next": "BD-S09-Q1-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q1-2",
+          "text": "先呈失踪与归队误记，免得按错人数调人。",
+          "next": "BD-S09-Q1-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q1-3",
+          "text": "先请确定接任的主事，后续各处才知道找谁。",
+          "next": "BD-S09-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S09-Q2-1-REPLY",
+      "speaker": "侍从",
+      "text": "我照原话报，不添全已妥当。",
+      "next": "BD-S09-Q2-1-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "进度如实呈上，未查事项没有被漂亮的总数抹掉。",
+      "next": "BD-S09-Q3",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2-2-REPLY",
+      "speaker": "侍从",
+      "text": "有人照料和已有归宿，我会分开说。",
+      "next": "BD-S09-Q2-2-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "短期安置与长期去处分别记录，后续工作仍有人承接。",
+      "next": "BD-S09-Q3",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2-3-REPLY",
+      "speaker": "侍从",
+      "text": "答复出来找我，不要听半句话就走。",
+      "next": "BD-S09-Q2-3-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "玩家留在帘外等待正式答复，没有自行假定批准。",
+      "next": "BD-S09-Q3",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q2",
+      "speaker": "侍从",
+      "text": "里面问，事情是否都办好了。你怎样回？",
+      "scene": "帘外的等候",
+      "place": "永安宫外",
+      "dialogue": {
+        "listener": "侍从",
+        "clue": "BD-S09-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S09-Q2-1",
+          "text": "已核的与未核的分开报，缺的写明现在谁在查。",
+          "next": "BD-S09-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q2-2",
+          "text": "先说明眼前人已有人照料，长久去处还在商议。",
+          "next": "BD-S09-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q2-3",
+          "text": "把需要主事决定的几处列明，请示后我再带回。",
+          "next": "BD-S09-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S09-Q3-1-REPLY",
+      "speaker": "侍从",
+      "text": "请求我能收，见不见得另问。",
+      "next": "BD-S09-Q3-1-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "家属诉求被收下，守门秩序没有被玩家擅自更改。",
+      "next": "BD-S10-INTRO",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3-2-REPLY",
+      "speaker": "侍从",
+      "text": "你别叫他空等宫门，落脚处比一句好话实在。",
+      "next": "BD-S09-Q3-2-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "家属离开宫门等待具体条件，未得到虚假的归期。",
+      "next": "BD-S10-INTRO",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3-3-REPLY",
+      "speaker": "侍从",
+      "text": "写清是哪一营的，别又只剩一个名字。",
+      "next": "BD-S09-Q3-3-RESULT",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "请求对应到具体人员，后续答复可以找到本人。",
+      "next": "BD-S10-INTRO",
+      "scene": "帘外的等候",
+      "place": "永安宫外"
+    },
+    {
+      "id": "BD-S09-Q3",
+      "speaker": "侍从",
+      "text": "有人想借你这趟进去，求陛下亲笔许个归期。",
+      "scene": "帘外的等候",
+      "place": "永安宫外",
+      "dialogue": {
+        "listener": "侍从",
+        "clue": "BD-S09-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S09-Q3-1",
+          "text": "不替他承诺觐见，先把请求交给接报者说明。",
+          "next": "BD-S09-Q3-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q3-2",
+          "text": "陪他回安置处，把已经能确认的归乡条件说清。",
+          "next": "BD-S09-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S09-Q3-3",
+          "text": "把他的身份与请求核明，避免同名误送。",
+          "next": "BD-S09-Q3-3-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S10-INTRO",
+      "speaker": "旁白",
+      "text": "诸葛亮从帘后出来，衣袖拂过案角。他没有先翻最整齐的那本册子，而是拿起旁边那页涂改过的名单。",
+      "next": "BD-S10-ASK",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-ASK",
+      "speaker": "我",
+      "text": "丞相，这些名字有的还未寻获，有的暂时回不去。",
+      "next": "BD-S10-FACT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-FACT",
+      "speaker": "诸葛亮",
+      "text": "没有查到，就留着待查。明日换人，也不能把今日未了的事一笔勾销。你们眼下缺谁接手？",
+      "next": "BD-S10-WAIT",
+      "scene": "谁接下明天",
+      "place": "军府廊下",
+      "clue": "BD-S10-FACT"
+    },
+    {
+      "id": "BD-S10-WAIT",
+      "speaker": "旁白",
+      "text": "廊下几位经手者向前靠近。医佐手上还带着药味，押粮吏的袖口沾着糠，谁也没有先说自己已经忙完。",
+      "next": "BD-S10-Q1",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "让他们当面说清自己接哪一段，别只在末尾落个名字。",
+      "next": "BD-S10-Q1-1-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "各处负责人当面复述所接事务，统一接报与分处办理并存。",
+      "next": "BD-S10-Q2",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "未明的更该留痕。你把最后见人的地方也写上。",
+      "next": "BD-S10-Q1-2-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "失踪册附上最后见闻，后来者不必从空白重新询问。",
+      "next": "BD-S10-Q2",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "名字要真找得到，不能挂一个常不在的人。",
+      "next": "BD-S10-Q1-3-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "对外接报人和实际值守者一致，家属有了稳定入口。",
+      "next": "BD-S10-Q2",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q1",
+      "speaker": "诸葛亮",
+      "text": "这一册，交给一个人就够了吗？",
+      "scene": "谁接下明天",
+      "place": "军府廊下",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S10-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S10-Q1-1",
+          "text": "请主事总收，渡头、西院和粮仓各留经手者，互相认过。",
+          "next": "BD-S10-Q1-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q1-2",
+          "text": "先把最容易漏的失踪名单单列，每次换任都核。",
+          "next": "BD-S10-Q1-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q1-3",
+          "text": "把伤者与家属能找谁写在门口，他们也该知道。",
+          "next": "BD-S10-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S10-Q2-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "留人办，不必全在这里候着。",
+      "next": "BD-S10-Q2-1-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "一批经手者返回岗位，日常照料没有因仪事全部中断。",
+      "next": "BD-S10-Q3",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "一件件说清时限，别把所有事都写成急。",
+      "next": "BD-S10-Q2-2-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "真正有当日时限的事项先获答复，其余留下后续日期。",
+      "next": "BD-S10-Q3",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "副手也要知道自己能办到哪里。",
+      "next": "BD-S10-Q2-3-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "代办范围写明，副手可以接粮接药，却不擅改人员去向。",
+      "next": "BD-S10-Q3",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q2",
+      "speaker": "诸葛亮",
+      "text": "有人说先把册子收齐，余下等丧事过去再办。",
+      "scene": "谁接下明天",
+      "place": "军府廊下",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S10-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S10-Q2-1",
+          "text": "今日的饭和药不能停，请把值守先安排下来。",
+          "next": "BD-S10-Q2-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q2-2",
+          "text": "把必须今日定的事与可以延后的分开，请丞相裁定。",
+          "next": "BD-S10-Q2-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q2-3",
+          "text": "请副手接日常事务，主事参加交接，回来再核。",
+          "next": "BD-S10-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S10-Q3-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "不替他们选。也不要把没有回话当作愿意。",
+      "next": "BD-S10-Q3-1-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "安置册添上本人意愿，沉默者仍留待询问。",
+      "next": "BD-S11-INTRO",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "路上不能靠一句会有人接待。",
+      "next": "BD-S10-Q3-2-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "远行计划被要求提供实际接收条件，许诺没有代替准备。",
+      "next": "BD-S11-INTRO",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "人到之后再报到，半路启程不能算已安顿。",
+      "next": "BD-S10-Q3-3-RESULT",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "接收与启程被分作两次报告，避免人在途中却已从册中消失。",
+      "next": "BD-S11-INTRO",
+      "scene": "谁接下明天",
+      "place": "军府廊下"
+    },
+    {
+      "id": "BD-S10-Q3",
+      "speaker": "诸葛亮",
+      "text": "你想把他们带回去，可有人已经没有家可回。",
+      "scene": "谁接下明天",
+      "place": "军府廊下",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S10-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S10-Q3-1",
+          "text": "先问本人愿意留下还是另寻亲友，再给他看能去的地方。",
+          "next": "BD-S10-Q3-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q3-2",
+          "text": "查明各地接收的人数与口粮，再谈远行。",
+          "next": "BD-S10-Q3-2-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        },
+        {
+          "id": "BD-S10-Q3-3",
+          "text": "请地方经手者与住户当面交接，回执送回永安。",
+          "next": "BD-S10-Q3-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S11-INTRO",
+      "speaker": "旁白",
+      "text": "回到渡头时，早上的妇人仍在棚下。她见我来，没有立刻起身，只盯着我手里带回的册子。船工已经换了一班。",
+      "next": "BD-S11-ASK",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-ASK",
+      "speaker": "我",
+      "text": "答复带回来了。先把等着的人叫齐吧。",
+      "next": "BD-S11-FACT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-FACT",
+      "speaker": "渡头吏",
+      "text": "有人等的是丈夫，有人等一顿饭，有人只想知道明早该站在哪一队。你别一口气念完，让他们听明白。",
+      "next": "BD-S11-WAIT",
+      "scene": "回到人群",
+      "place": "永安渡头",
+      "clue": "BD-S11-FACT"
+    },
+    {
+      "id": "BD-S11-WAIT",
+      "speaker": "旁白",
+      "text": "我把答复放在案上，先叫了一个名字。人群慢慢向两边让开，露出棚下还在喝粥的伤兵。",
+      "next": "BD-S11-Q1",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "她会失望，但总比按错日子收拾上路强。",
+      "next": "BD-S11-Q1-1-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "家属听到真实状态，登记了下一次问讯地点。",
+      "next": "BD-S11-Q2",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "我替她留住位置，不叫她回来重排。",
+      "next": "BD-S11-Q1-2-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "家属有机会当面问诊，渡头登记未因暂离而取消。",
+      "next": "BD-S11-Q2",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "我明早也在这里，有消息就找这块牌。",
+      "next": "BD-S11-Q1-3-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "后续联络被落实到实际值守者，而不是泛指城里。",
+      "next": "BD-S11-Q2",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q1",
+      "speaker": "渡头吏",
+      "text": "第一位问的是归期，但答复只有留院。",
+      "scene": "回到人群",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S11-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S11-Q1-1",
+          "text": "说清目前留院、医佐再评估，不添一个猜来的日子。",
+          "next": "BD-S11-Q1-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q1-2",
+          "text": "陪她见医佐，让她亲眼知道现在的伤情。",
+          "next": "BD-S11-Q1-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q1-3",
+          "text": "给她接报者名字，后续变化由同一处回告。",
+          "next": "BD-S11-Q1-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S11-Q2-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "叫他慢些说，队伍往后挪一挪。",
+      "next": "BD-S11-Q2-1-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "身份错误进入复核，没有把异议当作抗令。",
+      "next": "BD-S11-Q3",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "家属在后头，我去喊来。",
+      "next": "BD-S11-Q2-2-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "家人共同说明去向，拆散安置被暂缓。",
+      "next": "BD-S11-Q3",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "阿成经手的，他能认出改哪一笔。",
+      "next": "BD-S11-Q2-3-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "更正保留来由，原登记人知道后续应使用新记录。",
+      "next": "BD-S11-Q3",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q2",
+      "speaker": "渡头吏",
+      "text": "有个人不肯接受安置，说名字写错了。",
+      "scene": "回到人群",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S11-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S11-Q2-1",
+          "text": "先核姓名、籍贯与同乡，不用他沉默就算答应。",
+          "next": "BD-S11-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q2-2",
+          "text": "请他解释哪里不妥，若怕与家人分开，先记在一起。",
+          "next": "BD-S11-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q2-3",
+          "text": "找原登记人一同更正，把新旧记录都留下。",
+          "next": "BD-S11-Q2-3-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S11-Q3-1-REPLY",
+      "speaker": "渡头吏",
+      "text": "我把空白页留在前头，别夹进已经结清的后册。",
+      "next": "BD-S11-Q3-1-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "未明者随值守交接继续查，未被冒写为死亡或离营。",
+      "next": "BD-S12-INTRO",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3-2-REPLY",
+      "speaker": "渡头吏",
+      "text": "棚里不够，我带他们去学舍问空位。",
+      "next": "BD-S11-Q3-2-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "等待者今夜有了落脚请求，失踪亲人的状态仍未明。",
+      "next": "BD-S12-INTRO",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3-3-REPLY",
+      "speaker": "渡头吏",
+      "text": "我让新来的人当面复述。",
+      "next": "BD-S11-Q3-3-RESULT",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "下一班接下实际查验进度，不必让家属重复所有经历。",
+      "next": "BD-S12-INTRO",
+      "scene": "回到人群",
+      "place": "永安渡头"
+    },
+    {
+      "id": "BD-S11-Q3",
+      "speaker": "渡头吏",
+      "text": "最后几个人还没等到消息，现在封册吗？",
+      "scene": "回到人群",
+      "place": "永安渡头",
+      "dialogue": {
+        "listener": "渡头吏",
+        "clue": "BD-S11-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S11-Q3-1",
+          "text": "不封他们的待查页，写清下一班接手者。",
+          "next": "BD-S11-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q3-2",
+          "text": "先安排他们今夜住处，消息未到也不能让人睡在桥上。",
+          "next": "BD-S11-Q3-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S11-Q3-3",
+          "text": "把今天走过的查验路线交给下一班，免得再查同一处。",
+          "next": "BD-S11-Q3-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S12-INTRO",
+      "speaker": "旁白",
+      "text": "暮色落在廊下。诸葛亮把册子合了一半，留着最后几页没有压住。远处传来学舍开饭的声音，夹着孩子找碗的喊声。",
+      "next": "BD-S12-ASK",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-ASK",
+      "speaker": "我",
+      "text": "还有几个人没查到。我没能把每一页都填满。",
+      "next": "BD-S12-FACT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-FACT",
+      "speaker": "诸葛亮",
+      "text": "留着。让后来接手的人知道还有谁在等，比填上一个没人能证实的结局好。你准备把这一夜最后的力气用在哪里？",
+      "next": "BD-S12-WAIT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊",
+      "clue": "BD-S12-FACT"
+    },
+    {
+      "id": "BD-S12-WAIT",
+      "speaker": "旁白",
+      "text": "我想起五丈原的灯。那时害怕的是灯灭，此刻看见的却是更多微小的事：一个名字、一碗饭、一个明天还能找到的人。",
+      "next": "BD-S12-Q1",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "去走，别只在纸上画。没到的人派人叫来。",
+      "next": "BD-S12-Q1-1-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-1-RESULT",
+      "speaker": "旁白",
+      "text": "交接者逐处认门认人，缺席者明确留待补交。",
+      "next": "BD-S12-Q2",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "看仔细些，迟到不是不存在。",
+      "next": "BD-S12-Q1-2-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-2-RESULT",
+      "speaker": "旁白",
+      "text": "迟来名单被并入待查页，未被截止时辰排除。",
+      "next": "BD-S12-Q2",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "带上管粮的，不必等我再下一道话。",
+      "next": "BD-S12-Q1-3-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1-3-RESULT",
+      "speaker": "旁白",
+      "text": "当晚的照料由实际经手者一起核对，没有只靠口头转述。",
+      "next": "BD-S12-Q2",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q1",
+      "speaker": "诸葛亮",
+      "text": "若主事明早离开，哪个环节最怕再断？",
+      "scene": "没有写满的册子",
+      "place": "军府外廊",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S12-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S12-Q1-1",
+          "text": "请新旧经手者再走一遍接报路线，实际交到人。",
+          "next": "BD-S12-Q1-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q1-2",
+          "text": "复核最晚送来的名字，让漏报的人也留在册上。",
+          "next": "BD-S12-Q1-2-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q1-3",
+          "text": "看看学舍还有谁没吃到饭，先把今夜安稳下来。",
+          "next": "BD-S12-Q1-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S12-Q2-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "把路和人数问清，车出去就赶不上第二趟了。",
+      "next": "BD-S12-Q2-1-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2-1-RESULT",
+      "speaker": "旁白",
+      "text": "车辆按实际行动能力分配，无法自行来者有了接运安排。",
+      "next": "BD-S12-Q3",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "接人的事另留值守，不要让那边以为没人管。",
+      "next": "BD-S12-Q2-2-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2-2-RESULT",
+      "speaker": "旁白",
+      "text": "铺盖抵达学舍，远处接运留给下一班继续办理。",
+      "next": "BD-S12-Q3",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "船工愿不愿、还走不走，先去问准。",
+      "next": "BD-S12-Q2-3-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2-3-RESULT",
+      "speaker": "旁白",
+      "text": "陆水两路的分担得到当面询问，没有凭空增加运力。",
+      "next": "BD-S12-Q3",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q2",
+      "speaker": "诸葛亮",
+      "text": "你只剩一趟车，运铺盖还是接远处的人？",
+      "scene": "没有写满的册子",
+      "place": "军府外廊",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S12-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S12-Q2-1",
+          "text": "先查远处的人能否自行来，确需接运就派车去。",
+          "next": "BD-S12-Q2-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q2-2",
+          "text": "先运铺盖，今晚留在这里的人不能冻着。",
+          "next": "BD-S12-Q2-2-REPLY",
+          "effects": {
+            "care": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q2-3",
+          "text": "请船工运轻物，车留给不能行走的人。",
+          "next": "BD-S12-Q2-3-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-S12-Q3-1-REPLY",
+      "speaker": "诸葛亮",
+      "text": "这样就够了。名字写小些，事情写清楚。",
+      "next": "BD-S12-Q3-1-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3-1-RESULT",
+      "speaker": "旁白",
+      "text": "查验经过随册留存，后任能区分已知与尚待核实。",
+      "next": "BD-EXPLORE",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3-2-REPLY",
+      "speaker": "诸葛亮",
+      "text": "别叫他们只认得你一个。",
+      "next": "BD-S12-Q3-2-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3-2-RESULT",
+      "speaker": "旁白",
+      "text": "住户能找到接任者，帮助没有系在玩家永远留守的假定上。",
+      "next": "BD-EXPLORE",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3-3-REPLY",
+      "speaker": "诸葛亮",
+      "text": "待查的名字还在，这册子就没有合上。",
+      "next": "BD-S12-Q3-3-RESULT",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3-3-RESULT",
+      "speaker": "旁白",
+      "text": "结册保留未明者，安置成绩没有覆盖仍然存在的损失。",
+      "next": "BD-EXPLORE",
+      "scene": "没有写满的册子",
+      "place": "军府外廊"
+    },
+    {
+      "id": "BD-S12-Q3",
+      "speaker": "诸葛亮",
+      "text": "最后一页要写经手者，你愿意留下什么？",
+      "scene": "没有写满的册子",
+      "place": "军府外廊",
+      "dialogue": {
+        "listener": "诸葛亮",
+        "clue": "BD-S12-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-S12-Q3-1",
+          "text": "写清我查过什么、未查什么，把下一步交给接手的人。",
+          "next": "BD-S12-Q3-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q3-2",
+          "text": "把住户知道的接报处再确认一遍，明早我陪他们去认。",
+          "next": "BD-S12-Q3-2-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        },
+        {
+          "id": "BD-S12-Q3-3",
+          "text": "把未归的人也写进来，别只留下已经办妥的那一半。",
+          "next": "BD-S12-Q3-3-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I1-INTRO",
+      "speaker": "旁白",
+      "text": "船工将一块裂开的船板靠在桩边，指着船腹的补钉。",
+      "next": "BD-I1-ASK",
+      "scene": "逆水的船",
+      "place": "船坞"
+    },
+    {
+      "id": "BD-I1-ASK",
+      "speaker": "我",
+      "text": "这条船能接远行的人吗？",
+      "next": "BD-I1-FACT",
+      "scene": "逆水的船",
+      "place": "船坞"
+    },
+    {
+      "id": "BD-I1-FACT",
+      "speaker": "船工",
+      "text": "短程可以，逆水走长路得修底。三峡水势不是把人装上船就能过去。",
+      "next": "BD-I1-Q",
+      "scene": "逆水的船",
+      "place": "船坞",
+      "clue": "BD-I1-FACT"
+    },
+    {
+      "id": "BD-I1-Q-1-REPLY",
+      "speaker": "船工",
+      "text": "这样我能开船，不必拿一船人赌旧板。",
+      "next": "BD-I1-Q-1-RESULT",
+      "scene": "逆水的船",
+      "place": "船坞"
+    },
+    {
+      "id": "BD-I1-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "船只被列为短程可用，长程任务没有强加给它。",
+      "next": "BD-I1-BACK",
+      "scene": "逆水的船",
+      "place": "船坞"
+    },
+    {
+      "id": "BD-I1-Q",
+      "speaker": "船工",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "逆水的船",
+      "place": "船坞",
+      "dialogue": {
+        "listener": "船工",
+        "clue": "BD-I1-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I1-Q-1",
+          "text": "先按短程接运安排，修底后再核远行。",
+          "next": "BD-I1-Q-1-REPLY",
+          "effects": {
+            "stores": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I1-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "逆水的船",
+      "place": "船坞"
+    },
+    {
+      "id": "BD-I2-INTRO",
+      "speaker": "旁白",
+      "text": "驿吏从几封回信里找出一封没有封死的纸，收信人写的是学舍主事。",
+      "next": "BD-I2-ASK",
+      "scene": "接收处的回信",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-I2-ASK",
+      "speaker": "我",
+      "text": "接收的人已经答应了吗？",
+      "next": "BD-I2-FACT",
+      "scene": "接收处的回信",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-I2-FACT",
+      "speaker": "驿吏",
+      "text": "答应的是先收三户，余下得等屋子腾出。你别把一句愿收，读成多少都收。",
+      "next": "BD-I2-Q",
+      "scene": "接收处的回信",
+      "place": "驿亭",
+      "clue": "BD-I2-FACT"
+    },
+    {
+      "id": "BD-I2-Q-1-REPLY",
+      "speaker": "驿吏",
+      "text": "名单给我一份，到了回信才好逐户核。",
+      "next": "BD-I2-Q-1-RESULT",
+      "scene": "接收处的回信",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-I2-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "三户安排有了上限，未获接收者仍保留本地照料。",
+      "next": "BD-I2-BACK",
+      "scene": "接收处的回信",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-I2-Q",
+      "speaker": "驿吏",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "接收处的回信",
+      "place": "驿亭",
+      "dialogue": {
+        "listener": "驿吏",
+        "clue": "BD-I2-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I2-Q-1",
+          "text": "按确认名额先安排，其余留在本地等待。",
+          "next": "BD-I2-Q-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I2-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "接收处的回信",
+      "place": "驿亭"
+    },
+    {
+      "id": "BD-I3-INTRO",
+      "speaker": "旁白",
+      "text": "妇人把已经打好的包解开，取出一件很小的旧衣。",
+      "next": "BD-I3-ASK",
+      "scene": "不愿离开的母亲",
+      "place": "学舍"
+    },
+    {
+      "id": "BD-I3-ASK",
+      "speaker": "我",
+      "text": "你改变主意了？",
+      "next": "BD-I3-FACT",
+      "scene": "不愿离开的母亲",
+      "place": "学舍"
+    },
+    {
+      "id": "BD-I3-FACT",
+      "speaker": "妇人",
+      "text": "我想再等两日。孩子若回来，只认得这处渡头，不知道新地方在哪。",
+      "next": "BD-I3-Q",
+      "scene": "不愿离开的母亲",
+      "place": "学舍",
+      "clue": "BD-I3-FACT"
+    },
+    {
+      "id": "BD-I3-Q-1-REPLY",
+      "speaker": "妇人",
+      "text": "我不是不信你们，只是怕他回来找不见我。",
+      "next": "BD-I3-Q-1-RESULT",
+      "scene": "不愿离开的母亲",
+      "place": "学舍"
+    },
+    {
+      "id": "BD-I3-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "暂留意愿登记下来，后续迁移必须再问本人。",
+      "next": "BD-I3-BACK",
+      "scene": "不愿离开的母亲",
+      "place": "学舍"
+    },
+    {
+      "id": "BD-I3-Q",
+      "speaker": "妇人",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "不愿离开的母亲",
+      "place": "学舍",
+      "dialogue": {
+        "listener": "妇人",
+        "clue": "BD-I3-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I3-Q-1",
+          "text": "尊重她暂留的决定，留下孩子可能回来的接报办法。",
+          "next": "BD-I3-Q-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I3-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "不愿离开的母亲",
+      "place": "学舍"
+    },
+    {
+      "id": "BD-I4-INTRO",
+      "speaker": "旁白",
+      "text": "夜班军士把竹简翻到背面，那里只有两个人的姓名。",
+      "next": "BD-I4-ASK",
+      "scene": "夜里的值守",
+      "place": "军门"
+    },
+    {
+      "id": "BD-I4-ASK",
+      "speaker": "我",
+      "text": "夜里有人来求助，谁能接报？",
+      "next": "BD-I4-FACT",
+      "scene": "夜里的值守",
+      "place": "军门"
+    },
+    {
+      "id": "BD-I4-FACT",
+      "speaker": "什长",
+      "text": "我在军门，小伤送西院。若要改明日去向，留到主事来，不能叫夜班随口改。",
+      "next": "BD-I4-Q",
+      "scene": "夜里的值守",
+      "place": "军门",
+      "clue": "BD-I4-FACT"
+    },
+    {
+      "id": "BD-I4-Q-1-REPLY",
+      "speaker": "什长",
+      "text": "我再派人去棚下说一遍，别让他们黑里绕路。",
+      "next": "BD-I4-Q-1-RESULT",
+      "scene": "夜里的值守",
+      "place": "军门"
+    },
+    {
+      "id": "BD-I4-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "住户获得实际夜间求助入口，权限没有扩大为任意改令。",
+      "next": "BD-I4-BACK",
+      "scene": "夜里的值守",
+      "place": "军门"
+    },
+    {
+      "id": "BD-I4-Q",
+      "speaker": "什长",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "夜里的值守",
+      "place": "军门",
+      "dialogue": {
+        "listener": "什长",
+        "clue": "BD-I4-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I4-Q-1",
+          "text": "把夜间接报与不能擅改的事告诉住户。",
+          "next": "BD-I4-Q-1-REPLY",
+          "effects": {
+            "trust": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I4-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "夜里的值守",
+      "place": "军门"
+    },
+    {
+      "id": "BD-I5-INTRO",
+      "speaker": "旁白",
+      "text": "书佐拿出一份未装订的副册，纸张厚薄不一，姓名却已经逐项对过。",
+      "next": "BD-I5-ASK",
+      "scene": "留下的副册",
+      "place": "军府"
+    },
+    {
+      "id": "BD-I5-ASK",
+      "speaker": "我",
+      "text": "这份能留在永安吗？",
+      "next": "BD-I5-FACT",
+      "scene": "留下的副册",
+      "place": "军府"
+    },
+    {
+      "id": "BD-I5-FACT",
+      "speaker": "书佐",
+      "text": "能。正册带走，副册留下。以后更正得两边都知道，否则越对越乱。",
+      "next": "BD-I5-Q",
+      "scene": "留下的副册",
+      "place": "军府",
+      "clue": "BD-I5-FACT"
+    },
+    {
+      "id": "BD-I5-Q-1-REPLY",
+      "speaker": "书佐",
+      "text": "我记在封面内侧，换任也一并交。",
+      "next": "BD-I5-Q-1-RESULT",
+      "scene": "留下的副册",
+      "place": "军府"
+    },
+    {
+      "id": "BD-I5-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "留守者能查询原案，后续更正有明确送达对象。",
+      "next": "BD-I5-BACK",
+      "scene": "留下的副册",
+      "place": "军府"
+    },
+    {
+      "id": "BD-I5-Q",
+      "speaker": "书佐",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "留下的副册",
+      "place": "军府",
+      "dialogue": {
+        "listener": "书佐",
+        "clue": "BD-I5-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I5-Q-1",
+          "text": "留下副册，约定更正回告的接报人。",
+          "next": "BD-I5-Q-1-REPLY",
+          "effects": {
+            "proof": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I5-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "留下的副册",
+      "place": "军府"
+    },
+    {
+      "id": "BD-I6-INTRO",
+      "speaker": "旁白",
+      "text": "医佐把出院名单推到伤者面前，等他自己读。",
+      "next": "BD-I6-ASK",
+      "scene": "再问一遍本人",
+      "place": "西院"
+    },
+    {
+      "id": "BD-I6-ASK",
+      "speaker": "我",
+      "text": "按这张名单，他就能上路了？",
+      "next": "BD-I6-FACT",
+      "scene": "再问一遍本人",
+      "place": "西院"
+    },
+    {
+      "id": "BD-I6-FACT",
+      "speaker": "医佐",
+      "text": "能走短路，不等于愿意离开。他想先找同乡，名单还没最后定。",
+      "next": "BD-I6-Q",
+      "scene": "再问一遍本人",
+      "place": "西院",
+      "clue": "BD-I6-FACT"
+    },
+    {
+      "id": "BD-I6-Q-1-REPLY",
+      "speaker": "医佐",
+      "text": "你问他，我在旁边补伤情，别替他把话答了。",
+      "next": "BD-I6-Q-1-RESULT",
+      "scene": "再问一遍本人",
+      "place": "西院"
+    },
+    {
+      "id": "BD-I6-Q-1-RESULT",
+      "speaker": "旁白",
+      "text": "伤者参与去向决定，身体许可没有被当作迁移同意。",
+      "next": "BD-I6-BACK",
+      "scene": "再问一遍本人",
+      "place": "西院"
+    },
+    {
+      "id": "BD-I6-Q",
+      "speaker": "医佐",
+      "text": "这一处，你打算怎样安排？",
+      "scene": "再问一遍本人",
+      "place": "西院",
+      "dialogue": {
+        "listener": "医佐",
+        "clue": "BD-I6-FACT"
+      },
+      "choices": [
+        {
+          "id": "BD-I6-Q-1",
+          "text": "请本人说清意愿，再结合路程和接收处决定。",
+          "next": "BD-I6-Q-1-REPLY",
+          "effects": {
+            "care": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BD-I6-BACK",
+      "speaker": "旁白",
+      "text": "问过这一处，我把实际答复记下，回到军府。查到事实不等于所有部署已经完成，尚缺的准备仍须如实交代。",
+      "next": "BD-EXPLORE",
+      "scene": "再问一遍本人",
+      "place": "西院"
+    },
+    {
+      "id": "BD-EXPLORE",
+      "speaker": "诸葛亮",
+      "text": "还有哪处拿不准？你可以再去问。已问清的留在册上，不必叫人重复跑一趟。",
+      "scene": "最后的查验",
+      "place": "军府",
+      "choices": [
+        {
+          "id": "BD-I1",
+          "text": "我想再去船坞，问清逆水的船。",
+          "next": "BD-I1-INTRO",
+          "excludesVisited": [
+            "BD-I1-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-I2",
+          "text": "我想再去驿亭，问清接收处的回信。",
+          "next": "BD-I2-INTRO",
+          "excludesVisited": [
+            "BD-I2-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-I3",
+          "text": "我想再去学舍，问清不愿离开的母亲。",
+          "next": "BD-I3-INTRO",
+          "excludesVisited": [
+            "BD-I3-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-I4",
+          "text": "我想再去军门，问清夜里的值守。",
+          "next": "BD-I4-INTRO",
+          "excludesVisited": [
+            "BD-I4-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-I5",
+          "text": "我想再去军府，问清留下的副册。",
+          "next": "BD-I5-INTRO",
+          "excludesVisited": [
+            "BD-I5-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-I6",
+          "text": "我想再去西院，问清再问一遍本人。",
+          "next": "BD-I6-INTRO",
+          "excludesVisited": [
+            "BD-I6-INTRO"
+          ],
+          "reason": "这一处已经查过，结果保留在记录中。"
+        },
+        {
+          "id": "BD-READY",
+          "text": "我准备好了，请听我最后的安排。",
+          "next": "BD-COUNCIL"
+        }
+      ]
+    },
+    {
+      "id": "BD-COUNCIL",
+      "speaker": "诸葛亮",
+      "text": "先前做过的事都在这里。现在说清你要怎样收尾；若还缺一处，就回去核，别为了把册子交得好看而催人上路。",
+      "scene": "托付",
+      "place": "军府",
+      "choices": [
+        {
+          "id": "BD-PLAN-0",
+          "text": "先稳住本地安置，把吃住和本人意愿交清。",
+          "next": "BD-GATE-0"
+        },
+        {
+          "id": "BD-PLAN-1",
+          "text": "按已核准的船路和名额，分批护送愿意离开的人。",
+          "next": "BD-GATE-1"
+        },
+        {
+          "id": "BD-PLAN-2",
+          "text": "把失踪者与未了事项交给留守者，正副册相互回告。",
+          "next": "BD-GATE-2"
+        },
+        {
+          "id": "BD-PLAN-3",
+          "text": "先留下可靠的夜班，把今夜照料和明日接任接起来。",
+          "next": "BD-GATE-3"
+        },
+        {
+          "id": "BD-RETURN",
+          "text": "还有几处需要核实，我再去问清。",
+          "next": "BD-EXPLORE"
+        }
+      ]
+    },
+    {
+      "id": "BD-GATE-0",
+      "speaker": "旁白",
+      "text": "交接所需准备逐项核实。",
+      "routes": [
+        {
+          "when": {
+            "care": 20,
+            "trust": 12
+          },
+          "requires": [
+            "BD-I3-FACT",
+            "BD-I6-FACT"
+          ],
+          "next": "BD-END-0"
+        },
+        {
+          "next": "BD-END-0-F"
+        }
+      ]
+    },
+    {
+      "id": "BD-END-0",
+      "speaker": "留在灯下",
+      "text": "伤者、家属与留下等消息的人有了稳定接报处。医佐确认伤情，住户亲口说出去留，主事把夜班接续下来。有人仍未寻获，待查页继续留着。这一程没有许诺所有失散者归来，却让已在眼前的人不再从名单里消失。",
+      "ending": "baidi-0",
+      "success": true,
+      "plan": "安置",
+      "requirements": {
+        "care": 20,
+        "trust": 12
+      },
+      "requiredClues": [
+        "BD-I3-FACT",
+        "BD-I6-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-END-0-F",
+      "speaker": "暂住而未安",
+      "text": "屋里有了铺位，却缺少本人意愿或可靠交接。主事暂停迁移，按短期照料留人。人暂时没有被赶走，但长久去处还要重新商议。",
+      "ending": "baidi-0-incomplete",
+      "success": false,
+      "plan": "安置",
+      "requirements": {
+        "care": 20,
+        "trust": 12
+      },
+      "requiredClues": [
+        "BD-I3-FACT",
+        "BD-I6-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-GATE-1",
+      "speaker": "旁白",
+      "text": "交接所需准备逐项核实。",
+      "routes": [
+        {
+          "when": {
+            "stores": 16,
+            "proof": 18
+          },
+          "requires": [
+            "BD-I1-FACT",
+            "BD-I2-FACT"
+          ],
+          "next": "BD-END-1"
+        },
+        {
+          "next": "BD-END-1-F"
+        }
+      ]
+    },
+    {
+      "id": "BD-END-1",
+      "speaker": "江上有人接",
+      "text": "船工先修好可长行的船，接收处按确认名额迎人。出发与抵达各有一份回报，没有把启程冒写成安顿。留在永安的人仍在照料册内，下一批要等新的接收答复。",
+      "ending": "baidi-1",
+      "success": true,
+      "plan": "远行",
+      "requirements": {
+        "stores": 16,
+        "proof": 18
+      },
+      "requiredClues": [
+        "BD-I1-FACT",
+        "BD-I2-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-END-1-F",
+      "speaker": "停在渡头",
+      "text": "长程船况、接收名额或沿途准备仍有缺口。船工没有勉强开船，人留在渡头等候补足。急于远行的愿望没有被写成已经成功的撤离。",
+      "ending": "baidi-1-incomplete",
+      "success": false,
+      "plan": "远行",
+      "requirements": {
+        "stores": 16,
+        "proof": 18
+      },
+      "requiredClues": [
+        "BD-I1-FACT",
+        "BD-I2-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-GATE-2",
+      "speaker": "旁白",
+      "text": "交接所需准备逐项核实。",
+      "routes": [
+        {
+          "when": {
+            "proof": 24,
+            "trust": 12
+          },
+          "requires": [
+            "BD-I4-FACT",
+            "BD-I5-FACT"
+          ],
+          "next": "BD-END-2"
+        },
+        {
+          "next": "BD-END-2-F"
+        }
+      ]
+    },
+    {
+      "id": "BD-END-2",
+      "speaker": "有人接着找",
+      "text": "正册与副册分别留在两处，经手者知道怎样回告更正。最后见闻、已查地点与未查方向一并保留。名字没有因为主事离开而被抹去，后来寻人的人能从这里继续。",
+      "ending": "baidi-2",
+      "success": true,
+      "plan": "留册",
+      "requirements": {
+        "proof": 24,
+        "trust": 12
+      },
+      "requiredClues": [
+        "BD-I4-FACT",
+        "BD-I5-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-END-2-F",
+      "speaker": "纸上留名",
+      "text": "册子写成了，却还不足以支撑后续查找：查验准备、接报入口或副册回告尚有遗漏。名字被保住，主事也留下补交要求；这还不是完整的交接。",
+      "ending": "baidi-2-incomplete",
+      "success": false,
+      "plan": "留册",
+      "requirements": {
+        "proof": 24,
+        "trust": 12
+      },
+      "requiredClues": [
+        "BD-I4-FACT",
+        "BD-I5-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-GATE-3",
+      "speaker": "旁白",
+      "text": "交接所需准备逐项核实。",
+      "routes": [
+        {
+          "when": {
+            "care": 16,
+            "trust": 20
+          },
+          "requires": [
+            "BD-I4-FACT",
+            "BD-I6-FACT"
+          ],
+          "next": "BD-END-3"
+        },
+        {
+          "next": "BD-END-3-F"
+        }
+      ]
+    },
+    {
+      "id": "BD-END-3",
+      "speaker": "明早仍有人在",
+      "text": "夜班知道谁接急伤、谁能查名册，住户也知道往哪里求助。医佐与接任者没有被全部抽去候命。第二天有人来问昨日的名字，值守者翻开了那一页。",
+      "ending": "baidi-3",
+      "success": true,
+      "plan": "守夜",
+      "requirements": {
+        "care": 16,
+        "trust": 20
+      },
+      "requiredClues": [
+        "BD-I4-FACT",
+        "BD-I6-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    },
+    {
+      "id": "BD-END-3-F",
+      "speaker": "换班的空隙",
+      "text": "夜间接报、住户意愿或经手准备还不齐。临时值守接下眼前求助，重要去向暂缓决定。没有假定所有人已经明白，也没有替下一班承诺尚未交到手里的事。",
+      "ending": "baidi-3-incomplete",
+      "success": false,
+      "plan": "守夜",
+      "requirements": {
+        "care": 16,
+        "trust": 20
+      },
+      "requiredClues": [
+        "BD-I4-FACT",
+        "BD-I6-FACT"
+      ],
+      "scene": "白帝城 · 托付"
+    }
+  ]
+}

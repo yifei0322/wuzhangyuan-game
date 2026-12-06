@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "policy": "A zero-cue file needs an explicit SHA-bound reason. This record does not confer listening or user approval.",
+  "entries": [
+    {
+      "id": "CH04-shamoke-v4.3",
+      "videoSha256": "4f4cc28973d66edb02bcf2f6c3ee419f594e2ba04577e065c00817ea83683f18",
+      "status": "pending-transcription",
+      "reason": "当前版本按用户指定接入待审前传，整片实际台词和时间码仍待逐句听审。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1T01-02",
+      "videoSha256": "b4dbb07333ce537ebe648012344bea7c3ead9f21bf4a7678beec64fcaa2230e1",
+      "status": "planned-no-dialogue",
+      "reason": "按制作安排为无对白动作镜头，音轨定位未检出对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1T16-13",
+      "videoSha256": "9c89b4189d7eccab2326211220d4993fd77e323a1ae938e6814c3759be1909c8",
+      "status": "planned-no-dialogue",
+      "reason": "按制作安排为无对白动作镜头，音轨定位未检出对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1T18-walk-20261024",
+      "videoSha256": "b00ab7c219c9d0c03b1cfc42e140f803c4d04fefa84592bb7b8f2fbf6d6bc556",
+      "status": "planned-no-dialogue",
+      "reason": "行路镜头；不同识别轮次给出不稳定杂词，不据此编写对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH2-L01",
+      "videoSha256": "71195ba7331abe1bc8fa0717b2e90df25fb93c76c586ba66cbbbb091b1d09e18",
+      "status": "planned-no-dialogue",
+      "reason": "交谈等待时的听者镜头，无指定对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH2-V14",
+      "videoSha256": "eb1dd8584e771bad564aee46e2a8bfa9277fa62a9bd1f1bada863d8ba803d416",
+      "status": "planned-no-dialogue",
+      "reason": "粮运画卷旧版，无指定对白；新版 C03 另有心声，尚未替换本片。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH2-L02",
+      "videoSha256": "fe5e86520c33d33a60f24c839976a8f279daeab49916f10fa081af0eed0c3ed6",
+      "status": "planned-no-dialogue",
+      "reason": "听者反应镜头，无指定对白；末尾识别出疑似幻觉片语，不能当字幕。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH2-V35",
+      "videoSha256": "486c5c0cbf871e201aae26ed02d074779fb056a0503da42701410ba308bcb827",
+      "status": "planned-no-dialogue",
+      "reason": "回信到营与核阅，无指定对白，音轨定位未检出对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH2-LISTEN-STEADY",
+      "videoSha256": "15340556e8f8379b1e732e86fc37f1b6bfa165585d398018d8005b6932d0f687",
+      "status": "planned-no-dialogue",
+      "reason": "三秒听者画面，文件无音轨。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1END-EXEC",
+      "videoSha256": "1527298deed27f735cf66e95368c5c3891d012095681cbb5231a2e14d56782fe",
+      "status": "planned-no-dialogue",
+      "reason": "原稿要求无对白。本版移除原音轨，替换为单独合成的风声和动作拟音，无人声、无配乐；视频流原样复制。详见 video/production/ENDINGS-AUDIO-20261029/repair.json。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1END-TENT",
+      "videoSha256": "a233aadbab784bb501e74e1a1a9302d8f22cda18c059a366eddf0a2c9d902104",
+      "status": "planned-no-dialogue",
+      "reason": "1026 新版制作稿明确无对白；实际音轨定位未检出对白。原声保持不变，未以 ASR 代替逐字听审。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1END-RADIO",
+      "videoSha256": "151d2cc0612e387400175e9c39ad816e4e317dd7e3c7a59c9cb6b656d91f53e7",
+      "status": "planned-no-dialogue",
+      "reason": "原稿要求无对白。本版移除原音轨，替换为单独合成的风声和动作拟音，无人声、无配乐；视频流原样复制。详见 video/production/ENDINGS-AUDIO-20261029/repair.json。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1END-LIGHT",
+      "videoSha256": "45fa671cb1f6ed901f96a0e575f5b475ddcefd54bc04b15436abb595ee1b5274",
+      "status": "planned-no-dialogue",
+      "reason": "原定无对白结局镜头，音轨定位未检出对白。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "C1END-ITEM",
+      "videoSha256": "ac5941d4ff2bbf3c654c55f10028ad5f9f1841b5834f37c55c0027c4b5582b5b",
+      "status": "planned-no-dialogue",
+      "reason": "原稿要求无对白。本版移除原音轨，替换为单独合成的风声和动作拟音，无人声、无配乐；视频流原样复制。详见 video/production/ENDINGS-AUDIO-20261029/repair.json。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "yiling-opening-v2.16",
+      "videoSha256": "7e4b190f80d66b0d9ead1956575231ccb51eaa43d9822cf48082bba6a9002509",
+      "status": "pending-transcription",
+      "reason": "2026-11-17 用户要求接入现有完整成片；保留原声。对白尚未完成逐字听审与字幕时间码核对，暂不显示字幕，不以旧策划或ASR代替成片转录。"
+    },
+    {
+      "id": "opening-pv-regrets-v7-20261117",
+      "videoSha256": "51ef44f218b5c65991faf4fb4f16d9f04ab06715153ab52b004fe4267a02c6d4",
+      "status": "planned-no-dialogue",
+      "reason": "70秒开篇PV设计为无对白；片尾楷体结语及书法Logo已在画面中，不另加字幕。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "opening-pv-regrets-v8-zhige-20261117",
+      "videoSha256": "cf1e4e8eaf5900098388440509cbbc9dc993b337d5c9b9fb8089f5d99948cd76",
+      "status": "planned-no-dialogue",
+      "reason": "不新增剧情对白；使用用户提供《止戈》作为配乐，不制作歌词字幕；楷体结语与Logo已在画面中。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "yiling-opening-v2.17",
+      "videoSha256": "a9de1d29b67a0856432c7fb41d78b54ada2d0da9f5136b609da3dc83e8f376e0",
+      "status": "pending-transcription",
+      "reason": "配乐版保留v2.16原对白，独立字幕仍待逐字听审与时间码核对。"
+    },
+    {
+      "id": "CH01-J02-h3-v6",
+      "videoSha256": "eae8a3f6f7bb5297e061e5857fe17fd36ff604c76d901249d5ea6a63e4c6a42d",
+      "status": "pending-transcription",
+      "reason": "用户明确要求生成后接入。独立字幕待原声逐字听审与时间码核对；不把拍摄计划秒数当成实际字幕，也不叠加重复字幕。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH01-J04-h3-v6",
+      "videoSha256": "e21d8fa48833ad25450f850c411d672a6aa98cac5d1799abf1fa4324fdee6627",
+      "status": "pending-transcription",
+      "reason": "用户明确要求生成后接入。独立字幕待原声逐字听审与时间码核对；不把拍摄计划秒数当成实际字幕，也不叠加重复字幕。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH01-F02-h3-v6",
+      "videoSha256": "07293792663b9912bd194d380e2459138d52298aec61ddbd6b92e25e97ae23fa",
+      "status": "pending-transcription",
+      "reason": "用户明确要求生成后接入。独立字幕待原声逐字听审与时间码核对；不把拍摄计划秒数当成实际字幕，也不叠加重复字幕。",
+      "humanListeningReview": false
+    },
+    {
+      "id": "CH01-CAMP-ARRIVAL-20261119",
+      "videoSha256": "0cc937ce07bb8a82915fddbbd3763b03d26eaafa159e437dd0461892a2bf0f4b",
+      "status": "planned-no-dialogue",
+      "reason": "军营全景与来骑进营，按无对白环境场景制作。",
+      "humanListeningReview": false
+    }
+  ]
+}

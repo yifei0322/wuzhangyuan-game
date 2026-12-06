@@ -1,0 +1,88 @@
+{
+  "opening": [
+    {
+      "id": "opening-sc03-20261016",
+      "src": "/video/current/SC03-full-speed-20261022.mp4",
+      "title": "穿越醒来 · 大帐外守营",
+      "subtitles": "/video/subtitles/SC03-full-speed-20261022.vtt"
+    }
+  ],
+  "execution": [],
+  "sacrifice": [],
+  "safe": [],
+  "chapterPreview": [],
+  "reviewOnly": [],
+  "chapterScenes": [],
+  "chapterDialogue": [
+    {
+      "id": "CH01-J04-h3-v6-1.3x",
+      "src": "/video/current/CH01-J04-h3-v6-1.3x-a22a3554.mp4",
+      "title": "魏延与姜维当面议事",
+      "subtitles": "/video/subtitles/CH01-J04-h3-v6-1.3x-a22a3554.vtt"
+    }
+  ],
+  "chapterTwo": [],
+  "chapterEndings": [],
+  "yilingOpening": [
+    {
+      "id": "yiling-opening-v2.17",
+      "src": "/video/current/yiling-opening-v2.17-20261117.mp4",
+      "title": "夷陵撤离 · 认印托付",
+      "subtitles": "/video/subtitles/yiling-opening-v2.16-20261117.vtt"
+    }
+  ],
+  "yilingFrontStories": [
+    {
+      "id": "CH04-shamoke-v4.3",
+      "src": "/video/current/CH04-shamoke-v4.3-20261122.mp4",
+      "title": "沙摩柯 · 火夜寻人",
+      "subtitles": "/video/subtitles/CH04-shamoke-v4.3-20261122.vtt"
+    }
+  ],
+  "prologue": [
+    {
+      "id": "opening-pv-regrets-v8-zhige-20261117",
+      "src": "/video/current/PV-regrets-v11-clear-monologue-20261118.mp4",
+      "title": "逆转五丈原 · 止戈",
+      "subtitles": "/video/subtitles/PV-regrets-v11-monologue-20261118.vtt"
+    }
+  ],
+  "branchDialogue": [
+    {
+      "id": "jiang-previsit-guide",
+      "src": "/video/current/C1T14-answer-20261024-629f6a30.mp4",
+      "title": "亲兵引路",
+      "subtitles": "/video/subtitles/C1T14-answer-20261024-629f6a30.vtt"
+    },
+    {
+      "id": "C1END-EXEC",
+      "src": "/video/current/C1END-EXEC-foley-20261029.mp4",
+      "title": "军前处置",
+      "subtitles": "/video/subtitles/C1END-EXEC-integrated-20261025.vtt"
+    },
+    {
+      "id": "branch-dawn-accountability",
+      "src": "/video/current/CH01-guard-to-dawn-accountability-1.2x-20261119.mp4",
+      "title": "守到天明与天亮问责",
+      "subtitles": "/video/subtitles/CH01-guard-to-dawn-accountability-1.2x-20261119.vtt"
+    },
+    {
+      "id": "CH01-SEVEN-DAYS-RESTORED-20261118",
+      "src": "/video/current/EN01-full-speed-20261022.mp4",
+      "title": "七日期满，主灯未灭",
+      "subtitles": "/video/subtitles/EN01-full-speed-20261022.vtt"
+    },
+    {
+      "id": "CH01-EPILOGUE-RESTORED-20261118",
+      "src": "/video/current/EN03-EN04-ending-20261022.mp4",
+      "title": "北伐未成，病重操劳",
+      "subtitles": "/video/subtitles/EN03-EN04-ending-20261022.vtt"
+    },
+    {
+      "id": "CH01-CAMP-ARRIVAL-20261119",
+      "src": "/video/current/CH01-camp-arrival-v2-20261119.mp4",
+      "title": "五丈原军营",
+      "subtitles": "/video/subtitles/CH01-camp-arrival-20261119.vtt"
+    }
+  ]
+}

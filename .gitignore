@@ -1,0 +1,63 @@
+# Local credentials and private runtime state
+**/.env
+**/.env.*
+!**/.env.example
+**/api-defaults.json
+**/*credentials*.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+# Dependencies, Cocos caches, generated builds
+**/node_modules/
+/.local-tools/
+**/library/
+**/temp/
+**/local/
+**/build/
+**/.build/
+**/.narrative-build/
+**/.cache/
+**/__pycache__/
+**/*.pyc
+**/*.tsbuildinfo
+**/packaging/.work/
+# Local reports can contain saves, API responses, paths and personal data
+/outputs/
+/tmp/
+/output/
+/.lark-slides/
+/draft_*_folder/
+/GameStarter/web-demo/verification/
+/releases/
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.idea/
+
+# Regenerable audio processing intermediates
+/source-art/audio/bgm/prepared/
+/source-art/audio/bgm/previews/
+/source-art/audio/sfx/sfx/
+
+# Independent Unity migration project
+/UnityPort/[Ll]ibrary/
+/UnityPort/[Tt]emp/
+/UnityPort/[Oo]bj/
+/UnityPort/[Ll]ogs/
+/UnityPort/UserSettings/
+/UnityPort/*.csproj
+/UnityPort/*.sln
+
+# Never publish local configuration, generated files, or dependency symlinks
+node_modules
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log

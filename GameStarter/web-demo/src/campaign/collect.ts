@@ -1,0 +1,59 @@
+import { BranchingSession, type Story as BranchingStory } from '../narrative/branching-session';
+/** Entry-level adapters may depend on chapter owners; the finale consumes results.ts only. */
+import { JingzhouSession, type Story as JingzhouStory } from '../chapters/chapter-five/session';
+import { JietingSession } from '../chapters/chapter-three/session';
+import type { JietingStory } from '../chapters/chapter-three/types';
+import { emptyResult, priorChapters, RESULT_KEY, validateResult, type CampaignSnapshot, type ChapterResult, type ResultStore } from './results';
+import { commandId, commandSource, YILING_CAMPAIGN_KEY } from './yiling-result';
+type FetchJSON = (url: string) => Promise<any>;
+const fetchJSON: FetchJSON = async url => { const r = await fetch(url); if (!r.ok) throw new Error('章节正文未载入'); return r.json(); };
+const keys = ['wuzhang-chapter-session-v1','jieting-chapter-three-v1','chibi-chapter-three-v1','yiling-chapter-four-v1','jingzhou-chapter-five-v1','baidi-expanded-v1'];
+export async function collectCampaign(store: ResultStore = localStorage, read: FetchJSON = fetchJSON): Promise<CampaignSnapshot> {
+    const results = await Promise.all(priorChapters.map(async (id,index): Promise<ChapterResult> => {
+        const key = id === 'jingzhou' && store.getItem('jingzhou-expanded-v1') ? 'jingzhou-expanded-v1' : keys[index]; let r = emptyResult(id);
+        try {
+            const raw = key ? store.getItem(key) : null;
+            if (id === 'yiling') {
+                const current = commandId(store);
+                if (current) {
+                    const result = JSON.parse(store.getItem(RESULT_KEY) ?? '{}')?.yiling;
+                    if (result?.source?.startsWith(commandSource(current))) {
+                        validateResult(result);
+                        if (result.chapterId !== id) throw new Error('营救结果章节不符');
+                        return result;
+                    }
+                    return { ...emptyResult(id, 'in-progress'), source: YILING_CAMPAIGN_KEY };
+                }
+                return r;
+            }
+            if (!raw) {
+                // A sixth chapter can be connected without changing finale nodes.
+                if (id === 'chapter-six') { const value = JSON.parse(store.getItem(RESULT_KEY) ?? '{}')[id]; if (value) { validateResult(value); if (/playtest|demo|fixture/i.test(value.source)) throw new Error('非正式结果'); return value; } }
+                return r;
+            }
+            const s = JSON.parse(raw); r = { ...emptyResult(id,'in-progress'), source:key };
+            const done = (ending: string, detail: string) => { r.status='completed'; r.ending=ending; r.detail=detail; };
+            if (id === 'wuzhang') {
+                if (s.schemaVersion!==1 || s.chapterId!==id || !s.story || !Array.isArray(s.story.completed)) throw new Error('存档身份错误');
+                if (['ending','map'].includes(s.phase) && ['safe'].includes(s.end)) done(s.end,'守灯与军情交接完成，但北伐困境仍在。');
+            } else if (id === 'jieting') {
+                const story = await read('/story/chapter-three.story.json') as JietingStory;
+                const session = new JietingSession(story,s), n=session.current;
+                if (n.kind==='ending') { const e=story.endings.find(e=>e.id===n.ending)!; done(e.id,e.description);
+                    if (e.masuAlive!==null) r.people=[{name:'马谡',fate:e.masuAlive?'saved':'dead',detail:e.masuAlive?'马谡活着离开了这次街亭危局。':'马谡在掩护撤离时战死，街亭仍然守住了。'}]; }
+            } else if (id === 'chapter-three' || id === 'chapter-six' || (id === 'jingzhou' && key === 'jingzhou-expanded-v1')) {
+                const graph = await read(`/story/${id === 'chapter-three' ? 'chapter-chibi' : id==='chapter-six'?'chapter-six':'chapter-five'}.story.json`) as BranchingStory;
+                const session = new BranchingSession(graph, s);
+                if (session.node.ending) { done(session.node.ending, session.node.text); r.people = session.node.people ?? []; }
+            } else if (id === 'jingzhou') {
+                const story = await read('/story/chapter-five.reports.json') as JingzhouStory;
+                const saved = s.contentVersion==='jingzhou-reports-20261028-v1' && story.version==='jingzhou-reports-20261028-v2' ? {...s,contentVersion:story.version} : s;
+                const session = new JingzhouSession(story,saved.seed,saved), e=session.result;
+                if (e) { done(e.survived?'guanyu-returned':'guanyu-lost',`六条军报中，判断正确${e.judged}条。${e.outcome==='costly'?'撤离途中有所折损。':''}`);
+                    r.people=[{name:'关羽',fate:e.survived?'saved':'dead',detail:e.survived?'关羽这一次脱险归来，后来仍因失城郁郁而终。':'关羽未能脱离荆州危局，最终被俘身亡。'}]; }
+            }
+            validateResult(r); return r;
+        } catch { return {...emptyResult(id,'invalid'),source:key}; }
+    }));
+    return {version:1,capturedAt:new Date().toISOString(),results};
+}

@@ -1,0 +1,5 @@
+{
+ "legend": {"P":"proof","C":"care","T":"trust","S":"stores"},
+ "description":"每幕5对选择，依次标记a/b实际加强的准备。相近做法可加强同一准备，不强造优劣。每次确认加2。",
+ "scenes":["PC PT PS PC TC","PP TP PT PT PT","PT PP TC PT PS","SC CS CC SC CS","TT PT TT PS PT","PC PP PS PC PT","SC PC SC PT SS","CP PP CP CP CC","PT TC TS PT TT","PS PS PT PT PT","PT TC TT PP TT","PT TS SS TT CS","PP PT PT TS PP","CP PP PT CS PS","CC PC CT CS CT","SC SS CT ST SC","PP PP PT CT PT","PP TT CC CS PT","TP TT CS PT TS","PC PP CS PT PT"]
+}

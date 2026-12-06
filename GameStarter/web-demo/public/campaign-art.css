@@ -1,0 +1,69 @@
+/* Shared operating surfaces, 2026-11-17. Dialogue, portraits and subtitles are deliberately outside this scope. */
+:root {
+  --campaign-material:url('/ui/campaign/material-atlas-v1.png');
+  --campaign-frame:url('/ui/campaign/ledger-frame.svg');
+  --campaign-text:#e8dfce; --campaign-muted:#c3b49b;
+  --campaign-bronze:#ac9060; --campaign-dark:#211e19; --campaign-red:#542c24;
+}
+:root[data-ui-theme=xuan] #game-root .expression-workspace .expression-writing-wash::before { content:none; }
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace .expression-writing-wash { margin-top:12px; }
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace .expression-layout .expression-paper #player-expression {
+  font:20px/1.8 var(--serif);border-radius:0;caret-color:var(--campaign-text);box-shadow:inset 0 2px 5px #0005;
+}
+:root[data-ui-theme=xuan] #game-root .expression-workspace #player-expression::placeholder { color:var(--campaign-muted);opacity:1; }
+:root[data-ui-theme=xuan] #game-root .expression-workspace #player-expression:focus-visible { outline:2px solid #c4a578;outline-offset:3px; }
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace button:is(.polish-button,.confirm-expression) {
+  min-height:44px;border:1px solid #ac906077;border-radius:0;padding:8px 20px;color:var(--campaign-text);background:#24201a;box-shadow:inset 0 0 0 2px #ac906014;
+}
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace button.confirm-expression {
+  border:3px double #b49568;background:linear-gradient(#542c2444,#21120f88),var(--campaign-material);background-size:auto,200% 200%;background-position:0 0,100% 100%;color:#f0dfbd;
+}
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace button:is(.polish-button,.confirm-expression):hover:not(:disabled) { filter:brightness(1.16);background-color:#542c24; }
+:root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace button:is(.polish-button,.confirm-expression):disabled { opacity:.45; }
+:root[data-ui-theme=xuan] #game-root .expression-workspace .ai-guidance { border:0;border-top:1px solid #ac906044;border-radius:0;background:none;padding:12px 0 0;font-family:var(--serif); }
+/* Opening menu materials are owned by styles/game/menu.css. */
+/* Common folio shell; existing light reading leaves remain legible. */
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page],
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=pause] {
+  --panel-ink:var(--campaign-text);--panel-muted:var(--campaign-muted);--panel-accent:var(--campaign-bronze);
+  background:linear-gradient(#17151280,#171512bb),var(--campaign-material);background-size:auto,200% 200%;background-position:0 0,100% 0;
+  border:8px solid transparent;border-image:var(--campaign-frame) 32 stretch;border-image-width:16px;color:var(--campaign-text);
+}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=pause] .pause-context { color:var(--campaign-muted);text-shadow:none; }
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=pause] .pause-actions .pause-secondary { background:#211e1966;border-color:#ac906044;color:var(--campaign-text); }
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=pause] .pause-actions .pause-secondary:hover { background:#ac906022;border-color:#c4a578; }
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page] .folio-button { background:#542c24;color:#f0dfbd;border-color:#ac9060; }
+/* Chapter five's compact inquiry shares the paper and submit treatment. */
+#game-root .jz-scene { background-color:#211e19; }
+#game-root .jz-scene::after { background:linear-gradient(90deg,#1c1915e0,#211e19b0,#1c1915eb); }
+#game-root .jz-scene .jz-report { border:8px solid transparent;border-image:var(--campaign-frame) 32 stretch;border-image-width:16px;border-radius:0;background:linear-gradient(#19171480,#191714bb),var(--campaign-material);background-size:auto,200% 200%;background-position:0 0,100% 0; }
+#game-root .jz-scene .jz-message { border-radius:0;background:linear-gradient(#29251f66,#201c1888),var(--campaign-material);background-size:auto,200% 200%;background-position:0 0,0 100%; }
+#game-root .jz-scene .jz-message-player { border-color:#ac906088; }
+#game-root .jz-scene .jz-verdict { background:#211e1980; }
+#game-root .jz-scene .jz-composer textarea { background:linear-gradient(#29251f66,#201c1888),var(--campaign-material);background-size:auto,200% 200%;background-position:0 0,0 100%;color:var(--campaign-text);border-color:#ac906077;border-radius:0; }
+#game-root .jz-scene .jz-composer textarea::placeholder { color:var(--campaign-muted);opacity:1; }
+#game-root .jz-scene .jz-composer button { background:#542c24;color:#f0dfbd;border:3px double #b49568;border-radius:0; }
+@media(max-width:700px) {
+  :root[data-ui-theme=xuan] #game-root .workspace-screen.expression-workspace .expression-layout { padding-left:0;padding-right:0; }
+}
+@media(forced-colors:active) {
+  html #game-root .expression-workspace .expression-paper,html #game-root .expression-workspace #player-expression { background:Canvas !important;color:CanvasText !important;border:1px solid CanvasText;border-image:none; }
+  :root #game-root main.game-menu nav button,:root #game-root main.game-menu nav button:first-child,:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page] { background:Canvas;border:1px solid CanvasText;border-image:none;color:CanvasText; }
+}
+/* Compact new-game confirmation; other folios retain their own layout. */
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation){display:flex;flex-direction:column;gap:0;width:min(520px,100%);height:auto;min-height:0;max-height:calc(100dvh - 40px);padding:24px 28px;background:linear-gradient(120deg,#28251ff5,#191a17fa);border:1px solid #ac906066;border-image:none;box-shadow:0 20px 80px #0008;overflow:auto}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .folio-header{position:relative;display:flex;flex-direction:row;align-items:center;width:100%;min-height:44px;height:auto;padding:0;margin:0 0 18px;writing-mode:horizontal-tb;background:none}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .folio-header h1{writing-mode:horizontal-tb;display:block;margin:0;padding:0;background:none;clip-path:none;border:0;box-shadow:none;text-shadow:none;color:#eadfc7;font:400 26px/1.4 KaiTi,STKaiti,var(--serif);letter-spacing:2px}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) :is(.folio-emblem,.folio-header::after){display:none}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .modal-close{position:static;transform:none;margin-left:auto;width:44px;height:44px;min-height:44px;padding:12px;background:none;box-shadow:none;border:0;clip-path:none}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .folio-body{width:100%;margin:0;padding:0;background:none;border:0;box-shadow:none;overflow:visible;flex:none}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation{padding:0}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation p{font:400 18px/1.8 KaiTi,STKaiti,var(--serif);color:#cfc5b1;letter-spacing:0;margin:0 0 26px}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation .button-row{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation button{min-width:96px;min-height:44px;padding:9px 20px;font:400 18px/1.4 KaiTi,STKaiti,var(--serif);letter-spacing:1px;clip-path:none;border-radius:2px}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation button::before,:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation button::after{content:none}
+:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation .quiet-button{border:1px solid #a38d633d;color:#cfc5b1}
+@media(max-width:500px){:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation){padding:18px 20px}:root[data-ui-theme=xuan] #game-root .game-modal.xuan-panel[data-page=new] .newgame-confirmation p{font-size:17px}}
+:root[data-ui-theme=xuan] #game-root section.game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .folio-header::after{content:none;display:none}
+:root[data-ui-theme=xuan] #game-root section.game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation):not([data-page=pause]):not([data-page=history]) .folio-body{background:none;border:0;box-shadow:none;padding:0}
+:root[data-ui-theme=xuan] #game-root section.game-modal.xuan-panel[data-page=new]:has(.newgame-confirmation) .modal-close svg{transform:none}

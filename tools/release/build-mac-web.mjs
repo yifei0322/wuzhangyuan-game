@@ -10,7 +10,7 @@ if(!/^[\w-]+$/.test(label))throw Error('Invalid label');
 const build=resolve(root,option('build')||`.cache/mac-web-${label}/web-build`);
 const output=resolve(root,`outputs/mac-web-${label}`);
 if(existsSync(output))throw Error('Output exists; use a new label');
-function run(file,args){const r=spawnSync(file,args,{cwd:root,stdio:'inherit',windowsHide:true});if(r.error)throw r.error;if(r.status!==0)throw Error(`Command failed: ${file} (${r.status})`);}
+function run(file,args){const r=spawnSync(file,args,{cwd:root,stdio:'inherit',windowsHide:true,env:{...process.env,COPYFILE_DISABLE:'1'}});if(r.error)throw r.error;if(r.status!==0)throw Error(`Command failed: ${file} (${r.status})`);}
 if(!option('build'))run(process.execPath,['GameStarter/web-demo/build.mjs',build]);
 const stage=resolve(root,`.cache/mac-web-${label}/stage`);
 stagePayload(build,stage);
@@ -38,12 +38,12 @@ for(const [arch,expected] of Object.entries(pins)){
  const unpack=resolve(root,`.cache/mac-web-${label}/node-${arch}`);mkdirSync(unpack,{recursive:true});
  const base=`node-v24.22.3-darwin-${arch}`;
  run('tar',['-xzf',cached,'-C',unpack,`${base}/bin/node`,`${base}/LICENSE`]);
- run('tar',['-czf',resolve(folder,'runtime',name),'-C',unpack,base]);
+ run('tar',['--no-xattrs','-czf',resolve(folder,'runtime',name),'-C',unpack,base]);
 }
 writeFileSync(resolve(folder,'使用说明.txt'),readFileSync(resolve(root,option('instructions')||'docs/design/CHAPTER67-PLAY-1203.txt'),'utf8'));
 const files=walk(folder).map(p=>({path:relative(folder,p).replaceAll('\\','/'),bytes:readFileSync(p).length,sha256:createHash('sha256').update(readFileSync(p)).digest('hex')}));
 writeFileSync(resolve(folder,'manifest.json'),JSON.stringify({label,node:'24.22.3',files,validation:{macDeviceTested:false}},null,2));
 const archive=resolve(output,`Wuzhangyuan-${label}-mac-web.tar.gz`);
-run('tar',['-czf',archive,'-C',output,'Wuzhangyuan-Mac-Web']);
+run('tar',['--no-xattrs','-czf',archive,'-C',output,'Wuzhangyuan-Mac-Web']);
 writeFileSync(resolve(output,'release-artifacts.json'),JSON.stringify({label,folder,artifacts:[{path:archive,bytes:readFileSync(archive).length,sha256:createHash('sha256').update(readFileSync(archive)).digest('hex')}],validation:{payloadVerified:true,macDeviceTested:false}},null,2));
 console.log('Mac web package:',archive);
